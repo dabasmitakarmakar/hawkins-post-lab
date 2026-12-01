@@ -1,6 +1,6 @@
 {
   "brand_handle": "@yourhandle",
-"github_pages_base_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab",
+  "github_pages_base_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab",
   "pinterest_board_rss": "",
   "rss_feeds": [
     "https://nofilmschool.com/rss",
@@ -18,7 +18,7 @@
       "id": "note-2",
       "type": "win",
       "text": "Helped a US founder turn one 40-minute podcast into 6 clean short-form reels that brought in 4 inbound DMs in one week.",
-      "used": false
+      "used": true
     },
     {
       "id": "note-3",

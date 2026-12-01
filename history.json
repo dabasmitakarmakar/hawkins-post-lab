@@ -1,7 +1,16 @@
 {
-  "last_win_date": null,
+  "last_win_date": "2026-12-01",
   "last_mistake_date": null,
-  "last_visual_index": -1,
+  "last_visual_index": 0,
   "last_pillar_index": -1,
-  "runs": []
+  "runs": [
+    {
+      "date": "2026-12-01",
+      "theme": "Personal Win: Video Editing Field Note",
+      "pillar": "personal_win",
+      "visual_style": "emerald_spotlight",
+      "qa_avg": 94,
+      "status": "DRY_RUN_SAVED"
+    }
+  ]
 }
