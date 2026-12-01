@@ -1,5 +1,5 @@
 {
-"brand_handle": "@dabasmitaedits",
+  "brand_handle": "@dabasmitaedits",
   "github_pages_base_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab",
   "pinterest_board_rss": "",
   "rss_feeds": [
@@ -12,7 +12,7 @@
       "id": "note-1",
       "type": "discovery",
       "text": "Swapping cold-open greetings for a 2-second contrarian soundbite doubled average watch time on a client podcast reel.",
-      "used": false
+      "used": true
     },
     {
       "id": "note-2",
