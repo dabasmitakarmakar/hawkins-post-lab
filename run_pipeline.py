@@ -531,7 +531,7 @@ Return STRICT JSON with this exact schema:
     qa_avg = round((scores["hook"] + scores["voice"] + scores["readability"]) / 3)
 
     publish_status = "DRY_RUN_SAVED"
-    if not DRY_RUN and LINKEDIN_WEBHOOK_URL:
+    if False:
         payload = {
             "post_text": final_copy,
             "visual_url": visual_url,
@@ -654,17 +654,25 @@ Return STRICT JSON with this exact schema:
 
 
 if __name__ == "__main__":
-    if "--test-visuals" in sys.argv:
-        for st in VISUAL_STYLES:
-            out = f"sample_{st}.png"
-            render_lucas_visual(
-                style=st,
-                headline="Why Expensive Video Edits Still Flop",
-                subline="Great editing is not flashy transitions. It is story pacing.",
-                bullets=["Hook in 0:03", "Cut dead air", "Turn views into DMs"],
-                handle="@yourbrand",
-                out_path=out
+    if "--publish-only" in sys.argv:
+        if not DRY_RUN and LINKEDIN_WEBHOOK_URL:
+            lr = load_json("latest-run.json", {})
+            bo = lr.get("bot_outputs", {})
+            payload = {
+                "post_text": bo.get("max", {}).get("finalCopy", ""),
+                "visual_url": lr.get("visual_url", ""),
+                "theme": lr.get("theme", ""),
+                "visual_style": lr.get("visual_style", ""),
+                "qa_score": lr.get("qa_avg", 90),
+                "run_time_bst": lr.get("run_time_bst", "")
+            }
+            req = urllib.request.Request(
+                LINKEDIN_WEBHOOK_URL,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+                method="POST"
             )
-            print("Rendered:", out)
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                print(f"Published via Make! HTTP {resp.status}")
     else:
         run_full_pipeline()
