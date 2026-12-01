@@ -87,10 +87,8 @@ def save_json(path, data):
 def call_gemini(prompt, expect_json=False):
     if not GEMINI_API_KEY:
         raise RuntimeError("Missing GEMINI_API_KEY secret.")
-    url = (
-        "https://generativelanguage.googleapis.com/v1beta/models/"
-       f"gemini-3.8-flash:generateContent?key={GEMINI_API_KEY}"
-    )
+    import urllib.error
+    models = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"]
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.75}
@@ -98,19 +96,28 @@ def call_gemini(prompt, expect_json=False):
     if expect_json:
         body["generationConfig"]["responseMimeType"] = "application/json"
 
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(body).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST"
-    )
-    with urllib.request.urlopen(req, timeout=45) as resp:
-        payload = json.loads(resp.read().decode("utf-8"))
-    text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
-    if expect_json:
-        text = re.sub(r"^```json\s*|\s*```$", "", text, flags=re.S)
-        return json.loads(text)
-    return text
+    last_err = None
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(body).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
+            if expect_json:
+                text = re.sub(r"^```json\s*|\s*```$", "", text, flags=re.S)
+                return json.loads(text)
+            return text
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            print(f"[{model}] HTTP {e.code}: {err_body}")
+            last_err = e
+    raise last_err
 
 
 def fetch_rss_items(feed_urls, max_items=5):
