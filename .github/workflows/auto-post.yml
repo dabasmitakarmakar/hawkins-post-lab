@@ -2,7 +2,7 @@ name: Hawkins Post Lab Auto-Runner
 
 on:
   schedule:
-    - cron: '30 15 * * *'
+    - cron: '17 15 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -42,3 +42,11 @@ jobs:
           git add latest-run.json latest-visual.png history.json my-notes.json
           git diff --staged --quiet || git commit -m "Overnight campaign run $(date -u +'%Y-%m-%d')"
           git push
+
+      - name: Wait for GitHub Pages & Publish via Steve
+        env:
+          LINKEDIN_WEBHOOK_URL: ${{ secrets.LINKEDIN_WEBHOOK_URL }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          sleep 45
+          python run_pipeline.py --publish-only
