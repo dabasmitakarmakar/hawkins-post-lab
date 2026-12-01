@@ -1,9 +1,17 @@
 {
   "last_win_date": "2026-12-01",
-  "last_mistake_date": null,
-  "last_visual_index": 0,
+  "last_mistake_date": "2026-12-01",
+  "last_visual_index": 1,
   "last_pillar_index": -1,
   "runs": [
+    {
+      "date": "2026-12-01",
+      "theme": "Personal Mistake: Video Editing Field Note",
+      "pillar": "personal_mistake",
+      "visual_style": "cutting_mat_scrapbook",
+      "qa_avg": 95,
+      "status": "DRY_RUN_SAVED"
+    },
     {
       "date": "2026-12-01",
       "theme": "Personal Win: Video Editing Field Note",
