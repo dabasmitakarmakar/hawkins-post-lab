@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-01 10:09 PM BST",
-  "theme": "Personal Discovery: Video Editing Field Note",
-  "qa_avg": 96,
+  "run_time_bst": "2026-12-01 10:56 PM BST",
+  "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
+  "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Retro Crt Stickies",
+  "visual_style": "Editorial Poster",
   "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png",
   "publish_status": "DRY_RUN_SAVED",
   "cooldown_status": "Win cooldown: 18d left | Mistake cooldown: 18d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 96/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
   "rolls": {
-    "mike": 15,
-    "dustin": 20,
-    "nancy": 15,
-    "will": 20,
+    "mike": 16,
+    "dustin": 15,
+    "nancy": 17,
+    "will": 19,
     "max": 20,
-    "lucas": 17,
+    "lucas": 19,
     "eleven": 20,
-    "steve": 19
+    "steve": 17
   },
   "bot_outputs": {
-    "title": "Personal Discovery: Video Editing Field Note",
+    "title": "Why Expensive Video Editors Still Deliver Flopping Videos",
     "mike": {
-      "theme": "Personal Discovery: Video Editing Field Note",
+      "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Turn this real personal discovery into a grounded LinkedIn lesson for US/AU founders: Swapping cold-open greetings for a 2-second contrarian soundbite doubled average watch time on a client podcast reel.",
-      "handoffMsg": "briefed 'Personal Discovery: Video Editing Field Note' to Dustin"
+      "goal": "Explain why US and Australian business owners spend thousands on video editors yet their videos still get ignored, and how a story-first editor rescues retention and ROI.",
+      "handoffMsg": "briefed 'Why Expensive Video Editors Still Deliver Flopping Videos' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -54,44 +54,44 @@
     },
     "nancy": {
       "hooks": [
-        "Most podcast reels die in the first three seconds because of polite hellos.",
-        "Stop starting your clips with hey guys and watch your retention double."
+        "You hired a top tier video editor. Your retention still flatlined.",
+        "Throwing thousands at a video editor will not fix a broken story."
       ],
       "painPoints": [
-        "Founders waste hours editing clips that get zero traction on feeds.",
-        "Audiences scroll past standard podcast introductions instantly."
+        "Paying premium rates for flashy transitions that fail to hold viewer attention.",
+        "Publishing polished content that founders spent hours recording, only to watch it get ignored."
       ],
-      "angle": "Show founders how cutting polite podcast greetings and starting with a contrarian soundbite doubles watch time.",
+      "angle": "Expensive editing cannot save a video that lacks a compelling narrative structure from the very first second.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Most founders throw away their best podcast clips in the first two seconds. We tested this with a client last week. Instead of starting the reel with, Hey guys welcome back to the show, we dropped a sharp, contrarian soundbite right at zero seconds. No intro music. No branding. Just the most provocative sentence from minute fourteen pulled straight to the front. The result? Average watch time doubled overnight. People do not care about your greeting on a busy feed. They care about a strong point of view delivered immediately. If you want busy US and Australian founders or creators to stop scrolling, cut the pleasantries and start with the friction. Give them the conclusion before the context. It changes everything.",
+      "draft": "You just spent five thousand dollars on a video editor. The transitions are butter smooth. The color grading is cinema grade. Yet your latest YouTube video or podcast clip flatlined at thirty seconds.\n\nHere is why this keeps happening to US and Australian founders.\n\nYou are buying software proficiency instead of storytelling. Most expensive editors focus entirely on visual cosmetics. They add flashy b roll and kinetic captions, but they completely ignore the narrative arc.\n\nViewers do not care about 4K resolution if the pacing drags. They scroll away.\n\nA story first editor works backward from audience retention. We cut the fluff, fix the hook, and build tension so people actually watch until the end.\n\nStop paying for fancy effects that nobody watches. Invest in retention.\n\nWant to see how your current edits are leaking viewers? Send me a DM and let us look at your metrics together.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed any potential dash usage.",
-        "Tightened word count to hit the strict length window.",
-        "Ensured zero AI buzzwords."
+        "Removed AI buzzwords and em dashes",
+        "Tightened mobile spacing",
+        "Softened the call to action for a natural tone"
       ],
-      "finalCopy": "Most founders throw away their best podcast clips in the first two seconds.\n\nWe tested this with a client last week.\n\nInstead of starting the reel with polite welcomes, we dropped a sharp, contrarian soundbite right at zero seconds. No intro music. No branding. Just the most provocative sentence pulled straight to the front.\n\nThe result? Average watch time doubled overnight.\n\nPeople do not care about your greeting on a busy feed. They care about a strong point of view delivered immediately.\n\nIf you want busy founders to stop scrolling, cut the pleasantries. Give them the conclusion before the context.\n\nWhat is the boldest line in your latest episode?",
+      "finalCopy": "You just spent five thousand dollars on a video editor. The transitions are smooth and the color grade is perfect. Yet your latest clip flatlined at thirty seconds.\n\nHere is why this happens to founders.\n\nYou are buying software proficiency instead of storytelling. Most expensive editors focus entirely on visual cosmetics. They add flashy b roll and rapid captions, but they ignore the narrative arc.\n\nViewers do not care about high production value if the pacing drags. They simply scroll away.\n\nA story first editor works backward from audience retention. We cut the fluff, fix the hook, and build tension so people watch until the final frame.\n\nStop paying for fancy effects that nobody watches. Invest in narrative structure.\n\nWant a quick breakdown of why your current videos are leaking viewers? Send me a message.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Auto-Rendered 1080x1350 PNG (Retro Crt Stickies)",
-      "concept": "Headline: Stop Starting With Greetings | Subline: Cut your pleasantries to double watch time.",
+      "format": "Auto-Rendered 1080x1350 PNG (Editorial Poster)",
+      "concept": "Headline: Why Expensive Videos Still Fail | Subline: Pretty edits cannot save a weak story.",
       "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png",
-      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
+      "handoffMsg": "rendered editorial_poster photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 94,
+        "hook": 92,
         "voice": 95,
         "readability": 98
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 96/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
     },
     "steve": {
       "status": "DRY_RUN_SAVED",
