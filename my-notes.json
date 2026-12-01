@@ -1,0 +1,30 @@
+{
+  "brand_handle": "@yourhandle",
+  "github_pages_base_url": "https://YOUR_GITHUB_USERNAME.github.io/hawkins-post-lab",
+  "pinterest_board_rss": "",
+  "rss_feeds": [
+    "https://nofilmschool.com/rss",
+    "https://podnews.net/rss",
+    "https://www.tubefilter.com/feed/"
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "type": "discovery",
+      "text": "Swapping cold-open greetings for a 2-second contrarian soundbite doubled average watch time on a client podcast reel.",
+      "used": false
+    },
+    {
+      "id": "note-2",
+      "type": "win",
+      "text": "Helped a US founder turn one 40-minute podcast into 6 clean short-form reels that brought in 4 inbound DMs in one week.",
+      "used": false
+    },
+    {
+      "id": "note-3",
+      "type": "mistake",
+      "text": "Early in my career I spent 5 hours adding fancy motion graphics before fixing the weak first 3 seconds of the story.",
+      "used": false
+    }
+  ]
+}

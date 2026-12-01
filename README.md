@@ -1,0 +1,31 @@
+# Hawkins Post Lab (24/7 Autonomous LinkedIn Bot Engine)
+
+Your 8-bot Stranger Things LinkedIn dashboard and overnight runner ($0/month on GitHub Actions + Google AI Studio + Make.com).
+
+## 5-Minute Baby-Words Setup
+
+### Step 1: Create your 2-block Make.com LinkedIn Bridge (Free)
+1. Sign up for a free account at **make.com** and click **Create a new scenario**.
+2. Block 1: Search **Webhooks** -> pick **Custom webhook** -> click **Add** -> copy the Webhook URL it gives you.
+3. Block 2: Click the `+` next to the webhook -> search **LinkedIn** -> pick **Create a Text Post** (or **Create an Image Post** if you want Lucas's `latest-visual.png` attached!) -> click **Sign in with LinkedIn**.
+4. Map the `post_text` field from the webhook into LinkedIn's Content box (and `visual_url` if using an Image Post).
+5. Turn the scenario **ON** (bottom-left toggle).
+
+### Step 2: Upload these files to a Public GitHub Repository
+1. Go to **github.com** -> click **+ > New repository** -> name it `hawkins-post-lab` -> choose **Public** -> click **Create repository**.
+2. Upload all files from this ZIP (`index.html`, `run_pipeline.py`, `my-notes.json`, `history.json`, `README.md`, and `.github/workflows/auto-post.yml`).
+3. Edit `my-notes.json` to put your real GitHub username in `github_pages_base_url` and your LinkedIn handle in `brand_handle`.
+
+### Step 3: Put your 2 secret keys in GitHub's Safe
+1. Go to **Settings > Secrets and variables > Actions > New repository secret**.
+2. Add `GEMINI_API_KEY` = your Google AI Studio free API key.
+3. Add `LINKEDIN_WEBHOOK_URL` = your Make.com Webhook URL from Step 1.
+
+### Step 4: Turn on Write Permissions & Your Free Website
+1. Go to **Settings > Actions > General > Workflow permissions** -> pick **Read and write permissions** -> click **Save**.
+2. Go to **Settings > Pages** -> under **Branch**, pick `main` and `/ (root)` -> click **Save**.
+
+### Step 5: Test Once, Then Go to Sleep
+1. Open the **Actions** tab -> click **Hawkins Post Lab Auto-Runner** -> click **Run workflow**.
+2. Leave `dry_run` as `true` for your first test so you can check the Morning Briefing and `latest-visual.png` before going live.
+3. Every day at **9:30 PM Bangladesh Time (10:30 AM US East / 7:30 AM US West)**, the 8 bots wake up automatically, write a zero-em-dash post, render Lucas's photo card, and publish via Make.com while you sleep!
