@@ -1,0 +1,44 @@
+name: Hawkins Post Lab Auto-Runner
+
+on:
+  schedule:
+    - cron: '30 15 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Test mode (true = generate & save without posting to LinkedIn)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  run-wheeler-basement:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Pillow for Lucas visual cards
+        run: pip install pillow
+
+      - name: Run 8-Bot LinkedIn Pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LINKEDIN_WEBHOOK_URL: ${{ secrets.LINKEDIN_WEBHOOK_URL }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: python run_pipeline.py
+
+      - name: Commit overnight run & visual card to GitHub Pages
+        run: |
+          git config user.name "Hawkins Post Lab Bot"
+          git config user.email "bot@hawkins-post-lab.local"
+          git add latest-run.json latest-visual.png history.json my-notes.json
+          git diff --staged --quiet || git commit -m "Overnight campaign run $(date -u +'%Y-%m-%d')"
+          git push
