@@ -11,10 +11,11 @@ import random
 import re
 import sys
 import textwrap
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 LINKEDIN_WEBHOOK_URL = os.environ.get("LINKEDIN_WEBHOOK_URL", "").strip()
@@ -87,7 +88,6 @@ def save_json(path, data):
 def call_gemini(prompt, expect_json=False):
     if not GEMINI_API_KEY:
         raise RuntimeError("Missing GEMINI_API_KEY secret.")
-    import urllib.error
     models = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"]
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
@@ -153,7 +153,7 @@ def fetch_rss_items(feed_urls, max_items=5):
 # =============================================================================
 def run_mike(notes_data, history):
     today = datetime.now(BST).date()
-    cooldown_days = 18  # Enforces the 2 to 3 week spacing rule
+    cooldown_days = 18
 
     def days_since(iso_str):
         if not iso_str:
@@ -204,116 +204,254 @@ def run_mike(notes_data, history):
 
 
 # =============================================================================
-# BOT 6: LUCAS (L2) - REAL 1080x1350 VISUAL PHOTO CARD GENERATOR (3 STYLES)
+# BOT 6: LUCAS (L2) - DESIGNER-GRADE 1080x1350 VISUAL PHOTO CARD COMPOSITOR
 # =============================================================================
-def get_font(size, bold=True):
-    candidates = [
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
-    ]
-    for path in candidates:
-        if os.path.exists(path):
-            return ImageFont.truetype(path, size)
+DEFAULT_FONTS = {
+    "InterDisplay-Black.otf",
+    "InterDisplay-ExtraBold.otf",
+    "InterDisplay-SemiBold.otf",
+    "Inter-Regular.otf",
+}
+
+
+def discover_custom_fonts():
+    """Scans fonts/ for any user-uploaded .ttf or .otf fonts (SF Pro, Helvetica, Apple Garamond, GK Grotesk, etc.)."""
+    if not os.path.isdir("fonts"):
+        return []
+    found = []
+    for fn in sorted(os.listdir("fonts")):
+        if fn.lower().endswith((".ttf", ".otf")) and fn not in DEFAULT_FONTS:
+            found.append(os.path.join("fonts", fn))
+    return found
+
+
+def get_font(size, weight="black"):
+    custom = discover_custom_fonts()
+    if custom:
+        # Smart matching: prefer bold/display/grotesk/helvetica/sf for headlines, serif/garamond/times/tempting for editorial sublines
+        if weight in ("black", "extrabold"):
+            preferred = [f for f in custom if any(k in os.path.basename(f).lower() for k in ("bold", "black", "heavy", "display", "grotesk", "helvetica", "sf"))]
+            pick = preferred[0] if preferred else custom[0]
+        elif weight == "serif":
+            preferred = [f for f in custom if any(k in os.path.basename(f).lower() for k in ("garamond", "times", "serif", "tempting", "italic"))]
+            pick = preferred[0] if preferred else custom[0]
+        else:
+            preferred = [f for f in custom if any(k in os.path.basename(f).lower() for k in ("regular", "medium", "book", "light", "garamond", "times", "helvetica", "sf"))]
+            pick = preferred[0] if preferred else custom[-1]
+        try:
+            return ImageFont.truetype(pick, size)
+        except Exception:
+            pass
+
+    font_map = {
+        "black":     ["fonts/InterDisplay-Black.otf", "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"],
+        "extrabold": ["fonts/InterDisplay-ExtraBold.otf", "/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"],
+        "semibold":  ["fonts/InterDisplay-SemiBold.otf", "/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"],
+        "serif":     ["fonts/InterDisplay-SemiBold.otf", "/usr/share/fonts/opentype/urw-base35/C059-Bold.otf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"],
+        "regular":   ["fonts/Inter-Regular.otf", "/usr/share/fonts/opentype/inter/Inter-Regular.otf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"],
+    }
+    for p in font_map.get(weight, font_map["black"]):
+        if os.path.exists(p):
+            return ImageFont.truetype(p, size)
     return ImageFont.load_default()
 
 
-def load_creator_photo(preferred_names, target_h):
+def list_images_in(folder):
+    if not os.path.isdir(folder):
+        return []
+    return [
+        os.path.join(folder, fn)
+        for fn in sorted(os.listdir(folder))
+        if fn.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))
+    ]
+
+
+def extract_pinterest_palette():
+    """
+    Reads a .jpg/.jpeg/.png from pinterest-inspo/ and extracts a vibrant accent color
+    plus a bright highlight color to inspire today's LinkedIn card.
+    """
+    inspo_files = list_images_in("pinterest-inspo")
+    if not inspo_files:
+        return None
+    chosen = random.choice(inspo_files)
+    try:
+        im = Image.open(chosen).convert("RGB").resize((120, 120))
+        quant = im.quantize(colors=8, method=Image.Quantize.MEDIANCUT)
+        pal = quant.getpalette()
+        counts = sorted(quant.getcolors(), reverse=True)
+        colors = []
+        for _, idx in counts:
+            r, g, b = pal[idx * 3], pal[idx * 3 + 1], pal[idx * 3 + 2]
+            sat = max(r, g, b) - min(r, g, b)
+            lum = 0.299 * r + 0.587 * g + 0.114 * b
+            colors.append((sat, lum, (r, g, b)))
+        # Pick highest-saturation color as vibrant accent (ensure bright enough to pop on dark)
+        by_sat = sorted(colors, key=lambda c: c[0], reverse=True)
+        accent = by_sat[0][2]
+        if sum(accent) < 240:
+            accent = tuple(min(255, int(c * 1.45 + 35)) for c in accent)
+        # Pick secondary accent
+        secondary = by_sat[1][2] if len(by_sat) > 1 else (245, 224, 24)
+        return {"file": os.path.basename(chosen), "accent": accent, "secondary": secondary}
+    except Exception:
+        return None
+
+
+def paste_with_shadow(canvas, elem, pos, offset=(8, 12), radius=14, shadow_alpha=125):
+    """Composites any RGBA element onto canvas with a realistic soft Gaussian drop shadow."""
+    alpha = elem.split()[3]
+    pad = radius * 2 + max(abs(offset[0]), abs(offset[1])) + 4
+    sw, sh = elem.width + pad * 2, elem.height + pad * 2
+    sh_img = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
+    solid = Image.new("RGBA", elem.size, (0, 0, 0, shadow_alpha))
+    sh_img.paste(solid, (pad + offset[0], pad + offset[1]), alpha)
+    sh_img = sh_img.filter(ImageFilter.GaussianBlur(radius=radius))
+    sh_img.alpha_composite(elem, (pad, pad))
+    canvas.alpha_composite(sh_img, (pos[0] - pad, pos[1] - pad))
+
+
+def load_bg(template_name, fallback_rgb, allow_custom=True):
+    """Uses a user-uploaded background from custom-backgrounds/ (if present, 50% rotation) or the built-in template."""
+    custom_bgs = list_images_in("custom-backgrounds") if allow_custom else []
+    if custom_bgs and random.random() < 0.65:
+        chosen = random.choice(custom_bgs)
+        im = Image.open(chosen).convert("RGBA")
+        # Smart center-crop to 4:5 (1080x1350) without stretching
+        tw, th = 1080, 1350
+        src_ratio = im.width / im.height
+        dst_ratio = tw / th
+        if src_ratio > dst_ratio:
+            nw = int(im.height * dst_ratio)
+            x0 = (im.width - nw) // 2
+            im = im.crop((x0, 0, x0 + nw, im.height))
+        else:
+            nh = int(im.width / dst_ratio)
+            y0 = (im.height - nh) // 2
+            im = im.crop((0, y0, im.width, y0 + nh))
+        im = im.resize((tw, th), Image.Resampling.LANCZOS)
+        # Gentle dark scrim so headline typography always stays legible on any uploaded photo
+        scrim = Image.new("RGBA", (tw, th), (0, 0, 0, 72))
+        return Image.alpha_composite(im, scrim)
+
+    p = os.path.join("templates", template_name)
+    if os.path.exists(p):
+        return Image.open(p).convert("RGBA").resize((1080, 1350), Image.Resampling.LANCZOS)
+    return Image.new("RGBA", (1080, 1350), fallback_rgb + (255,))
+
+
+def load_polished_portrait(preferred_names, target_h, tint=None):
+    """Loads creator cutout with gentle contrast/polish and optional scene color-grading."""
     for fname in preferred_names:
         p = os.path.join("my-photos", fname)
         if os.path.exists(p):
             im = Image.open(p).convert("RGBA")
             nw = max(1, int(round(im.width * (target_h / im.height))))
-            return im.resize((nw, target_h), Image.Resampling.LANCZOS)
+            im = im.resize((nw, target_h), Image.Resampling.LANCZOS)
+            # Subtle DSLR contrast & warmth polish
+            rgb = im.convert("RGB")
+            rgb = ImageEnhance.Contrast(rgb).enhance(1.08)
+            rgb = ImageEnhance.Sharpness(rgb).enhance(1.12)
+            if tint == "emerald":
+                # Blend a subtle cool-emerald studio fill so portrait matches dark green room
+                overlay = Image.new("RGB", rgb.size, (16, 85, 65))
+                rgb = Image.blend(rgb, overlay, 0.14)
+            elif tint == "warm":
+                overlay = Image.new("RGB", rgb.size, (240, 224, 192))
+                rgb = Image.blend(rgb, overlay, 0.08)
+            out = rgb.convert("RGBA")
+            out.putalpha(im.split()[3])
+            return out
     return None
 
 
-def render_lucas_visual(style, headline, subline, bullets, handle="@yourhandle", out_path="latest-visual.png"):
+def render_lucas_visual(style, headline, subline, bullets, handle="@dabasmitaedits", out_path="latest-visual.png"):
     W, H = 1080, 1350
     headline = re.sub(r"[—–]", " ", headline).strip()
     subline = re.sub(r"[—–]", " ", subline).strip()
     bullets = [re.sub(r"[—–]", " ", b).strip() for b in bullets[:3]]
+    if not handle or handle == "@yourhandle":
+        handle = "@dabasmitaedits"
+    inspo = extract_pinterest_palette()
+    pin_accent = (inspo["accent"] + (255,)) if inspo else None
+    if inspo:
+        print(f"Lucas inspired by Pinterest ref: {inspo['file']} -> accent RGB {inspo['accent']}")
 
     if style == "emerald_spotlight":
-        # Style 1: Moody dark emerald studio spotlight + bold white/mint headline + real front portrait
-        img = Image.new("RGBA", (W, H), (8, 20, 17, 255))
-        draw = ImageDraw.Draw(img)
-        # Soft diffused emerald studio backlight behind subject
-        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        gd = ImageDraw.Draw(glow)
-        gd.ellipse([W // 2 - 380, 520, W // 2 + 380, 1260], fill=(16, 185, 129, 115))
-        gd.ellipse([W - 340, -140, W + 160, 360], fill=(52, 211, 153, 95))
-        glow = glow.filter(ImageFilter.GaussianBlur(radius=95))
-        img = Image.alpha_composite(img, glow)
+        img = load_bg("bg_emerald_spotlight.jpg", (8, 20, 17))
         draw = ImageDraw.Draw(img, "RGBA")
 
-        # Top brand tag
-        draw.text((64, 52), handle.upper(), font=get_font(28, True), fill=(52, 211, 153, 255))
-        draw.text((64, 88), "VIDEO EDITOR  |  STORYTELLER", font=get_font(18, False), fill=(148, 163, 184, 255))
+        # Top brand signature
+        draw.text((64, 52), handle.upper(), font=get_font(28, "extrabold"), fill=(74, 222, 128, 255))
+        draw.text((64, 88), "VIDEO EDITOR  |  STORYTELLER", font=get_font(18, "semibold"), fill=(167, 243, 208, 195))
 
-        # Bold 2-line white + mint display headline
-        lines = textwrap.wrap(headline, width=14)[:2]
-        hy = 165
+        # Bold 2-line white + emerald headline with subtle shadow
+        lines = textwrap.wrap(headline, width=15)[:2]
+        hy = 158
+        f_head = get_font(86, "black")
         for idx, line in enumerate(lines):
-            col = (52, 211, 153, 255) if idx == 1 else (255, 255, 255, 255)
-            bbox = draw.textbbox((0, 0), line, font=get_font(86, True))
+            col = (pin_accent or (52, 211, 153, 255)) if idx == 1 else (255, 255, 255, 255)
+            bbox = draw.textbbox((0, 0), line, font=f_head)
             tw = bbox[2] - bbox[0]
-            draw.text(((W - tw) // 2, hy), line, font=get_font(86, True), fill=col)
-            hy += 102
+            draw.text(((W - tw) // 2 + 2, hy + 4), line, font=f_head, fill=(0, 0, 0, 160))
+            draw.text(((W - tw) // 2, hy), line, font=f_head, fill=col)
+            hy += 100
 
-        # Centered subline
+        # Subline
         sub_wrapped = textwrap.fill(subline, width=42)
-        sb = draw.multiline_textbbox((0, 0), sub_wrapped, font=get_font(28, False))
-        draw.multiline_text(((W - (sb[2] - sb[0])) // 2, hy + 18), sub_wrapped, font=get_font(28, False), fill=(209, 250, 229, 230), align="center")
+        f_sub = get_font(27, "regular")
+        sb = draw.multiline_textbbox((0, 0), sub_wrapped, font=f_sub)
+        draw.multiline_text(((W - (sb[2] - sb[0])) // 2, hy + 16), sub_wrapped, font=f_sub, fill=(226, 252, 240, 230), align="center")
 
-        # Glass pill callouts on left & right
-        left_b = bullets[0] if len(bullets) > 0 else "Story-first editing"
+        # Frosted glass callout pills
+        left_b = bullets[0] if len(bullets) > 0 else "Story-first pacing"
         right_b = bullets[1] if len(bullets) > 1 else "Built for US/AU founders"
-        draw.rounded_rectangle([48, 560, 395, 685], radius=24, fill=(14, 34, 29, 210), outline=(52, 211, 153, 120), width=2)
-        draw.text((74, 588), textwrap.fill(left_b[:42], 18), font=get_font(24, True), fill=(236, 253, 245, 255))
+        for box, txt, col in [
+            ([50, 565, 385, 675], left_b, (236, 253, 245, 255)),
+            ([695, 515, 1030, 625], right_b, (167, 243, 208, 255))
+        ]:
+            draw.rounded_rectangle(box, radius=22, fill=(10, 28, 23, 195), outline=(52, 211, 153, 145), width=2)
+            draw.text((box[0] + 24, box[1] + 24), textwrap.fill(txt[:40], 18), font=get_font(23, "semibold"), fill=col)
 
-        draw.rounded_rectangle([685, 520, 1032, 645], radius=24, fill=(14, 34, 29, 210), outline=(52, 211, 153, 120), width=2)
-        draw.text((710, 548), textwrap.fill(right_b[:42], 18), font=get_font(24, True), fill=(167, 243, 208, 255))
-
-        # Real front portrait cutout anchored cleanly at bottom center
-        portrait = load_creator_photo(["portrait_front.png", "full_front.png"], target_h=650)
+        # Real studio-graded portrait with soft drop shadow
+        portrait = load_polished_portrait(["pointing_camera.png", "portrait_front.png"], target_h=650, tint="emerald")
         if portrait:
             px = (W - portrait.width) // 2
             py = H - portrait.height
-            img.alpha_composite(portrait, (px, py))
+            paste_with_shadow(img, portrait, (px, py), offset=(0, 10), radius=24, shadow_alpha=145)
 
         # Bottom glass pill CTA
+        draw = ImageDraw.Draw(img, "RGBA")
         cta = bullets[2] if len(bullets) > 2 else "DM ME FOR A 2-MIN TIMELINE AUDIT"
-        draw.rounded_rectangle([200, 1245, 880, 1310], radius=32, fill=(10, 24, 20, 235), outline=(52, 211, 153, 180), width=2)
-        cb = draw.textbbox((0, 0), cta.upper()[:38], font=get_font(24, True))
-        draw.text(((W - (cb[2] - cb[0])) // 2, 1264), cta.upper()[:38], font=get_font(24, True), fill=(52, 211, 153, 255))
+        draw.rounded_rectangle([190, 1244, 890, 1310], radius=33, fill=(8, 22, 18, 230), outline=(52, 211, 153, 190), width=2)
+        f_cta = get_font(23, "extrabold")
+        cb = draw.textbbox((0, 0), cta.upper()[:38], font=f_cta)
+        draw.text(((W - (cb[2] - cb[0])) // 2, 1264), cta.upper()[:38], font=f_cta, fill=(74, 222, 128, 255))
 
     elif style == "cutting_mat_scrapbook":
-        # Style 2: Forest-green cutting mat grid + tilted brown/yellow/white tape blocks + Polaroid portrait
-        img = Image.new("RGBA", (W, H), (44, 94, 55, 255))
-        draw = ImageDraw.Draw(img)
-        for x in range(0, W, 68):
-            draw.line([(x, 0), (x, H)], fill=(215, 232, 212, 70), width=2)
-        for y in range(0, H, 68):
-            draw.line([(0, y), (W, y)], fill=(215, 232, 212, 70), width=2)
+        img = load_bg("bg_cutting_mat.jpg", (34, 82, 52))
+        draw = ImageDraw.Draw(img, "RGBA")
 
-        # Tilted Polaroid photo of real creator in top-right
-        portrait = load_creator_photo(["portrait_front.png"], target_h=240)
+        # Polaroid photo taped in top-right with realistic drop shadow
+        portrait = load_polished_portrait(["portrait_front.png"], target_h=245, tint="warm")
         if portrait:
-            pol = Image.new("RGBA", (290, 330), (252, 250, 245, 255))
-            pd = ImageDraw.Draw(pol)
-            pd.rectangle([16, 16, 274, 260], fill=(32, 36, 40, 255))
-            # Center-fit portrait inside Polaroid window
-            pw = min(258, portrait.width)
-            crop_p = portrait.crop(((portrait.width - pw) // 2, 0, (portrait.width + pw) // 2, min(244, portrait.height)))
-            pol.alpha_composite(crop_p, (16 + (258 - crop_p.width) // 2, 16 + (244 - crop_p.height)))
-            pd.text((28, 282), handle, font=get_font(22, True), fill=(45, 40, 35, 255))
+            pol = Image.new("RGBA", (295, 340), (250, 248, 242, 255))
+            pd = ImageDraw.Draw(pol, "RGBA")
+            pd.rectangle([18, 18, 277, 265], fill=(32, 36, 38, 255))
+            pw = min(259, portrait.width)
+            crop_p = portrait.crop(((portrait.width - pw) // 2, 0, (portrait.width + pw) // 2, min(247, portrait.height)))
+            pol.alpha_composite(crop_p, (18 + (259 - crop_p.width) // 2, 18 + (247 - crop_p.height)))
+            pd.text((26, 286), handle, font=get_font(22, "extrabold"), fill=(45, 38, 30, 255))
             rot_pol = pol.rotate(-7, expand=True, resample=Image.Resampling.BICUBIC)
-            img.alpha_composite(rot_pol, (715, 55))
+            paste_with_shadow(img, rot_pol, (695, 48), offset=(10, 14), radius=14, shadow_alpha=135)
 
-        # Yellow handle tag pill
-        draw.rectangle([95, 290, 395, 348], fill=(245, 224, 24, 255))
-        draw.text((118, 305), handle, font=get_font(28, True), fill=(45, 32, 20, 255))
+        # Yellow handle sticker pill with shadow
+        tag = Image.new("RGBA", (310, 56), (245, 224, 24, 255))
+        td = ImageDraw.Draw(tag)
+        td.text((20, 12), handle, font=get_font(26, "extrabold"), fill=(45, 32, 20, 255))
+        paste_with_shadow(img, tag, (110, 285), offset=(4, 7), radius=8, shadow_alpha=110)
 
+        # 3 Tilted paper cutout headline blocks with tactile drop shadows
         words = headline.split()
         chunk = max(1, (len(words) + 2) // 3)
         parts = [
@@ -322,103 +460,106 @@ def render_lucas_visual(style, headline, subline, bullets, handle="@yourhandle",
             " ".join(words[chunk * 2:]) or "FLOP ONLINE"
         ]
         blocks = [
-            (parts[0], (94, 63, 43, 255), (255, 255, 255, 255), (85, 395), -5),
-            (parts[1], (245, 224, 24, 255), (62, 42, 26, 255), (210, 590), 3),
-            (parts[2], (255, 255, 255, 255), (78, 52, 34, 255), (105, 780), -2),
+            (parts[0], (96, 63, 42, 255), (255, 255, 255, 255), (92, 385), -5),
+            (parts[1], (245, 224, 24, 255), (62, 42, 24, 255), (200, 565), 2.5),
+            (parts[2], (252, 250, 246, 255), (78, 52, 34, 255), (125, 750), -2),
         ]
-        f_big = get_font(74, True)
+        f_big = get_font(74, "black")
         for txt, bg_col, fg_col, pos, angle in blocks:
-            card = Image.new("RGBA", (860, 175), (0, 0, 0, 0))
+            tw = int(draw.textlength(txt[:20], font=f_big))
+            bw = max(460, min(820, tw + 84))
+            card = Image.new("RGBA", (bw, 148), bg_col)
             cd = ImageDraw.Draw(card)
-            cd.rectangle([10, 10, 850, 165], fill=bg_col)
-            cd.text((42, 46), txt[:20], font=f_big, fill=fg_col)
+            cd.text((40, 32), txt[:20], font=f_big, fill=fg_col)
             rot = card.rotate(angle, expand=True, resample=Image.Resampling.BICUBIC)
-            img.alpha_composite(rot, pos)
+            paste_with_shadow(img, rot, pos, offset=(9, 14), radius=14, shadow_alpha=140)
 
-        draw.text((105, 1025), textwrap.fill(subline, 44), font=get_font(32, False), fill=(245, 250, 242, 245))
-        draw.rectangle([105, 1170, 975, 1265], outline=(245, 224, 24, 210), width=3)
-        draw.text((135, 1200), "HAWKINS POST LAB  |  VIDEO EDITING & STORYTELLING", font=get_font(24, True), fill=(245, 224, 24, 255))
+        # Subline + clean footer strip
+        draw = ImageDraw.Draw(img, "RGBA")
+        draw.text((135, 995), textwrap.fill(subline, 40), font=get_font(31, "semibold"), fill=(245, 252, 246, 245))
+        draw.rounded_rectangle([135, 1145, 860, 1218], radius=10, fill=(14, 42, 26, 175), outline=(245, 224, 24, 215), width=2)
+        draw.text((162, 1168), "VIDEO EDITING & STORYTELLING  |  " + handle.upper(), font=get_font(22, "extrabold"), fill=(245, 224, 24, 255))
 
     elif style == "retro_crt_stickies":
-        # Style 3: Moody dark desk + 1980s Beige CRT Monitor + Colorful Sticky Notes + Creator Badge
-        img = Image.new("RGBA", (W, H), (22, 26, 25, 255))
-        draw = ImageDraw.Draw(img)
-        draw.rounded_rectangle([120, 170, 960, 1010], radius=36, fill=(184, 176, 148, 255), outline=(120, 114, 94, 255), width=6)
-        draw.rounded_rectangle([185, 235, 895, 865], radius=28, fill=(28, 34, 32, 255), outline=(55, 62, 58, 255), width=5)
-        for vx in range(380, 700, 22):
-            draw.line([(vx, 905), (vx, 975)], fill=(75, 72, 60, 255), width=6)
-        draw.ellipse([785, 920, 825, 960], fill=(140, 134, 112, 255), outline=(70, 66, 55, 255), width=4)
+        img = load_bg("bg_retro_crt.jpg", (22, 26, 25), allow_custom=False)
+        draw = ImageDraw.Draw(img, "RGBA")
 
-        draw.text((235, 285), "HAWKINS POST LAB", font=get_font(26, True), fill=(74, 222, 128, 255))
-        wrapped = textwrap.wrap(headline, width=16)[:3]
-        y_cursor = 365
+        # Typography seated cleanly inside the photorealistic CRT glass screen (x: 315..835, y: 310..790)
+        draw.text((335, 325), handle.upper(), font=get_font(24, "extrabold"), fill=(74, 222, 128, 255))
+        wrapped = textwrap.wrap(headline, width=13)[:3]
+        y_cursor = 380
+        f_crt = get_font(62, "black")
         for idx, line in enumerate(wrapped):
-            col = (74, 222, 128, 255) if idx == len(wrapped) - 1 else (255, 255, 255, 255)
-            draw.text((230, y_cursor), line, font=get_font(68, True), fill=col)
+            col = (74, 222, 128, 255) if idx == len(wrapped) - 1 else (248, 250, 252, 255)
+            draw.text((335, y_cursor), line, font=f_crt, fill=col)
             if idx == len(wrapped) - 1:
-                draw.ellipse([215, y_cursor - 10, 840, y_cursor + 92], outline=(249, 115, 22, 255), width=6)
-            y_cursor += 96
+                lw = int(draw.textlength(line, font=f_crt))
+                draw.ellipse([320, y_cursor - 6, min(830, 355 + lw), y_cursor + 78], outline=(249, 115, 22, 240), width=5)
+            y_cursor += 82
 
-        draw.text((235, 735), textwrap.fill(subline, 38), font=get_font(26, False), fill=(203, 213, 225, 255))
+        draw.text((335, 670), textwrap.fill(subline, 30), font=get_font(24, "regular"), fill=(203, 213, 225, 235))
 
+        # 3 Tactile sticky notes with soft shadows tucked around the CRT bezel edges
         stickies = [
-            (bullets[0] if len(bullets) > 0 else "Hook in 0:03", (74, 222, 128, 255), (18, 700), -6),
-            (bullets[1] if len(bullets) > 1 else "Cut dead air", (103, 232, 249, 255), (815, 290), 5),
-            (bullets[2] if len(bullets) > 2 else "Story first", (244, 114, 182, 255), (790, 775), -4),
+            (bullets[0] if len(bullets) > 0 else "Hook in 0:03", (74, 222, 128, 255), (42, 420), -6),
+            (bullets[1] if len(bullets) > 1 else "Cut dead air", (103, 232, 249, 255), (840, 295), 5),
+            (bullets[2] if len(bullets) > 2 else "Story first", (244, 114, 182, 255), (825, 760), -4),
         ]
         for btxt, scol, pos, ang in stickies:
-            note = Image.new("RGBA", (210, 175), (0, 0, 0, 0))
+            note = Image.new("RGBA", (195, 165), scol)
             nd = ImageDraw.Draw(note)
-            nd.rectangle([6, 6, 204, 169], fill=scol)
-            nd.text((24, 34), textwrap.fill(btxt[:48], 14), font=get_font(24, True), fill=(20, 24, 28, 255))
+            nd.rectangle([0, 0, 195, 22], fill=(0, 0, 0, 24))  # adhesive top strip
+            nd.text((18, 34), textwrap.fill(btxt[:42], 13), font=get_font(22, "extrabold"), fill=(20, 24, 28, 255))
             rot = note.rotate(ang, expand=True, resample=Image.Resampling.BICUBIC)
-            img.alpha_composite(rot, pos)
+            paste_with_shadow(img, rot, pos, offset=(6, 10), radius=10, shadow_alpha=135)
 
-        # Creator portrait badge at bottom-left
-        portrait = load_creator_photo(["portrait_front.png"], target_h=160)
+        # Creator portrait badge cleanly in top-left corner above monitor
+        portrait = load_polished_portrait(["portrait_front.png"], target_h=150, tint="warm")
         if portrait:
-            draw.rounded_rectangle([120, 1085, 280, 1245], radius=24, fill=(36, 44, 41, 255), outline=(74, 222, 128, 220), width=4)
-            pw = min(148, portrait.width)
-            crop_p = portrait.crop(((portrait.width - pw) // 2, 0, (portrait.width + pw) // 2, min(148, portrait.height)))
-            img.alpha_composite(crop_p, (126 + (148 - crop_p.width) // 2, 1091 + (148 - crop_p.height)))
-            draw.text((310, 1125), "READ THE FULL BREAKDOWN", font=get_font(30, True), fill=(74, 222, 128, 255))
-            draw.text((310, 1172), f"{handle}  |  Video Editor & Storyteller", font=get_font(24, False), fill=(203, 213, 225, 255))
-        else:
-            draw.text((130, 1120), f"READ THE FULL BREAKDOWN  |  {handle}", font=get_font(30, True), fill=(74, 222, 128, 255))
+            badge = Image.new("RGBA", (152, 152), (24, 30, 28, 255))
+            bd = ImageDraw.Draw(badge)
+            pw = min(142, portrait.width)
+            crop_p = portrait.crop(((portrait.width - pw) // 2, 0, (portrait.width + pw) // 2, min(142, portrait.height)))
+            badge.alpha_composite(crop_p, (5 + (142 - crop_p.width) // 2, 5 + (142 - crop_p.height)))
+            bd.rounded_rectangle([0, 0, 151, 151], radius=20, outline=(74, 222, 128, 230), width=4)
+            paste_with_shadow(img, badge, (54, 48), offset=(6, 10), radius=12, shadow_alpha=130)
 
     else:
-        # Style 4: Bold Editorial Cream Poster + Diagonal Charcoal Band + Real Side/Front Cutout
-        img = Image.new("RGBA", (W, H), (236, 232, 182, 255))
-        draw = ImageDraw.Draw(img)
-        draw.polygon([(0, 210), (W, 105), (W, 535), (0, 640)], fill=(24, 28, 32, 255))
+        img = load_bg("bg_editorial_poster.jpg", (236, 232, 182))
+        draw = ImageDraw.Draw(img, "RGBA")
 
-        draw.rectangle([70, 52, 155, 134], fill=(214, 40, 40, 255))
-        draw.text((88, 74), "HP", font=get_font(40, True), fill=(255, 255, 255, 255))
-        draw.text((180, 68), "HAWKINS POST LAB\nVIDEO EDITING BRIEF", font=get_font(24, True), fill=(24, 28, 32, 255))
+        # Top-left red editorial stamp
+        draw.rectangle([108, 102, 190, 180], fill=(214, 40, 40, 255))
+        draw.text((122, 120), "DK", font=get_font(38, "black"), fill=(255, 255, 255, 255))
+        draw.text((210, 110), f"{handle.upper()}\nVIDEO EDITING BRIEF", font=get_font(22, "extrabold"), fill=(28, 30, 32, 255))
 
-        # Subline on left of dark band
-        draw.text((80, 275), "FOR FOUNDERS & CREATORS", font=get_font(24, True), fill=(207, 209, 88, 255))
-        draw.text((80, 325), textwrap.fill(subline, 24), font=get_font(40, True), fill=(255, 255, 255, 255))
+        # Crisp white insight text inside the charcoal diagonal band
+        draw.text((110, 478), "FOR FOUNDERS & CREATORS", font=get_font(20, "extrabold"), fill=(224, 222, 120, 255))
+        draw.text((110, 512), textwrap.fill(subline, 28), font=get_font(30, "extrabold"), fill=(255, 255, 255, 255))
 
-        # Real creator cutout placed cleanly on the right side of the dark band
-        portrait = load_creator_photo(["portrait_side.png", "portrait_front.png"], target_h=430)
+        # Polished side/front portrait overlapping the right edge of the charcoal band
+        portrait = load_polished_portrait(["thinking_side.png", "portrait_side.png", "portrait_front.png"], target_h=410, tint="warm")
         if portrait:
-            img.alpha_composite(portrait, (W - portrait.width - 45, 145))
+            paste_with_shadow(img, portrait, (W - portrait.width - 105, 195), offset=(8, 12), radius=16, shadow_alpha=110)
 
+        # Giant tilted red & cobalt-blue poster headline
         lines = textwrap.wrap(headline.upper(), width=13)[:3]
-        poster = Image.new("RGBA", (960, 520), (0, 0, 0, 0))
+        poster = Image.new("RGBA", (920, 460), (0, 0, 0, 0))
         pd = ImageDraw.Draw(poster)
-        py = 20
+        f_post = get_font(84, "black")
+        py = 14
         for i, line in enumerate(lines):
-            pd.rectangle([10, py + 16, 930, py + 118], fill=(207, 209, 88, 175))
-            txt_col = (29, 78, 216, 255) if i == 1 else (214, 40, 40, 255)
-            pd.text((28, py + 8), line, font=get_font(86, True), fill=txt_col)
-            py += 145
+            pd.rectangle([10, py + 12, 890, py + 106], fill=(214, 212, 92, 185))
+            txt_col = (29, 78, 216, 255) if i == 1 else (206, 36, 36, 255)
+            pd.text((28, py + 4), line, font=f_post, fill=txt_col)
+            py += 126
         rot_poster = poster.rotate(5, expand=True, resample=Image.Resampling.BICUBIC)
-        img.alpha_composite(rot_poster, (45, 625))
+        img.alpha_composite(rot_poster, (65, 650))
 
-        draw.text((80, 1215), "  |  ".join(b[:26] for b in bullets), font=get_font(24, True), fill=(24, 28, 32, 255))
-        draw.text((80, 1265), f"Follow {handle} for story-first video editing", font=get_font(24, False), fill=(65, 65, 55, 255))
+        # Bottom editorial bullets
+        draw = ImageDraw.Draw(img, "RGBA")
+        draw.text((110, 1175), "  |  ".join(b[:24] for b in bullets), font=get_font(22, "extrabold"), fill=(28, 30, 32, 255))
+        draw.text((110, 1218), f"Follow {handle} for story-first video editing", font=get_font(22, "regular"), fill=(72, 70, 62, 255))
 
     img.convert("RGB").save(out_path, "PNG", optimize=True)
     return out_path
@@ -452,13 +593,10 @@ def run_full_pipeline():
     notes_data = load_json("my-notes.json", {"notes": [], "rss_feeds": []})
     history = load_json("history.json", {"runs": []})
 
-    # 1. Mike (L5)
     mike = run_mike(notes_data, history)
-    # 2. Dustin (L3)
     rss_items = fetch_rss_items(notes_data.get("rss_feeds", []))
     dustin_roll = random.randint(15, 20)
 
-    # 3. Nancy (L4) + 4. Will (L3) + 5. Max (L4) via Gemini API
     writer_prompt = f"""
 You are running a 4-bot LinkedIn content pipeline for a video editor targeting US and Australian founders, business owners, and creators.
 
@@ -493,8 +631,7 @@ Return STRICT JSON with this exact schema:
     final_copy = gen["max_final_copy"]
     rerolled = False
 
-    # 7. Eleven (L5) Hard Anti-Slop & Zero-Em-Dash Gatekeeper
-    for attempt in range(2):
+    for _ in range(2):
         violations = eleven_hard_audit(final_copy)
         if not violations:
             break
@@ -507,10 +644,8 @@ Return STRICT JSON with this exact schema:
         )
         final_copy = call_gemini(fix_prompt, expect_json=False)
 
-    # Final mathematical safety net so an em dash can NEVER leave the building
     final_copy = sanitize_no_em_dash(final_copy)
 
-    # 6. Lucas (L2) - Generate Real 1080x1350 Visual Photo Card
     next_vis_idx = (history.get("last_visual_index", -1) + 1) % len(VISUAL_STYLES)
     history["last_visual_index"] = next_vis_idx
     visual_style = VISUAL_STYLES[next_vis_idx]
@@ -518,40 +653,18 @@ Return STRICT JSON with this exact schema:
         style=visual_style,
         headline=gen.get("lucas_headline", mike["theme"]),
         subline=gen.get("lucas_subline", "Story-first video editing for founders."),
-        bullets=gen.get("lucas_bullets", ["Hook in 0:03", "Cut fluff", "Drive DMs"]),
-        handle=notes_data.get("brand_handle", "@yourhandle"),
+        bullets=gen.get("lucas_bullets", ["Hook in 0:03", "Cut dead air", "Drive DMs"]),
+        handle=notes_data.get("brand_handle", "@dabasmitaedits"),
         out_path="latest-visual.png"
     )
 
-    # 8. Steve (L3) - Send to Make.com 1-Click Webhook
     base_url = notes_data.get("github_pages_base_url", "").rstrip("/")
     visual_url = f"{base_url}/latest-visual.png" if base_url else ""
     now_bst = datetime.now(BST).strftime("%Y-%m-%d %I:%M %p BST")
     scores = gen.get("eleven_scores", {"hook": 92, "voice": 93, "readability": 94})
     qa_avg = round((scores["hook"] + scores["voice"] + scores["readability"]) / 3)
+    publish_status = "DRY_RUN_SAVED" if DRY_RUN else "QUEUED_FOR_STEVE"
 
-    publish_status = "DRY_RUN_SAVED"
-    if False:
-        payload = {
-            "post_text": final_copy,
-            "visual_url": visual_url,
-            "theme": mike["theme"],
-            "visual_style": visual_style,
-            "qa_score": qa_avg,
-            "run_time_bst": now_bst
-        }
-        req = urllib.request.Request(
-            LINKEDIN_WEBHOOK_URL,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-            method="POST"
-        )
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            publish_status = f"PUBLISHED_VIA_MAKE (HTTP {resp.status})"
-    elif not LINKEDIN_WEBHOOK_URL:
-        publish_status = "NO_WEBHOOK_URL_CONFIGURED"
-
-    # Update cooldowns & mark personal note used
     today_iso = datetime.now(BST).date().isoformat()
     if mike["picked_note"]:
         ntype = mike["picked_note"].get("type", "").lower()
@@ -620,7 +733,7 @@ Return STRICT JSON with this exact schema:
                 "handoffMsg": "cut fluff & tightened pacing for Lucas"
             },
             "lucas": {
-                "format": f"Auto-Rendered 1080x1350 PNG ({visual_style.replace('_', ' ').title()})",
+                "format": f"Studio-Textured 1080x1350 PNG ({visual_style.replace('_', ' ').title()})",
                 "concept": f"Headline: {gen.get('lucas_headline', '')} | Subline: {gen.get('lucas_subline', '')}",
                 "altOption": f"Hosted live at: {visual_url or './latest-visual.png'}",
                 "handoffMsg": f"rendered {visual_style} photo card for Eleven"
@@ -633,7 +746,7 @@ Return STRICT JSON with this exact schema:
             },
             "steve": {
                 "status": publish_status,
-                "postUrl": "https://www.linkedin.com/in/me/recent-activity/all/",
+                "postUrl": "https://www.linkedin.com/in/dabasmitakarmakar/",
                 "handoffMsg": f"dispatched via Make.com ({publish_status})"
             }
         }
@@ -674,5 +787,17 @@ if __name__ == "__main__":
             )
             with urllib.request.urlopen(req, timeout=25) as resp:
                 print(f"Published via Make! HTTP {resp.status}")
+    elif "--test-visuals" in sys.argv:
+        for st in VISUAL_STYLES:
+            out = f"sample_{st}.png"
+            render_lucas_visual(
+                style=st,
+                headline="Stop Polishing The Wrong Parts",
+                subline="Fix the first three seconds before adding fancy graphics.",
+                bullets=["Hook in 0:03", "Cut dead air", "Turn views into DMs"],
+                handle="@dabasmitaedits",
+                out_path=out
+            )
+            print("Rendered:", out)
     else:
         run_full_pipeline()
