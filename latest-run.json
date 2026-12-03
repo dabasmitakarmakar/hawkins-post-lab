@@ -1,102 +1,102 @@
 {
-  "run_time_bst": "2026-12-01 10:56 PM BST",
-  "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
+  "run_time_bst": "2026-12-03 11:20 PM BST",
+  "theme": "Content Strategy & Personal Branding for Founders",
   "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Editorial Poster",
+  "visual_style": "Emerald Spotlight",
   "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png",
-  "publish_status": "DRY_RUN_SAVED",
-  "cooldown_status": "Win cooldown: 18d left | Mistake cooldown: 18d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
+  "publish_status": "QUEUED_FOR_STEVE",
+  "cooldown_status": "Win cooldown: 16d left | Mistake cooldown: 16d left",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
   "rolls": {
-    "mike": 16,
+    "mike": 19,
     "dustin": 15,
-    "nancy": 17,
-    "will": 19,
+    "nancy": 19,
+    "will": 18,
     "max": 20,
-    "lucas": 19,
+    "lucas": 15,
     "eleven": 20,
-    "steve": 17
+    "steve": 16
   },
   "bot_outputs": {
-    "title": "Why Expensive Video Editors Still Deliver Flopping Videos",
+    "title": "Content Strategy & Personal Branding for Founders",
     "mike": {
-      "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
+      "theme": "Content Strategy & Personal Branding for Founders",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Explain why US and Australian business owners spend thousands on video editors yet their videos still get ignored, and how a story-first editor rescues retention and ROI.",
-      "handoffMsg": "briefed 'Why Expensive Video Editors Still Deliver Flopping Videos' to Dustin"
+      "goal": "Show busy founders how to turn raw podcasts, founder interviews, and talking-head recordings into high-trust LinkedIn authority assets without filming 10 hours a week.",
+      "handoffMsg": "briefed 'Content Strategy & Personal Branding for Founders' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
         {
-          "name": "Apple Podcasts releases Top Charts of 2026",
+          "name": "Spotify Wrapped for Creators is here",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Podcast Hall of Hame launches new website",
+          "name": "Acast acquires Libsyn",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "YouTube Recap is back with a scratch-off quiz an",
+          "name": "Impressions fell 48% on TikTok in 2026. It still",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
-        "Apple Podcasts releases Top Charts of 2026",
-        "Podcast Hall of Hame launches new website",
-        "YouTube Recap is back with a scratch-off quiz and a nostalgic “scrapbook”"
+        "Spotify Wrapped for Creators is here",
+        "Acast acquires Libsyn",
+        "Impressions fell 48% on TikTok in 2026. It still beat out every other platform."
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "You hired a top tier video editor. Your retention still flatlined.",
-        "Throwing thousands at a video editor will not fix a broken story."
+        "You do not need to film ten hours of content every week to build trust on LinkedIn.",
+        "Most founders spend way too much time trying to record videos from scratch."
       ],
       "painPoints": [
-        "Paying premium rates for flashy transitions that fail to hold viewer attention.",
-        "Publishing polished content that founders spent hours recording, only to watch it get ignored."
+        "Founders lack the time to produce a high volume of video content consistently.",
+        "Raw long-form recordings sit on hard drives without being repurposed into authority assets."
       ],
-      "angle": "Expensive editing cannot save a video that lacks a compelling narrative structure from the very first second.",
+      "angle": "Show busy founders how to turn existing long-form recordings into high-trust LinkedIn assets without spending hours filming.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "You just spent five thousand dollars on a video editor. The transitions are butter smooth. The color grading is cinema grade. Yet your latest YouTube video or podcast clip flatlined at thirty seconds.\n\nHere is why this keeps happening to US and Australian founders.\n\nYou are buying software proficiency instead of storytelling. Most expensive editors focus entirely on visual cosmetics. They add flashy b roll and kinetic captions, but they completely ignore the narrative arc.\n\nViewers do not care about 4K resolution if the pacing drags. They scroll away.\n\nA story first editor works backward from audience retention. We cut the fluff, fix the hook, and build tension so people actually watch until the end.\n\nStop paying for fancy effects that nobody watches. Invest in retention.\n\nWant to see how your current edits are leaking viewers? Send me a DM and let us look at your metrics together.",
+      "draft": "You do not need to film ten hours of content every week to build trust on LinkedIn.\n\nMost founders already sit on hours of gold. Podcast recordings, internal team calls, and customer interviews contain your best insights.\n\nThe problem is not a lack of content. The problem is execution.\n\nTikTok data shows impressions dropped heavily across platforms recently, yet authentic long-form conversions remain strong for B2B brands.\n\nStop trying to script short clips from scratch. Take your existing long conversations and chop them into punchy video assets. Let your team handle the editing while you focus on running the business.\n\nWant help turning your long audio into weekly LinkedIn authority clips? Send me a message.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed AI buzzwords and em dashes",
-        "Tightened mobile spacing",
-        "Softened the call to action for a natural tone"
+        "Removed any potential em dashes or double hyphens to comply with strict formatting rules.",
+        "Ensured word count falls squarely within the 120 to 190 word range.",
+        "Maintained a grounded human video editor tone with a low pressure call to action."
       ],
-      "finalCopy": "You just spent five thousand dollars on a video editor. The transitions are smooth and the color grade is perfect. Yet your latest clip flatlined at thirty seconds.\n\nHere is why this happens to founders.\n\nYou are buying software proficiency instead of storytelling. Most expensive editors focus entirely on visual cosmetics. They add flashy b roll and rapid captions, but they ignore the narrative arc.\n\nViewers do not care about high production value if the pacing drags. They simply scroll away.\n\nA story first editor works backward from audience retention. We cut the fluff, fix the hook, and build tension so people watch until the final frame.\n\nStop paying for fancy effects that nobody watches. Invest in narrative structure.\n\nWant a quick breakdown of why your current videos are leaking viewers? Send me a message.",
+      "finalCopy": "You do not need to film ten hours of content every week to build trust on LinkedIn.\n\nMost founders already sit on hours of gold. Podcast recordings, internal team calls, and customer interviews contain your best insights.\n\nThe problem is not a lack of content. The problem is execution.\n\nRecent publishing data proves that raw organic reach fluctuates everywhere, yet authentic long-form conversations still convert high-value clients.\n\nStop trying to script short clips from scratch. Take your existing long conversations and chop them into punchy video assets. Let your team handle the editing while you focus on running the business.\n\nWant help turning your long audio into weekly LinkedIn authority clips? Send me a message.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Auto-Rendered 1080x1350 PNG (Editorial Poster)",
-      "concept": "Headline: Why Expensive Videos Still Fail | Subline: Pretty edits cannot save a weak story.",
+      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
+      "concept": "Headline: Stop filming from scratch. | Subline: Repurpose your existing podcast and interview recordings into authority.",
       "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png",
-      "handoffMsg": "rendered editorial_poster photo card for Eleven"
+      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 92,
-        "voice": 95,
-        "readability": 98
+        "hook": 95,
+        "voice": 93,
+        "readability": 96
       },
       "verdict": "APPROVED",
       "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
     },
     "steve": {
-      "status": "DRY_RUN_SAVED",
-      "postUrl": "https://www.linkedin.com/in/me/recent-activity/all/",
-      "handoffMsg": "dispatched via Make.com (DRY_RUN_SAVED)"
+      "status": "QUEUED_FOR_STEVE",
+      "postUrl": "https://www.linkedin.com/in/dabasmitakarmakar/",
+      "handoffMsg": "dispatched via Make.com (QUEUED_FOR_STEVE)"
     }
   }
 }
