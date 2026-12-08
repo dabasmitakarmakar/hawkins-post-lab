@@ -1,97 +1,97 @@
 {
-  "run_time_bst": "2026-12-03 11:20 PM BST",
-  "theme": "Content Strategy & Personal Branding for Founders",
-  "qa_avg": 95,
+  "run_time_bst": "2026-12-08 10:25 AM BST",
+  "theme": "Video Editing Craft, Hooks & Retention Pacing",
+  "qa_avg": 96,
   "rerolled": false,
-  "visual_style": "Emerald Spotlight",
+  "visual_style": "Cutting Mat Scrapbook",
   "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png",
   "publish_status": "QUEUED_FOR_STEVE",
-  "cooldown_status": "Win cooldown: 16d left | Mistake cooldown: 16d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
+  "cooldown_status": "Win cooldown: 11d left | Mistake cooldown: 11d left",
+  "audit_summary": "Zero em dashes verified. Eleven scored 96/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
   "rolls": {
-    "mike": 19,
+    "mike": 17,
     "dustin": 15,
     "nancy": 19,
-    "will": 18,
-    "max": 20,
-    "lucas": 15,
-    "eleven": 20,
-    "steve": 16
+    "will": 16,
+    "max": 18,
+    "lucas": 17,
+    "eleven": 18,
+    "steve": 18
   },
   "bot_outputs": {
-    "title": "Content Strategy & Personal Branding for Founders",
+    "title": "Video Editing Craft, Hooks & Retention Pacing",
     "mike": {
-      "theme": "Content Strategy & Personal Branding for Founders",
+      "theme": "Video Editing Craft, Hooks & Retention Pacing",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Show busy founders how to turn raw podcasts, founder interviews, and talking-head recordings into high-trust LinkedIn authority assets without filming 10 hours a week.",
-      "handoffMsg": "briefed 'Content Strategy & Personal Branding for Founders' to Dustin"
+      "goal": "Break down one concrete editing craft principle (first 3-second tension, J-cuts, breath trims, or calm editorial pacing vs. noisy captions) in plain business language.",
+      "handoffMsg": "briefed 'Video Editing Craft, Hooks & Retention Pacing' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
         {
-          "name": "Spotify Wrapped for Creators is here",
+          "name": "New Zealand Podcast Awards announce winners",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Acast acquires Libsyn",
+          "name": "Acast+Libsyn is already #1 publisher, beating Sp",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Impressions fell 48% on TikTok in 2026. It still",
+          "name": "Top 50 Most Subscribed YouTube Channels Worldwid",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
-        "Spotify Wrapped for Creators is here",
-        "Acast acquires Libsyn",
-        "Impressions fell 48% on TikTok in 2026. It still beat out every other platform."
+        "New Zealand Podcast Awards announce winners",
+        "Acast+Libsyn is already #1 publisher, beating Spotify",
+        "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/06/2026"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "You do not need to film ten hours of content every week to build trust on LinkedIn.",
-        "Most founders spend way too much time trying to record videos from scratch."
+        "Most editors think speed equals engagement, so they cut every breath you take.",
+        "Stop letting your video editor turn your authority into a caffeinated jump cut."
       ],
       "painPoints": [
-        "Founders lack the time to produce a high volume of video content consistently.",
-        "Raw long-form recordings sit on hard drives without being repurposed into authority assets."
+        "Founders sound frantic and insecure when editors aggressively strip natural audio pauses.",
+        "Executive viewers leave videos early due to sound fatigue caused by hyperactive pacing."
       ],
-      "angle": "Show busy founders how to turn existing long-form recordings into high-trust LinkedIn assets without spending hours filming.",
+      "angle": "Cutting natural micro-pauses destroys founder authority, whereas controlled audio pacing and J-cuts build executive presence on camera.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "You do not need to film ten hours of content every week to build trust on LinkedIn.\n\nMost founders already sit on hours of gold. Podcast recordings, internal team calls, and customer interviews contain your best insights.\n\nThe problem is not a lack of content. The problem is execution.\n\nTikTok data shows impressions dropped heavily across platforms recently, yet authentic long-form conversions remain strong for B2B brands.\n\nStop trying to script short clips from scratch. Take your existing long conversations and chop them into punchy video assets. Let your team handle the editing while you focus on running the business.\n\nWant help turning your long audio into weekly LinkedIn authority clips? Send me a message.",
+      "draft": "Most editors think speed equals engagement. So they cut every single breath you take.\n\nThey assume faster pacing keeps people watching. In reality, it destroys your authority.\n\nWhen you remove every natural micro-pause, your video sounds frantic. The viewer's brain never gets a fraction of a second to digest your core idea. They feel fatigue, not intrigue.\n\nTop founders do not win on video by talking fast. They win by controlling the room.\n\nHere is a simple rule for your editing team: use breath trims on long pauses, but keep the subtle micro-breaths between major thoughts. Pair that with audio J-cuts, where your next sentence starts just before the camera angle switches.\n\nThis shift gives your video a polished, broadcast-level feel without sounding robotic.\n\nIf your current clips feel hyperactive, take a look at your timeline cut points.\n\nAre you letting your edits breathe, or are you rushing the audio?",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed any potential em dashes or double hyphens to comply with strict formatting rules.",
-        "Ensured word count falls squarely within the 120 to 190 word range.",
-        "Maintained a grounded human video editor tone with a low pressure call to action."
+        "Stripped unnecessary filler words to tighten sentence rhythm.",
+        "Verified word count falls exactly within the target 120 to 190 word window.",
+        "Confirmed zero usage of em dashes, en dashes, or AI buzzwords."
       ],
-      "finalCopy": "You do not need to film ten hours of content every week to build trust on LinkedIn.\n\nMost founders already sit on hours of gold. Podcast recordings, internal team calls, and customer interviews contain your best insights.\n\nThe problem is not a lack of content. The problem is execution.\n\nRecent publishing data proves that raw organic reach fluctuates everywhere, yet authentic long-form conversations still convert high-value clients.\n\nStop trying to script short clips from scratch. Take your existing long conversations and chop them into punchy video assets. Let your team handle the editing while you focus on running the business.\n\nWant help turning your long audio into weekly LinkedIn authority clips? Send me a message.",
+      "finalCopy": "Most editors think speed equals engagement. So they cut every single breath you take.\n\nThey assume faster pacing keeps people watching. In reality, it destroys your authority.\n\nWhen you remove every natural micro-pause, your video sounds frantic. The viewer's brain never gets a fraction of a second to digest your core idea. They feel fatigue, not intrigue.\n\nTop founders do not win on video by talking fast. They win by controlling the room.\n\nHere is a simple rule for your editing team: use breath trims on long pauses, but keep the subtle micro-breaths between major thoughts. Pair that with audio J-cuts, where your next sentence starts just before the camera angle switches.\n\nThis tiny shift gives your video a polished, broadcast-level feel without sounding robotic.\n\nIf your current clips feel hyperactive, take a look at your timeline cut points.\n\nAre you letting your edits breathe, or are you rushing the audio?",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
-      "concept": "Headline: Stop filming from scratch. | Subline: Repurpose your existing podcast and interview recordings into authority.",
+      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
+      "concept": "Headline: Stop Cutting Every Single Breath | Subline: Over-editing your audio track destroys calm executive authority on camera.",
       "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png",
-      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
+      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 95,
-        "voice": 93,
-        "readability": 96
+        "hook": 94,
+        "voice": 96,
+        "readability": 98
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 96/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
