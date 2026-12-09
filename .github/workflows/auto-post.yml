@@ -32,7 +32,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install Pillow for Lucas visual cards
-        run: pip install pillow
+        run: pip install pillow numpy
 
       - name: Run 8-Bot LinkedIn Pipeline
         env:

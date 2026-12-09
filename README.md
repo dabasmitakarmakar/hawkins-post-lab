@@ -37,3 +37,16 @@ Your 8-bot Stranger Things LinkedIn dashboard and overnight runner ($0/month on 
 - **`unknown url type: [https`**: your `LINKEDIN_WEBHOOK_URL` secret was saved with brackets around it. Delete the secret and re-add it as the bare `https://hook...` URL. (The script now cleans this up automatically, but a clean secret is safest.)
 - **`TimeoutError` or `HTTP 503 ... high demand`**: Gemini is overloaded. The script now retries every model for up to 4 rounds with waits in between before giving up.
 - **Image post shows an old picture**: the webhook now sends a `raw.githubusercontent.com` link to the exact image committed in this run, so it is never stale.
+
+## Lucas visuals: using your own Canva designs
+
+Design a 1080x1350 background in Canva (texture, props, lighting: everything except the text and your photo), export it as PNG and upload it to `templates/` with one of these names. Lucas then uses it instead of the built-in scene and adds the headline, photo and notes on top:
+
+| Style | File name | Keep this area empty for text |
+|---|---|---|
+| Emerald spotlight | `canva_emerald_spotlight.png` | top 40% (headline) and bottom-centre (your photo) |
+| Cutting mat scrapbook | `canva_cutting_mat.png` | left 75%, from 25% to 90% down |
+| Retro CRT | `canva_retro_crt.png` | a monitor screen at roughly x 315-835, y 310-790 |
+| Editorial poster | `canva_editorial_poster.png` | lower half (headline strips) |
+
+Fonts can be changed in `my-notes.json`, e.g. `"fonts": {"black": "Coolvetica Heavy.otf"}` (roles: black, extrabold, semibold, regular, serif, script).
