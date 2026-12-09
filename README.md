@@ -20,6 +20,8 @@ Your 8-bot Stranger Things LinkedIn dashboard and overnight runner ($0/month on 
 1. Go to **Settings > Secrets and variables > Actions > New repository secret**.
 2. Add `GEMINI_API_KEY` = your Google AI Studio free API key.
 3. Add `LINKEDIN_WEBHOOK_URL` = your Make.com Webhook URL from Step 1.
+   - Paste it as **plain text only**, e.g. `https://hook.eu2.make.com/abc123`. No brackets, quotes or `[link](link)` formatting.
+4. (Optional) Under **Variables**, add `GEMINI_MODELS` (comma separated, e.g. `gemini-3.8-flash,gemini-3.5-flash-lite`) to change which Gemini models are tried, in order.
 
 ### Step 4: Turn on Write Permissions & Your Free Website
 1. Go to **Settings > Actions > General > Workflow permissions** -> pick **Read and write permissions** -> click **Save**.
@@ -29,3 +31,9 @@ Your 8-bot Stranger Things LinkedIn dashboard and overnight runner ($0/month on 
 1. Open the **Actions** tab -> click **Hawkins Post Lab Auto-Runner** -> click **Run workflow**.
 2. Leave `dry_run` as `true` for your first test so you can check the Morning Briefing and `latest-visual.png` before going live.
 3. Every day at **9:30 PM Bangladesh Time (10:30 AM US East / 7:30 AM US West)**, the 8 bots wake up automatically, write a zero-em-dash post, render Lucas's photo card, and publish via Make.com while you sleep!
+
+## Troubleshooting
+
+- **`unknown url type: [https`**: your `LINKEDIN_WEBHOOK_URL` secret was saved with brackets around it. Delete the secret and re-add it as the bare `https://hook...` URL. (The script now cleans this up automatically, but a clean secret is safest.)
+- **`TimeoutError` or `HTTP 503 ... high demand`**: Gemini is overloaded. The script now retries every model for up to 4 rounds with waits in between before giving up.
+- **Image post shows an old picture**: the webhook now sends a `raw.githubusercontent.com` link to the exact image committed in this run, so it is never stale.

@@ -13,9 +13,15 @@ on:
 permissions:
   contents: write
 
+# Never let two runs overlap (prevents double posts and git push conflicts)
+concurrency:
+  group: hawkins-post-lab
+  cancel-in-progress: false
+
 jobs:
   run-wheeler-basement:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -31,22 +37,31 @@ jobs:
       - name: Run 8-Bot LinkedIn Pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
           LINKEDIN_WEBHOOK_URL: ${{ secrets.LINKEDIN_WEBHOOK_URL }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python run_pipeline.py
 
       - name: Commit overnight run & visual card to GitHub Pages
+        id: commit
         run: |
           git config user.name "Hawkins Post Lab Bot"
           git config user.email "bot@hawkins-post-lab.local"
           git add latest-run.json latest-visual.png history.json my-notes.json
           git diff --staged --quiet || git commit -m "Overnight campaign run $(date -u +'%Y-%m-%d')"
-          git push
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break
+            echo "Push failed, retrying in 10s..."; sleep 10
+          done
+          git fetch origin "${GITHUB_REF_NAME}"
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)" || { echo "Push did not land"; exit 1; }
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
-      - name: Wait for GitHub Pages & Publish via Steve
+      - name: Publish via Steve (Make.com webhook)
         env:
           LINKEDIN_WEBHOOK_URL: ${{ secrets.LINKEDIN_WEBHOOK_URL }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          PUBLISH_SHA: ${{ steps.commit.outputs.sha }}
         run: |
-          sleep 45
+          sleep 15
           python run_pipeline.py --publish-only

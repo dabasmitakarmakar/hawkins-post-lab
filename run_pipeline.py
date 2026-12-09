@@ -11,6 +11,7 @@ import random
 import re
 import sys
 import textwrap
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -18,8 +19,21 @@ from datetime import datetime, timedelta, timezone
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-LINKEDIN_WEBHOOK_URL = os.environ.get("LINKEDIN_WEBHOOK_URL", "").strip()
-DRY_RUN = os.environ.get("DRY_RUN", "false").lower() == "true"
+DRY_RUN = os.environ.get("DRY_RUN", "false").strip().lower() == "true"
+
+
+def clean_webhook_url(raw):
+    """
+    Pulls the real https:// URL out of whatever was pasted into the secret.
+    Handles markdown links like [https://hook.make.com/abc](https://hook.make.com/abc),
+    angle brackets, quotes and stray spaces/newlines.
+    """
+    raw = (raw or "").strip()
+    m = re.search(r"https?://[^\s\[\]()<>\"']+", raw)
+    return m.group(0) if m else ""
+
+
+LINKEDIN_WEBHOOK_URL = clean_webhook_url(os.environ.get("LINKEDIN_WEBHOOK_URL", ""))
 
 BST = timezone(timedelta(hours=6))
 
@@ -85,39 +99,87 @@ def save_json(path, data):
         json.dump(data, f, indent=2, ensure_ascii=False)
 
 
+DEFAULT_GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"]
+GEMINI_MODELS = [
+    m.strip() for m in os.environ.get("GEMINI_MODELS", "").split(",") if m.strip()
+] or DEFAULT_GEMINI_MODELS
+GEMINI_TIMEOUT = int(os.environ.get("GEMINI_TIMEOUT", "150"))
+GEMINI_ROUNDS = int(os.environ.get("GEMINI_ROUNDS", "4"))
+
+
+def _extract_gemini_text(payload):
+    """Joins all text parts of the first candidate. Raises ValueError if Gemini returned no text (e.g. safety block)."""
+    candidates = payload.get("candidates") or []
+    if not candidates:
+        reason = (payload.get("promptFeedback") or {}).get("blockReason", "no candidates")
+        raise ValueError(f"Gemini returned no candidates ({reason})")
+    parts = (candidates[0].get("content") or {}).get("parts") or []
+    # Skip "thought" parts that thinking models may include.
+    text = "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
+    if not text:
+        raise ValueError(f"Gemini returned empty text (finishReason={candidates[0].get('finishReason')})")
+    return text
+
+
+def _parse_json_text(text):
+    text = re.sub(r"^\s*```(?:json)?\s*|\s*```\s*$", "", text, flags=re.S).strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        # Fall back to the outermost {...} block if the model wrapped JSON in extra prose.
+        start, end = text.find("{"), text.rfind("}")
+        if start != -1 and end > start:
+            return json.loads(text[start:end + 1])
+        raise
+
+
 def call_gemini(prompt, expect_json=False):
     if not GEMINI_API_KEY:
         raise RuntimeError("Missing GEMINI_API_KEY secret.")
-    models = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite"]
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.75}
     }
     if expect_json:
         body["generationConfig"]["responseMimeType"] = "application/json"
+    data = json.dumps(body).encode("utf-8")
 
     last_err = None
-    for model in models:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(body).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-            method="POST"
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=45) as resp:
-                payload = json.loads(resp.read().decode("utf-8"))
-            text = payload["candidates"][0]["content"]["parts"][0]["text"].strip()
-            if expect_json:
-                text = re.sub(r"^```json\s*|\s*```$", "", text, flags=re.S)
-                return json.loads(text)
-            return text
-        except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8", errors="ignore")
-            print(f"[{model}] HTTP {e.code}: {err_body}")
-            last_err = e
-    raise last_err
+    dead_models = set()  # models that returned 400/404 (wrong name / not available) are not retried
+    for attempt in range(GEMINI_ROUNDS):
+        for model in GEMINI_MODELS:
+            if model in dead_models:
+                continue
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            req = urllib.request.Request(
+                url,
+                data=data,
+                headers={"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY},
+                method="POST"
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=GEMINI_TIMEOUT) as resp:
+                    payload = json.loads(resp.read().decode("utf-8"))
+                text = _extract_gemini_text(payload)
+                result = _parse_json_text(text) if expect_json else text
+                print(f"[{model}] OK (round {attempt + 1})")
+                return result
+            except urllib.error.HTTPError as e:
+                err_body = e.read().decode("utf-8", errors="ignore")
+                print(f"[{model}] HTTP {e.code}: {err_body[:400]}")
+                if e.code in (400, 404):
+                    dead_models.add(model)
+                last_err = e
+            except Exception as e:  # timeouts, connection resets, bad JSON, empty responses
+                print(f"[{model}] {type(e).__name__}: {e}")
+                last_err = e
+        if len(dead_models) == len(GEMINI_MODELS):
+            break
+        if attempt < GEMINI_ROUNDS - 1:
+            wait = 20 * (attempt + 1)
+            print(f"All Gemini models busy or failing. Waiting {wait}s before retry round {attempt + 2}/{GEMINI_ROUNDS}...")
+            time.sleep(wait)
+    raise RuntimeError(f"Gemini failed on every model after {GEMINI_ROUNDS} rounds. Last error: {last_err}")
 
 
 def fetch_rss_items(feed_urls, max_items=5):
@@ -628,7 +690,13 @@ Return STRICT JSON with this exact schema:
 }}
 """
     gen = call_gemini(writer_prompt, expect_json=True)
-    final_copy = gen["max_final_copy"]
+    if isinstance(gen, list) and gen and isinstance(gen[0], dict):
+        gen = gen[0]
+    if not isinstance(gen, dict):
+        raise RuntimeError(f"Gemini returned unexpected JSON: {str(gen)[:300]}")
+    final_copy = str(gen.get("max_final_copy") or gen.get("will_draft") or "").strip()
+    if not final_copy:
+        raise RuntimeError("Gemini returned no post text (max_final_copy was empty).")
     rerolled = False
 
     for _ in range(2):
@@ -642,27 +710,46 @@ Return STRICT JSON with this exact schema:
             f"ZERO em dashes, ZERO en dashes, ZERO double hyphens, ZERO AI clichés.\n\n"
             f"POST:\n{final_copy}\n\nReturn ONLY the cleaned post text."
         )
-        final_copy = call_gemini(fix_prompt, expect_json=False)
+        try:
+            final_copy = call_gemini(fix_prompt, expect_json=False)
+        except Exception as e:
+            print(f"QA rewrite failed ({e}); falling back to automatic sanitizing.")
+            break
 
     final_copy = sanitize_no_em_dash(final_copy)
+    if eleven_hard_audit(final_copy):
+        print(f"Warning: post still has QA issues after rewrites: {eleven_hard_audit(final_copy)}")
+
+    def as_list(v, fallback):
+        if isinstance(v, list) and v:
+            return [str(x) for x in v]
+        return fallback
 
     next_vis_idx = (history.get("last_visual_index", -1) + 1) % len(VISUAL_STYLES)
     history["last_visual_index"] = next_vis_idx
     visual_style = VISUAL_STYLES[next_vis_idx]
     render_lucas_visual(
         style=visual_style,
-        headline=gen.get("lucas_headline", mike["theme"]),
-        subline=gen.get("lucas_subline", "Story-first video editing for founders."),
-        bullets=gen.get("lucas_bullets", ["Hook in 0:03", "Cut dead air", "Drive DMs"]),
+        headline=str(gen.get("lucas_headline") or mike["theme"]),
+        subline=str(gen.get("lucas_subline") or "Story-first video editing for founders."),
+        bullets=as_list(gen.get("lucas_bullets"), ["Hook in 0:03", "Cut dead air", "Drive DMs"]),
         handle=notes_data.get("brand_handle", "@dabasmitaedits"),
         out_path="latest-visual.png"
     )
 
     base_url = notes_data.get("github_pages_base_url", "").rstrip("/")
-    visual_url = f"{base_url}/latest-visual.png" if base_url else ""
+    # Cache-buster so Make.com / LinkedIn never grab yesterday's cached image from GitHub Pages
+    visual_url = f"{base_url}/latest-visual.png?v={int(time.time())}" if base_url else ""
     now_bst = datetime.now(BST).strftime("%Y-%m-%d %I:%M %p BST")
-    scores = gen.get("eleven_scores", {"hook": 92, "voice": 93, "readability": 94})
-    qa_avg = round((scores["hook"] + scores["voice"] + scores["readability"]) / 3)
+    default_scores = {"hook": 92, "voice": 93, "readability": 94}
+    raw_scores = gen.get("eleven_scores") if isinstance(gen.get("eleven_scores"), dict) else {}
+    scores = {}
+    for k, dv in default_scores.items():
+        try:
+            scores[k] = int(float(raw_scores.get(k, dv)))
+        except (TypeError, ValueError):
+            scores[k] = dv
+    qa_avg = round(sum(scores.values()) / len(scores))
     publish_status = "DRY_RUN_SAVED" if DRY_RUN else "QUEUED_FOR_STEVE"
 
     today_iso = datetime.now(BST).date().isoformat()
@@ -766,27 +853,71 @@ Return STRICT JSON with this exact schema:
     print(f"Done! {publish_status} | QA: {qa_avg}/100 | Visual: {visual_style}")
 
 
+def publish_to_make():
+    """BOT 8: STEVE - sends the saved post to the Make.com webhook."""
+    if DRY_RUN:
+        print("DRY_RUN is on: skipping Make.com publish.")
+        return
+    if not LINKEDIN_WEBHOOK_URL:
+        raw = os.environ.get("LINKEDIN_WEBHOOK_URL", "")
+        if raw.strip():
+            raise RuntimeError("LINKEDIN_WEBHOOK_URL secret does not contain a valid https:// URL. Re-paste it as plain text.")
+        raise RuntimeError("Missing LINKEDIN_WEBHOOK_URL secret.")
+
+    lr = load_json("latest-run.json", {})
+    bo = lr.get("bot_outputs", {})
+    post_text = bo.get("max", {}).get("finalCopy", "").strip()
+    if not post_text:
+        raise RuntimeError("latest-run.json has no post text to publish.")
+
+    visual_url = lr.get("visual_url", "")
+    # Prefer the exact committed image on raw.githubusercontent.com: it is live instantly,
+    # so we never depend on GitHub Pages finishing its rebuild in time.
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    sha = os.environ.get("PUBLISH_SHA", "").strip()
+    if repo and sha and os.path.exists("latest-visual.png"):
+        visual_url = f"https://raw.githubusercontent.com/{repo}/{sha}/latest-visual.png"
+
+    payload = {
+        "post_text": post_text,
+        "visual_url": visual_url,
+        "theme": lr.get("theme", ""),
+        "visual_style": lr.get("visual_style", ""),
+        "qa_score": lr.get("qa_avg", 90),
+        "run_time_bst": lr.get("run_time_bst", "")
+    }
+    data = json.dumps(payload).encode("utf-8")
+    last_err = None
+    for attempt in range(3):
+        req = urllib.request.Request(
+            LINKEDIN_WEBHOOK_URL,
+            data=data,
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                body = resp.read().decode("utf-8", errors="ignore")
+                print(f"Published via Make! HTTP {resp.status} {body[:200]}")
+                return
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            print(f"Make.com webhook HTTP {e.code}: {err_body[:300]}")
+            last_err = e
+            if e.code in (400, 404, 410):
+                break  # wrong/disabled webhook: retrying will not help
+        except Exception as e:
+            print(f"Make.com webhook {type(e).__name__}: {e}")
+            last_err = e
+        time.sleep(10 * (attempt + 1))
+    raise RuntimeError(
+        f"Could not reach Make.com webhook ({last_err}). Check that the scenario is ON and the webhook URL secret is current."
+    )
+
+
 if __name__ == "__main__":
     if "--publish-only" in sys.argv:
-        if not DRY_RUN and LINKEDIN_WEBHOOK_URL:
-            lr = load_json("latest-run.json", {})
-            bo = lr.get("bot_outputs", {})
-            payload = {
-                "post_text": bo.get("max", {}).get("finalCopy", ""),
-                "visual_url": lr.get("visual_url", ""),
-                "theme": lr.get("theme", ""),
-                "visual_style": lr.get("visual_style", ""),
-                "qa_score": lr.get("qa_avg", 90),
-                "run_time_bst": lr.get("run_time_bst", "")
-            }
-            req = urllib.request.Request(
-                LINKEDIN_WEBHOOK_URL,
-                data=json.dumps(payload).encode("utf-8"),
-                headers={"Content-Type": "application/json"},
-                method="POST"
-            )
-            with urllib.request.urlopen(req, timeout=25) as resp:
-                print(f"Published via Make! HTTP {resp.status}")
+        publish_to_make()
     elif "--test-visuals" in sys.argv:
         for st in VISUAL_STYLES:
             out = f"sample_{st}.png"
