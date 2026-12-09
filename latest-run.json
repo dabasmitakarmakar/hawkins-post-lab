@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-10 02:46 AM BST",
-  "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
-  "qa_avg": 94,
+  "run_time_bst": "2026-12-10 03:03 AM BST",
+  "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
+  "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Retro Crt Stickies",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796849215",
-  "publish_status": "DRY_RUN_SAVED",
+  "visual_style": "Editorial Poster",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796850213",
+  "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: 9d left | Mistake cooldown: 9d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 94/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
   "rolls": {
-    "mike": 17,
-    "dustin": 18,
-    "nancy": 17,
+    "mike": 18,
+    "dustin": 17,
+    "nancy": 19,
     "will": 16,
-    "max": 18,
-    "lucas": 19,
-    "eleven": 19,
+    "max": 16,
+    "lucas": 20,
+    "eleven": 20,
     "steve": 20
   },
   "bot_outputs": {
-    "title": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
+    "title": "Why Expensive Video Editors Still Deliver Flopping Videos",
     "mike": {
-      "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
+      "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Explain how strategic video editing protects a founder's calendar, cuts revision rounds, and turns LinkedIn viewers into inbound client DMs.",
-      "handoffMsg": "briefed 'Why Views Do Not Equal Leads (And Clean Editor Workflows)' to Dustin"
+      "goal": "Explain why US and Australian business owners spend thousands on video editors yet their videos still get ignored, and how a story-first editor rescues retention and ROI.",
+      "handoffMsg": "briefed 'Why Expensive Video Editors Still Deliver Flopping Videos' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -54,49 +54,49 @@
     },
     "nancy": {
       "hooks": [
-        "A founder told me this week: 'We hit 80k views last month, but nobody booked a discovery call.'",
-        "If your video editor is optimizing for retention hacks instead of buyer intent, you are burning cash."
+        "You spent $3,000 on slick video edits, and your post still died at 200 views.",
+        "Flashy transitions cannot rescue a story that puts people to sleep."
       ],
       "painPoints": [
-        "Wasting founder hours sitting through four rounds of revisions with an editor who doesn't understand B2B.",
-        "Getting massive vanity view counts that generate zero pipeline or client conversations."
+        "Founders paying premium rates for motion graphics that fail to generate pipeline or hold watch time.",
+        "Editors who prioritize portfolio flair over narrative pacing and buyer psychology."
       ],
-      "angle": "Strategic video editing prioritizes qualified buyer intent and calendar protection over cheap viral metrics.",
+      "angle": "Expensive editing that focuses on cosmetic flair instead of narrative tension only makes your flopped videos look higher budget.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Most founders think video editing is about flashy transitions and retention hooks. Then they hit 50,000 views and wonder why nobody booked a call. The issue is alignment. When your editor edits for TikTok brain rot instead of founder authority, you attract viewers, not clients. Worse, you spend your weekends reviewing cut after cut because your editor doesn't understand your business. A clean editor workflow does two things: it protects your calendar through clear async briefs, and it structures every 60-second video around an actual buyer problem. When your hook filters for intent rather than curiosity, views might drop 30%, but inbound DMs go up. Stop chasing viral numbers. Build a distribution system that respects your time and fills your pipeline. If you want to see our async editing workflow, shoot me a DM.",
+      "draft": "You just paid an agency $3,000 for video editing. The captions bounce, the zooms look modern, and the sound effects hit every syllable. But you post it, and nobody watches past five seconds. Why? Because most editors cut for other editors on Twitter, not for your prospective clients. They treat editing like visual glitter instead of narrative structure. If the opening hook rambles and the problem statement lacks tension, no amount of speed ramps will save retention. Real editors focus on story architecture first, pacing second, and graphics last.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed generic remarks about retention hacks to focus purely on founder calendar protection.",
-        "Tightened sentence structure to ensure rapid mobile readability and natural flow.",
-        "Eliminated all dashes and verified strict adherence to the target word count."
+        "Stripped out conversational fluff in the opening lines to hit the core pain point immediately.",
+        "Replaced vague agency critique with clear contrasting points between cosmetic editing and story-first surgery.",
+        "Adjusted line breaks for rapid mobile scanning without breaking rhythm."
       ],
-      "finalCopy": "A founder told me this week: 'We hit 80k views last month, but nobody booked a discovery call.'\n\nHere is the hard truth.\n\nViral edits attract scrollers. Strategic edits attract buyers.\n\nIf your editor focuses on fast zooms and trending audio, they are optimizing for the wrong metric. For a B2B business, 2,000 views from qualified decision makers beat 100,000 views from students every single time.\n\nA proper editing workflow should also protect your calendar.\n\nYou shouldn't spend your Sunday reviewing round four of video tweaks. A solid editor understands your offer, builds an async feedback loop, and cuts revision cycles down to one quick pass.\n\nThe goal is simple:\n1. Hook the buyer, not the crowd.\n2. Deliver one clear, actionable insight.\n3. Prompt a natural conversation in the DMs.\n\nStop editing for applause. Edit for pipeline.\n\nDrop me a message if you want to see our async video framework for founders.",
+      "finalCopy": "You just paid an editor $3,000 for a batch of videos.\n\nThe motion graphics look sleek. The captions bounce on beat. The sound design is crisp.\n\nThen you hit publish, and the video stalls at 240 views.\n\nHere is the hard truth: flashy motion graphics do not fix a broken narrative.\n\nToo many editors cut for other editors. They obsess over 3D zooms and kinetic text while completely missing why your buyer clicked in the first place. When retention tanks at second four, transitions will not save you.\n\nA story-first editor cuts for human psychology.\n\nThey slice out the throat-clearing intro.\nThey reorder your thoughts so tension builds.\nThey protect the core payoff so the viewer stays until the end.\n\nEditing is not decoration. It is narrative surgery. If the story is flat, fancy effects just make your flop look expensive.\n\nWant an honest look at why your recent videos stopped holding attention? Send me a DM with a link.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
-      "concept": "Headline: Views Do Not Equal Revenue | Subline: How strategic video editing protects your calendar and drives qualified inbound leads.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796849215",
-      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
+      "concept": "Headline: Why Expensive Edits Still Flop | Subline: Flashy motion graphics never fix a broken narrative.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796850213",
+      "handoffMsg": "rendered editorial_poster photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 92,
+        "hook": 93,
         "voice": 95,
         "readability": 96
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 94/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
     },
     "steve": {
-      "status": "DRY_RUN_SAVED",
+      "status": "QUEUED_FOR_STEVE",
       "postUrl": "https://www.linkedin.com/in/dabasmitakarmakar/",
-      "handoffMsg": "dispatched via Make.com (DRY_RUN_SAVED)"
+      "handoffMsg": "dispatched via Make.com (QUEUED_FOR_STEVE)"
     }
   }
 }
