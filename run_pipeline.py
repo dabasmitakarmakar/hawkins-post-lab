@@ -822,21 +822,27 @@ Return STRICT JSON with this exact schema:
             return [str(x) for x in v]
         return fallback
 
-    next_vis_idx = (history.get("last_visual_index", -1) + 1) % len(VISUAL_STYLES)
-    history["last_visual_index"] = next_vis_idx
-    visual_style = VISUAL_STYLES[next_vis_idx]
-    render_lucas_visual(
-        style=visual_style,
-        headline=str(gen.get("lucas_headline") or mike["theme"]),
-        subline=str(gen.get("lucas_subline") or "Story-first video editing for founders."),
-        bullets=as_list(gen.get("lucas_bullets"), ["Hook in 0:03", "Cut dead air", "Drive DMs"]),
-        handle=notes_data.get("brand_handle", "@dabasmitaedits"),
-        out_path="latest-visual.png"
-    )
+    post_visual = bool(notes_data.get("post_visual", False))
+    if post_visual:
+        next_vis_idx = (history.get("last_visual_index", -1) + 1) % len(VISUAL_STYLES)
+        history["last_visual_index"] = next_vis_idx
+        visual_style = VISUAL_STYLES[next_vis_idx]
+    else:
+        visual_style = "none"
+        print("Lucas is OFF (post_visual is false in my-notes.json): text-only post.")
+    if post_visual:
+        render_lucas_visual(
+            style=visual_style,
+            headline=str(gen.get("lucas_headline") or mike["theme"]),
+            subline=str(gen.get("lucas_subline") or "Story-first video editing for founders."),
+            bullets=as_list(gen.get("lucas_bullets"), ["Hook in 0:03", "Cut dead air", "Drive DMs"]),
+            handle=notes_data.get("brand_handle", "@dabasmitaedits"),
+            out_path="latest-visual.png"
+        )
 
     base_url = notes_data.get("github_pages_base_url", "").rstrip("/")
     # Cache-buster so Make.com / LinkedIn never grab yesterday's cached image from GitHub Pages
-    visual_url = f"{base_url}/latest-visual.png?v={int(time.time())}" if base_url else ""
+    visual_url = f"{base_url}/latest-visual.png?v={int(time.time())}" if (base_url and post_visual) else ""
     now_bst = datetime.now(BST).strftime("%Y-%m-%d %I:%M %p BST")
     default_scores = {"hook": 92, "voice": 93, "readability": 94}
     raw_scores = gen.get("eleven_scores") if isinstance(gen.get("eleven_scores"), dict) else {}
@@ -884,7 +890,7 @@ Return STRICT JSON with this exact schema:
         "audit_summary": (
             f"Zero em dashes verified. Eleven scored {qa_avg}/100 "
             f"({'after 1 D20 re-roll' if rerolled else 'on first pass'}). "
-            f"Lucas rendered '{visual_style}' (1080x1350 PNG)."
+            + (f"Lucas rendered '{visual_style}' (1080x1350 PNG)." if post_visual else "Text-only post (Lucas off).")
         ),
         "rolls": rolls,
         "bot_outputs": {
@@ -972,7 +978,7 @@ def publish_to_make():
     # so we never depend on GitHub Pages finishing its rebuild in time.
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     sha = os.environ.get("PUBLISH_SHA", "").strip()
-    if repo and sha and os.path.exists("latest-visual.png"):
+    if visual_url and repo and sha and os.path.exists("latest-visual.png"):
         visual_url = f"https://raw.githubusercontent.com/{repo}/{sha}/latest-visual.png"
 
     payload = {
