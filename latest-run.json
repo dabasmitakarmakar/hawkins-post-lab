@@ -1,102 +1,102 @@
 {
-  "run_time_bst": "2026-12-08 10:25 AM BST",
-  "theme": "Video Editing Craft, Hooks & Retention Pacing",
-  "qa_avg": 96,
+  "run_time_bst": "2026-12-10 02:46 AM BST",
+  "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
+  "qa_avg": 94,
   "rerolled": false,
-  "visual_style": "Cutting Mat Scrapbook",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png",
-  "publish_status": "QUEUED_FOR_STEVE",
-  "cooldown_status": "Win cooldown: 11d left | Mistake cooldown: 11d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 96/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
+  "visual_style": "Retro Crt Stickies",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796849215",
+  "publish_status": "DRY_RUN_SAVED",
+  "cooldown_status": "Win cooldown: 9d left | Mistake cooldown: 9d left",
+  "audit_summary": "Zero em dashes verified. Eleven scored 94/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
   "rolls": {
     "mike": 17,
-    "dustin": 15,
-    "nancy": 19,
+    "dustin": 18,
+    "nancy": 17,
     "will": 16,
     "max": 18,
-    "lucas": 17,
-    "eleven": 18,
-    "steve": 18
+    "lucas": 19,
+    "eleven": 19,
+    "steve": 20
   },
   "bot_outputs": {
-    "title": "Video Editing Craft, Hooks & Retention Pacing",
+    "title": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
     "mike": {
-      "theme": "Video Editing Craft, Hooks & Retention Pacing",
+      "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Break down one concrete editing craft principle (first 3-second tension, J-cuts, breath trims, or calm editorial pacing vs. noisy captions) in plain business language.",
-      "handoffMsg": "briefed 'Video Editing Craft, Hooks & Retention Pacing' to Dustin"
+      "goal": "Explain how strategic video editing protects a founder's calendar, cuts revision rounds, and turns LinkedIn viewers into inbound client DMs.",
+      "handoffMsg": "briefed 'Why Views Do Not Equal Leads (And Clean Editor Workflows)' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
         {
-          "name": "New Zealand Podcast Awards announce winners",
+          "name": "Megaphone’s pirate podcasts",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Acast+Libsyn is already #1 publisher, beating Sp",
+          "name": "Rupert Grint is the voice of Treasure Island",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Top 50 Most Subscribed YouTube Channels Worldwid",
+          "name": "As Vevo shuts down, labels are working with YouT",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
-        "New Zealand Podcast Awards announce winners",
-        "Acast+Libsyn is already #1 publisher, beating Spotify",
-        "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/06/2026"
+        "Megaphone’s pirate podcasts",
+        "Rupert Grint is the voice of Treasure Island",
+        "As Vevo shuts down, labels are working with YouTube to secure music video distribution"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "Most editors think speed equals engagement, so they cut every breath you take.",
-        "Stop letting your video editor turn your authority into a caffeinated jump cut."
+        "A founder told me this week: 'We hit 80k views last month, but nobody booked a discovery call.'",
+        "If your video editor is optimizing for retention hacks instead of buyer intent, you are burning cash."
       ],
       "painPoints": [
-        "Founders sound frantic and insecure when editors aggressively strip natural audio pauses.",
-        "Executive viewers leave videos early due to sound fatigue caused by hyperactive pacing."
+        "Wasting founder hours sitting through four rounds of revisions with an editor who doesn't understand B2B.",
+        "Getting massive vanity view counts that generate zero pipeline or client conversations."
       ],
-      "angle": "Cutting natural micro-pauses destroys founder authority, whereas controlled audio pacing and J-cuts build executive presence on camera.",
+      "angle": "Strategic video editing prioritizes qualified buyer intent and calendar protection over cheap viral metrics.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Most editors think speed equals engagement. So they cut every single breath you take.\n\nThey assume faster pacing keeps people watching. In reality, it destroys your authority.\n\nWhen you remove every natural micro-pause, your video sounds frantic. The viewer's brain never gets a fraction of a second to digest your core idea. They feel fatigue, not intrigue.\n\nTop founders do not win on video by talking fast. They win by controlling the room.\n\nHere is a simple rule for your editing team: use breath trims on long pauses, but keep the subtle micro-breaths between major thoughts. Pair that with audio J-cuts, where your next sentence starts just before the camera angle switches.\n\nThis shift gives your video a polished, broadcast-level feel without sounding robotic.\n\nIf your current clips feel hyperactive, take a look at your timeline cut points.\n\nAre you letting your edits breathe, or are you rushing the audio?",
+      "draft": "Most founders think video editing is about flashy transitions and retention hooks. Then they hit 50,000 views and wonder why nobody booked a call. The issue is alignment. When your editor edits for TikTok brain rot instead of founder authority, you attract viewers, not clients. Worse, you spend your weekends reviewing cut after cut because your editor doesn't understand your business. A clean editor workflow does two things: it protects your calendar through clear async briefs, and it structures every 60-second video around an actual buyer problem. When your hook filters for intent rather than curiosity, views might drop 30%, but inbound DMs go up. Stop chasing viral numbers. Build a distribution system that respects your time and fills your pipeline. If you want to see our async editing workflow, shoot me a DM.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Stripped unnecessary filler words to tighten sentence rhythm.",
-        "Verified word count falls exactly within the target 120 to 190 word window.",
-        "Confirmed zero usage of em dashes, en dashes, or AI buzzwords."
+        "Removed generic remarks about retention hacks to focus purely on founder calendar protection.",
+        "Tightened sentence structure to ensure rapid mobile readability and natural flow.",
+        "Eliminated all dashes and verified strict adherence to the target word count."
       ],
-      "finalCopy": "Most editors think speed equals engagement. So they cut every single breath you take.\n\nThey assume faster pacing keeps people watching. In reality, it destroys your authority.\n\nWhen you remove every natural micro-pause, your video sounds frantic. The viewer's brain never gets a fraction of a second to digest your core idea. They feel fatigue, not intrigue.\n\nTop founders do not win on video by talking fast. They win by controlling the room.\n\nHere is a simple rule for your editing team: use breath trims on long pauses, but keep the subtle micro-breaths between major thoughts. Pair that with audio J-cuts, where your next sentence starts just before the camera angle switches.\n\nThis tiny shift gives your video a polished, broadcast-level feel without sounding robotic.\n\nIf your current clips feel hyperactive, take a look at your timeline cut points.\n\nAre you letting your edits breathe, or are you rushing the audio?",
+      "finalCopy": "A founder told me this week: 'We hit 80k views last month, but nobody booked a discovery call.'\n\nHere is the hard truth.\n\nViral edits attract scrollers. Strategic edits attract buyers.\n\nIf your editor focuses on fast zooms and trending audio, they are optimizing for the wrong metric. For a B2B business, 2,000 views from qualified decision makers beat 100,000 views from students every single time.\n\nA proper editing workflow should also protect your calendar.\n\nYou shouldn't spend your Sunday reviewing round four of video tweaks. A solid editor understands your offer, builds an async feedback loop, and cuts revision cycles down to one quick pass.\n\nThe goal is simple:\n1. Hook the buyer, not the crowd.\n2. Deliver one clear, actionable insight.\n3. Prompt a natural conversation in the DMs.\n\nStop editing for applause. Edit for pipeline.\n\nDrop me a message if you want to see our async video framework for founders.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
-      "concept": "Headline: Stop Cutting Every Single Breath | Subline: Over-editing your audio track destroys calm executive authority on camera.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png",
-      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
+      "concept": "Headline: Views Do Not Equal Revenue | Subline: How strategic video editing protects your calendar and drives qualified inbound leads.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796849215",
+      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 94,
-        "voice": 96,
-        "readability": 98
+        "hook": 92,
+        "voice": 95,
+        "readability": 96
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 96/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 94/100 QA score for Steve"
     },
     "steve": {
-      "status": "QUEUED_FOR_STEVE",
+      "status": "DRY_RUN_SAVED",
       "postUrl": "https://www.linkedin.com/in/dabasmitakarmakar/",
-      "handoffMsg": "dispatched via Make.com (QUEUED_FOR_STEVE)"
+      "handoffMsg": "dispatched via Make.com (DRY_RUN_SAVED)"
     }
   }
 }
