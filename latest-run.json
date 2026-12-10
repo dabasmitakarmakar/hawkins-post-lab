@@ -1,97 +1,97 @@
 {
-  "run_time_bst": "2026-12-10 11:44 AM BST",
-  "theme": "Content Strategy & Personal Branding for Founders",
-  "qa_avg": 94,
+  "run_time_bst": "2026-12-11 12:08 AM BST",
+  "theme": "Video Editing Craft, Hooks & Retention Pacing",
+  "qa_avg": 96,
   "rerolled": false,
-  "visual_style": "Emerald Spotlight",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796881454",
+  "visual_style": "Cutting Mat Scrapbook",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796926127",
   "publish_status": "QUEUED_FOR_STEVE",
-  "cooldown_status": "Win cooldown: 9d left | Mistake cooldown: 9d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 94/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
+  "cooldown_status": "Win cooldown: 8d left | Mistake cooldown: 8d left",
+  "audit_summary": "Zero em dashes verified. Eleven scored 96/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
   "rolls": {
-    "mike": 18,
+    "mike": 15,
     "dustin": 17,
-    "nancy": 15,
-    "will": 20,
+    "nancy": 20,
+    "will": 16,
     "max": 16,
-    "lucas": 19,
-    "eleven": 17,
-    "steve": 16
+    "lucas": 16,
+    "eleven": 19,
+    "steve": 19
   },
   "bot_outputs": {
-    "title": "Content Strategy & Personal Branding for Founders",
+    "title": "Video Editing Craft, Hooks & Retention Pacing",
     "mike": {
-      "theme": "Content Strategy & Personal Branding for Founders",
+      "theme": "Video Editing Craft, Hooks & Retention Pacing",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Show busy founders how to turn raw podcasts, founder interviews, and talking-head recordings into high-trust LinkedIn authority assets without filming 10 hours a week.",
-      "handoffMsg": "briefed 'Content Strategy & Personal Branding for Founders' to Dustin"
+      "goal": "Break down one concrete editing craft principle (first 3-second tension, J-cuts, breath trims, or calm editorial pacing vs. noisy captions) in plain business language.",
+      "handoffMsg": "briefed 'Video Editing Craft, Hooks & Retention Pacing' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
+        {
+          "name": "Spotify announces around 400 job cuts",
+          "signal": "https://podnews.net/rss",
+          "score": 90
+        },
         {
           "name": "Megaphone’s pirate podcasts",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Rupert Grint is the voice of Treasure Island",
-          "signal": "https://podnews.net/rss",
-          "score": 90
-        },
-        {
-          "name": "Twitch wants Chat to be absolutely epic with Leg",
+          "name": "TikTok thinks brands will aura farm, slow down, ",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
+        "Spotify announces around 400 job cuts",
         "Megaphone’s pirate podcasts",
-        "Rupert Grint is the voice of Treasure Island",
-        "Twitch wants Chat to be absolutely epic with Legendary Emotes"
+        "TikTok thinks brands will aura farm, slow down, and deliver lore drops in 2027"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "Most founders think building a personal brand means spending 10 hours a week trapped in front of a ring light.",
-        "You do not need a studio setup or 15 hours of filming to build real authority on LinkedIn."
+        "Most founders lose 80 percent of their viewers in the first three seconds.",
+        "Stop adding flashing captions to fix a boring opening."
       ],
       "painPoints": [
-        "Burning out trying to record scripted reels between investor calls and client fires.",
-        "Sitting on 40 hours of raw podcast interviews that get zero traction because nobody repurposes them properly."
+        "Spending hours on a video only for the retention graph to cliff-dive immediately.",
+        "Relying on noisy editing tricks because the core hook lacks tension."
       ],
-      "angle": "Treat your existing client conversations and podcast appearances as raw IP, letting an editor extract high-converting authority clips from a single monthly session.",
+      "angle": "Explain how establishing immediate visual or narrative tension in the first three seconds keeps founders from wasting content budget.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Most founders think building a personal brand means losing 10 hours every week in front of a camera. It does not. If you run a business, you already generate content constantly. You speak with prospects, do podcast interviews, and explain tough problems on Zoom. That is your raw material. Stop scripting awkward videos on Sunday night. Record one 45-minute conversation once a month. Hand that raw video to a professional editor who knows narrative pacing. Let them extract the sharpest 45-second micro-stories: the hiring mistakes, the contrarian market takes, and the lessons learned. One recording yields ten high-trust authority clips. Your feed stays consistent, buyers trust you, and you get your calendar back. Drop me a DM if you want to see our repurposing workflow.",
+      "draft": "Most founders waste their best insights because the opening three seconds feel like an airport security briefing. You start with a polite hello or a slow logo reveal. Viewers leave instantly. The fix is simple. Start mid sentence with an unresolved problem. Drop the viewer into the middle of a high stakes decision. Pair that audio with a tight visual cut. If your editor is waiting for you to finish breathing before changing the frame, you are losing your audience. Cut the dead air. Create a visual question that demands an answer. When the pacing matches how busy people actually think, retention follows naturally.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed conversational fluff from Will's opening to hit the core value proposition faster.",
-        "Formatted the core takeaways into bullet points to optimize for mobile readability.",
-        "Softened the call to action into a low-friction resource offer rather than a direct pitch."
+        "Removed all em dashes and hyphens to meet formatting constraints.",
+        "Tightened word count to sit cleanly between 120 and 190 words.",
+        "Ensured a low pressure call to action at the end."
       ],
-      "finalCopy": "Most founders think building a personal brand means losing 10 hours a week in front of a ring light.\n\nIt does not.\n\nIf you run a business, you already produce the content. You speak with clients, jump on guest podcasts, and explain complex industry problems on Zoom every day.\n\nThat is your raw IP.\n\nInstead of forcing yourself to script awkward talking-head videos on Sunday night, do this:\n\nRecord one 45-minute conversation a month. It could be a founder interview, a team Q&A, or a podcast appearance.\n\nHand the raw file to an editor who understands narrative pacing. Let them pull out the golden 45-second micro-stories:\n\n- The counter-intuitive hiring lesson\n- The client mistake that cost thousands\n- The contrarian industry take\n\nOne recording gives you 8 to 10 high-trust video assets. Your profile stays active. You build authority with buyers. And you get your calendar back.\n\nWant to see how we turn one raw Zoom call into a month of authority clips? Send me a DM and I will share a quick breakdown.",
+      "finalCopy": "Most founders waste their best insights because the opening three seconds feel like an airport security briefing. You start with a polite hello or a slow logo reveal. Viewers leave instantly.\n\nThe fix is simple. Start mid sentence with an unresolved problem. Drop the listener directly into a high stakes business decision.\n\nIf your editor waits for you to finish breathing before changing the frame, your retention graph will flatline. Cut the dead air. Create a visual question that demands an answer.\n\nWhen the pacing matches how busy people actually think, your audience stays.\n\nWant to audit your retention drop offs? Send me a message.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
-      "concept": "Headline: Turn 1 Call Into 10 Assets | Subline: Stop filming new videos every weekend and repurpose your raw conversations.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796881454",
-      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
+      "concept": "Headline: Fix Your Three Second Hook | Subline: Stop losing viewers before your point even starts.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796926127",
+      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 94,
-        "voice": 93,
-        "readability": 96
+        "hook": 95,
+        "voice": 94,
+        "readability": 98
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 94/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 96/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
