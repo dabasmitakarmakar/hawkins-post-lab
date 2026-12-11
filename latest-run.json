@@ -1,97 +1,97 @@
 {
-  "run_time_bst": "2026-12-11 12:08 AM BST",
-  "theme": "Video Editing Craft, Hooks & Retention Pacing",
-  "qa_avg": 96,
+  "run_time_bst": "2026-12-11 01:38 PM BST",
+  "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
+  "qa_avg": 93,
   "rerolled": false,
-  "visual_style": "Cutting Mat Scrapbook",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796926127",
+  "visual_style": "Retro Crt Stickies",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796974732",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: 8d left | Mistake cooldown: 8d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 96/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
   "rolls": {
-    "mike": 15,
-    "dustin": 17,
-    "nancy": 20,
-    "will": 16,
+    "mike": 16,
+    "dustin": 19,
+    "nancy": 18,
+    "will": 19,
     "max": 16,
-    "lucas": 16,
-    "eleven": 19,
-    "steve": 19
+    "lucas": 19,
+    "eleven": 17,
+    "steve": 20
   },
   "bot_outputs": {
-    "title": "Video Editing Craft, Hooks & Retention Pacing",
+    "title": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
     "mike": {
-      "theme": "Video Editing Craft, Hooks & Retention Pacing",
+      "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Break down one concrete editing craft principle (first 3-second tension, J-cuts, breath trims, or calm editorial pacing vs. noisy captions) in plain business language.",
-      "handoffMsg": "briefed 'Video Editing Craft, Hooks & Retention Pacing' to Dustin"
+      "goal": "Explain how strategic video editing protects a founder's calendar, cuts revision rounds, and turns LinkedIn viewers into inbound client DMs.",
+      "handoffMsg": "briefed 'Why Views Do Not Equal Leads (And Clean Editor Workflows)' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
+        {
+          "name": "Spanish-speaking podcasters look for the money",
+          "signal": "https://podnews.net/rss",
+          "score": 90
+        },
         {
           "name": "Spotify announces around 400 job cuts",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Megaphone’s pirate podcasts",
-          "signal": "https://podnews.net/rss",
-          "score": 90
-        },
-        {
-          "name": "TikTok thinks brands will aura farm, slow down, ",
+          "name": "YouTube is officially rolling out dynamic thumbn",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
+        "Spanish-speaking podcasters look for the money",
         "Spotify announces around 400 job cuts",
-        "Megaphone’s pirate podcasts",
-        "TikTok thinks brands will aura farm, slow down, and deliver lore drops in 2027"
+        "YouTube is officially rolling out dynamic thumbnails. Their arrival is years in the making."
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "Most founders lose 80 percent of their viewers in the first three seconds.",
-        "Stop adding flashing captions to fix a boring opening."
+        "50,000 views on LinkedIn mean nothing if your inbox is completely empty.",
+        "If you are spending four hours reviewing video edits, your production workflow is broken."
       ],
       "painPoints": [
-        "Spending hours on a video only for the retention graph to cliff-dive immediately.",
-        "Relying on noisy editing tricks because the core hook lacks tension."
+        "Founders wasting valuable calendar hours stuck in round four of video revisions with junior editors.",
+        "Racking up vanity impressions on video posts that never translate into qualified client discovery calls."
       ],
-      "angle": "Explain how establishing immediate visual or narrative tension in the first three seconds keeps founders from wasting content budget.",
+      "angle": "Treat video editing as a pipeline asset that protects your time and directs buyer attention straight to your DMs.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Most founders waste their best insights because the opening three seconds feel like an airport security briefing. You start with a polite hello or a slow logo reveal. Viewers leave instantly. The fix is simple. Start mid sentence with an unresolved problem. Drop the viewer into the middle of a high stakes decision. Pair that audio with a tight visual cut. If your editor is waiting for you to finish breathing before changing the frame, you are losing your audience. Cut the dead air. Create a visual question that demands an answer. When the pacing matches how busy people actually think, retention follows naturally.",
+      "draft": "Getting views on LinkedIn does not mean you are getting deals. Many founders pay editors who know how to make clips look flashy, but do not understand business messaging. The founder ends up doing multiple revision rounds, fixing subtitles, and writing notes on timestamps. Then the video goes out, gets decent views, and zero leads come in. A real editor sets up a tight workflow where you record once, leave simple direction, and get back an edit that speaks to real buyers. Video is not entertainment for founders, it is lead generation.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed all em dashes and hyphens to meet formatting constraints.",
-        "Tightened word count to sit cleanly between 120 and 190 words.",
-        "Ensured a low pressure call to action at the end."
+        "Cut conversational fluff in the opening to get directly to the revenue problem.",
+        "Tightened the three core workflow pillars for mobile scanning.",
+        "Replaced generic advice with specific founder operational pain points."
       ],
-      "finalCopy": "Most founders waste their best insights because the opening three seconds feel like an airport security briefing. You start with a polite hello or a slow logo reveal. Viewers leave instantly.\n\nThe fix is simple. Start mid sentence with an unresolved problem. Drop the listener directly into a high stakes business decision.\n\nIf your editor waits for you to finish breathing before changing the frame, your retention graph will flatline. Cut the dead air. Create a visual question that demands an answer.\n\nWhen the pacing matches how busy people actually think, your audience stays.\n\nWant to audit your retention drop offs? Send me a message.",
+      "finalCopy": "Getting 50,000 views on LinkedIn feels great until you open your CRM:\n\nZero qualified calls.\n\nMost founders treat video editing as simple cosmetic polish. They pass raw files to a contractor, spend three hours marking up timestamps on version four, and wonder why the phone never rings.\n\nStrategic editing is not about flash or noisy sound effects. It is about pacing that retains buyers instead of passive scrollers.\n\nHere is what changes when your editing workflow is built for revenue:\n\n1. Minimal review cycles. Drop your raw footage in a folder, and the first cut is ready to publish. Your calendar stays protected.\n\n2. Conversion focused structure. We remove the dead air, frame the real problem, and anchor your offer before retention drops.\n\n3. High intent framing. You stop chasing viral vanity metrics and start pulling in peers who can actually buy.\n\nA disciplined editing system gives you back ten hours every week and turns views into qualified inbound DMs.\n\nSend me a DM if you want to audit your video workflow this week.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
-      "concept": "Headline: Fix Your Three Second Hook | Subline: Stop losing viewers before your point even starts.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796926127",
-      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
+      "concept": "Headline: Views Do Not Equal Pipeline | Subline: Build an editing workflow that drives real inbound deals.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796974732",
+      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 95,
+        "hook": 91,
         "voice": 94,
-        "readability": 98
+        "readability": 95
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 96/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 93/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
