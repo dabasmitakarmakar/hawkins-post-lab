@@ -1,9 +1,17 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 2,
-  "last_pillar_index": 3,
+  "last_visual_index": 3,
+  "last_pillar_index": 0,
   "runs": [
+    {
+      "date": "2026-12-12",
+      "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
+      "pillar": "expensive_edits_flop",
+      "visual_style": "editorial_poster",
+      "qa_avg": 95,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2026-12-11",
       "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",

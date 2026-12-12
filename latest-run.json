@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-11 01:38 PM BST",
-  "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
-  "qa_avg": 93,
+  "run_time_bst": "2026-12-12 01:45 PM BST",
+  "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
+  "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Retro Crt Stickies",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796974732",
+  "visual_style": "Editorial Poster",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797061510",
   "publish_status": "QUEUED_FOR_STEVE",
-  "cooldown_status": "Win cooldown: 8d left | Mistake cooldown: 8d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
+  "cooldown_status": "Win cooldown: 7d left | Mistake cooldown: 7d left",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
   "rolls": {
-    "mike": 16,
-    "dustin": 19,
-    "nancy": 18,
-    "will": 19,
-    "max": 16,
+    "mike": 17,
+    "dustin": 20,
+    "nancy": 17,
+    "will": 20,
+    "max": 17,
     "lucas": 19,
-    "eleven": 17,
+    "eleven": 19,
     "steve": 20
   },
   "bot_outputs": {
-    "title": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
+    "title": "Why Expensive Video Editors Still Deliver Flopping Videos",
     "mike": {
-      "theme": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
+      "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Explain how strategic video editing protects a founder's calendar, cuts revision rounds, and turns LinkedIn viewers into inbound client DMs.",
-      "handoffMsg": "briefed 'Why Views Do Not Equal Leads (And Clean Editor Workflows)' to Dustin"
+      "goal": "Explain why US and Australian business owners spend thousands on video editors yet their videos still get ignored, and how a story-first editor rescues retention and ROI.",
+      "handoffMsg": "briefed 'Why Expensive Video Editors Still Deliver Flopping Videos' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -40,7 +40,7 @@
           "score": 90
         },
         {
-          "name": "YouTube is officially rolling out dynamic thumbn",
+          "name": "Have you heard? Ninja’s last stream, YouTube’s n",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
@@ -48,50 +48,50 @@
       "trends": [
         "Spanish-speaking podcasters look for the money",
         "Spotify announces around 400 job cuts",
-        "YouTube is officially rolling out dynamic thumbnails. Their arrival is years in the making."
+        "Have you heard? Ninja’s last stream, YouTube’s new font, and GloZell’s ‘Christmas Story’"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "50,000 views on LinkedIn mean nothing if your inbox is completely empty.",
-        "If you are spending four hours reviewing video edits, your production workflow is broken."
+        "You just spent $3,000 on a video edit, and it died at 47 views.",
+        "Most high-ticket video editors edit for their showreel, not your pipeline."
       ],
       "painPoints": [
-        "Founders wasting valuable calendar hours stuck in round four of video revisions with junior editors.",
-        "Racking up vanity impressions on video posts that never translate into qualified client discovery calls."
+        "Spending thousands on kinetic typography and sound effects that still fail to hold retention past four seconds.",
+        "Receiving flashy video files that look like television commercials but produce zero qualified sales conversations."
       ],
-      "angle": "Treat video editing as a pipeline asset that protects your time and directs buyer attention straight to your DMs.",
+      "angle": "Expensive edits flop because visual noise cannot fix a broken narrative spine.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Getting views on LinkedIn does not mean you are getting deals. Many founders pay editors who know how to make clips look flashy, but do not understand business messaging. The founder ends up doing multiple revision rounds, fixing subtitles, and writing notes on timestamps. Then the video goes out, gets decent views, and zero leads come in. A real editor sets up a tight workflow where you record once, leave simple direction, and get back an edit that speaks to real buyers. Video is not entertainment for founders, it is lead generation.",
+      "draft": "Founders in the US and Australia are burning thousands on video editors every month, yet their engagement charts look flat. The problem is that most editors focus entirely on visual acrobatics like speed ramps and sound effects. When an audience leaves your video, it is not because the font looked bad. It is because the structure was boring. If you want videos that convert, you need story-first editing that hooks the brain before decorating the screen.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Cut conversational fluff in the opening to get directly to the revenue problem.",
-        "Tightened the three core workflow pillars for mobile scanning.",
-        "Replaced generic advice with specific founder operational pain points."
+        "Eliminate generic intro talk about market trends to get straight to viewer drop-off.",
+        "Strip out passive phrasing and ensure zero em dashes or corporate buzzwords exist.",
+        "Sharpen the contrast between motion graphic decoration and narrative pacing."
       ],
-      "finalCopy": "Getting 50,000 views on LinkedIn feels great until you open your CRM:\n\nZero qualified calls.\n\nMost founders treat video editing as simple cosmetic polish. They pass raw files to a contractor, spend three hours marking up timestamps on version four, and wonder why the phone never rings.\n\nStrategic editing is not about flash or noisy sound effects. It is about pacing that retains buyers instead of passive scrollers.\n\nHere is what changes when your editing workflow is built for revenue:\n\n1. Minimal review cycles. Drop your raw footage in a folder, and the first cut is ready to publish. Your calendar stays protected.\n\n2. Conversion focused structure. We remove the dead air, frame the real problem, and anchor your offer before retention drops.\n\n3. High intent framing. You stop chasing viral vanity metrics and start pulling in peers who can actually buy.\n\nA disciplined editing system gives you back ten hours every week and turns views into qualified inbound DMs.\n\nSend me a DM if you want to audit your video workflow this week.",
+      "finalCopy": "You just paid $3,000 for a slick promo video.\n\nIt has 3D tracking. Kinetic text. Sound design that shakes headphones.\n\nAnd after two days on LinkedIn, it has 47 views.\n\nHere is the hard truth most founders learn the expensive way:\n\nFancy software tricks do not hold attention. Story does.\n\nMost high-ticket video editors edit for their own portfolio, not your pipeline. They throw whip pans and zoom cuts at the screen every two seconds because they do not know how to fix a boring script.\n\nWhen an audience clicks away after four seconds, they are not judging your color grade. They are bored because nobody gave them a clear reason to care.\n\nA story-first editor cuts ruthlessly for retention. They strip the fluff, anchor your core message, and make the viewer feel understood before adding a single graphic.\n\nMotion graphics decorate attention. Narrative pacing earns it.\n\nIf your video assets are not generating pipeline, drop a link to your latest video below. I will tell you where people drop off.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
-      "concept": "Headline: Views Do Not Equal Pipeline | Subline: Build an editing workflow that drives real inbound deals.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1796974732",
-      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
+      "concept": "Headline: Why $3,000 Videos Still Flop | Subline: Fancy motion graphics cannot rescue a weak script.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797061510",
+      "handoffMsg": "rendered editorial_poster photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 91,
-        "voice": 94,
-        "readability": 95
+        "hook": 94,
+        "voice": 95,
+        "readability": 96
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 93/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
