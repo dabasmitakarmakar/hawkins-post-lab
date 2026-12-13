@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-12 01:45 PM BST",
-  "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
+  "run_time_bst": "2026-12-13 11:59 AM BST",
+  "theme": "Content Strategy & Personal Branding for Founders",
   "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Editorial Poster",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797061510",
+  "visual_style": "Emerald Spotlight",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797141579",
   "publish_status": "QUEUED_FOR_STEVE",
-  "cooldown_status": "Win cooldown: 7d left | Mistake cooldown: 7d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
+  "cooldown_status": "Win cooldown: 6d left | Mistake cooldown: 6d left",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
   "rolls": {
-    "mike": 17,
-    "dustin": 20,
-    "nancy": 17,
-    "will": 20,
+    "mike": 19,
+    "dustin": 19,
+    "nancy": 20,
+    "will": 18,
     "max": 17,
-    "lucas": 19,
-    "eleven": 19,
-    "steve": 20
+    "lucas": 15,
+    "eleven": 20,
+    "steve": 17
   },
   "bot_outputs": {
-    "title": "Why Expensive Video Editors Still Deliver Flopping Videos",
+    "title": "Content Strategy & Personal Branding for Founders",
     "mike": {
-      "theme": "Why Expensive Video Editors Still Deliver Flopping Videos",
+      "theme": "Content Strategy & Personal Branding for Founders",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Explain why US and Australian business owners spend thousands on video editors yet their videos still get ignored, and how a story-first editor rescues retention and ROI.",
-      "handoffMsg": "briefed 'Why Expensive Video Editors Still Deliver Flopping Videos' to Dustin"
+      "goal": "Show busy founders how to turn raw podcasts, founder interviews, and talking-head recordings into high-trust LinkedIn authority assets without filming 10 hours a week.",
+      "handoffMsg": "briefed 'Content Strategy & Personal Branding for Founders' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -54,41 +54,41 @@
     },
     "nancy": {
       "hooks": [
-        "You just spent $3,000 on a video edit, and it died at 47 views.",
-        "Most high-ticket video editors edit for their showreel, not your pipeline."
+        "You do not need 10 hours a week to build video authority on LinkedIn.",
+        "Stop filming new content when you are already sitting on 40 hours of raw audio."
       ],
       "painPoints": [
-        "Spending thousands on kinetic typography and sound effects that still fail to hold retention past four seconds.",
-        "Receiving flashy video files that look like television commercials but produce zero qualified sales conversations."
+        "Founders hate spending Sunday afternoons scripting and talking awkwardly into a cold lens.",
+        "High-value podcast appearances and team recordings sit unused on hard drives instead of generating inbound pipeline."
       ],
-      "angle": "Expensive edits flop because visual noise cannot fix a broken narrative spine.",
+      "angle": "Repurpose existing high-conviction client and podcast conversations into focused video assets instead of forcing unnatural studio recording sessions.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Founders in the US and Australia are burning thousands on video editors every month, yet their engagement charts look flat. The problem is that most editors focus entirely on visual acrobatics like speed ramps and sound effects. When an audience leaves your video, it is not because the font looked bad. It is because the structure was boring. If you want videos that convert, you need story-first editing that hooks the brain before decorating the screen.",
+      "draft": "Most founders think building authority on LinkedIn takes eight hours in front of a camera every single week. It really doesn't. If you host a podcast, appear as a guest, or run weekly client strategy calls, you are already sitting on gold. The real problem is just a bad workflow. Here is what you should do instead. Stop writing scripts from scratch. Take one recorded conversation where you solved a real bottleneck. Find three moments where your conviction was highest. Cut out the rambling, hook the viewer in the first three seconds, and format it for silent mobile viewing. One 40 minute conversation gives you five strong video assets. Your calendar stays open for actual business, and your profile builds trust while you sleep. Curious what your raw footage looks like as clips? Send me a DM.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Eliminate generic intro talk about market trends to get straight to viewer drop-off.",
-        "Strip out passive phrasing and ensure zero em dashes or corporate buzzwords exist.",
-        "Sharpen the contrast between motion graphic decoration and narrative pacing."
+        "Cut conversational filler words like 'really' and tightened the transition into the tactical steps.",
+        "Broke down dense paragraphs into crisp, single-idea mobile line breaks.",
+        "Polished the ending into a direct, low-pressure invitation that sounds like an experienced video partner."
       ],
-      "finalCopy": "You just paid $3,000 for a slick promo video.\n\nIt has 3D tracking. Kinetic text. Sound design that shakes headphones.\n\nAnd after two days on LinkedIn, it has 47 views.\n\nHere is the hard truth most founders learn the expensive way:\n\nFancy software tricks do not hold attention. Story does.\n\nMost high-ticket video editors edit for their own portfolio, not your pipeline. They throw whip pans and zoom cuts at the screen every two seconds because they do not know how to fix a boring script.\n\nWhen an audience clicks away after four seconds, they are not judging your color grade. They are bored because nobody gave them a clear reason to care.\n\nA story-first editor cuts ruthlessly for retention. They strip the fluff, anchor your core message, and make the viewer feel understood before adding a single graphic.\n\nMotion graphics decorate attention. Narrative pacing earns it.\n\nIf your video assets are not generating pipeline, drop a link to your latest video below. I will tell you where people drop off.",
+      "finalCopy": "Most founders think building authority on LinkedIn takes eight hours in front of a camera every week.\n\nIt does not.\n\nIf you host a podcast, appear as a guest, or run weekly client strategy calls, you are already sitting on gold. You just have a workflow problem.\n\nHere is the shift smart founders make:\n\nStop scripting generic advice from scratch.\nTake one recorded conversation where you solved a real business bottleneck.\nFind the three moments where your conviction was unmistakable.\nCut the rambling, hook the viewer in the first three seconds, and format it for silent mobile viewing.\n\nOne relaxed 40 minute conversation gives you five high trust video assets.\n\nYour calendar stays open for actual business.\nYour profile builds trust with buyers while you sleep.\n\nCurious what your existing raw footage could look like as LinkedIn clips? Send me a DM and let's take a look.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
-      "concept": "Headline: Why $3,000 Videos Still Flop | Subline: Fancy motion graphics cannot rescue a weak script.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797061510",
-      "handoffMsg": "rendered editorial_poster photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
+      "concept": "Headline: Turn Raw Recordings Into Pipeline | Subline: Zero scripting. Zero studio hours. Genuine founder authority.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797141579",
+      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 94,
-        "voice": 95,
-        "readability": 96
+        "hook": 93,
+        "voice": 96,
+        "readability": 95
       },
       "verdict": "APPROVED",
       "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
