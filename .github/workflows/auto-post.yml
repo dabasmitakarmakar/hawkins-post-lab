@@ -35,6 +35,7 @@ jobs:
         run: pip install pillow numpy
 
       - name: Run 8-Bot LinkedIn Pipeline
+        id: pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
@@ -44,6 +45,7 @@ jobs:
 
       - name: Commit overnight run & visual card to GitHub Pages
         id: commit
+        if: steps.pipeline.outputs.skipped != 'true'
         run: |
           git config user.name "Hawkins Post Lab Bot"
           git config user.email "bot@hawkins-post-lab.local"
@@ -58,6 +60,7 @@ jobs:
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Publish via Steve (Make.com webhook)
+        if: steps.pipeline.outputs.skipped != 'true'
         env:
           LINKEDIN_WEBHOOK_URL: ${{ secrets.LINKEDIN_WEBHOOK_URL }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}

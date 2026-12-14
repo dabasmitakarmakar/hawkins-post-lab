@@ -2,7 +2,6 @@
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
   "last_visual_index": 1,
-  "last_pillar_index": 2,
   "runs": [
     {
       "date": "2026-12-14",
@@ -116,5 +115,62 @@
       "qa_avg": 94,
       "status": "DRY_RUN_SAVED"
     }
-  ]
+  ],
+  "recent_posts": [
+    {
+      "date": "2026-12-14",
+      "topic": "Video Editing Craft, Hooks & Retention Pacing",
+      "headline": "Pacing Beats Noisy Edits",
+      "opener": "Most business videos do not lose viewers because the message is weak."
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Content Strategy & Personal Branding for Founders",
+      "headline": "Turn Raw Recordings Into Pipeline",
+      "opener": "Most founders think building authority on LinkedIn takes eight hours in front of a camera every week."
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Why Expensive Video Editors Still Deliver Flopping Videos",
+      "headline": "Why $3,000 Videos Still Flop",
+      "opener": "You just paid $3,000 for a slick promo video."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
+      "headline": "Views Do Not Equal Pipeline",
+      "opener": "Getting 50,000 views on LinkedIn feels great until you open your CRM:"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Video Editing Craft, Hooks & Retention Pacing",
+      "headline": "Fix Your Three Second Hook",
+      "opener": "Most founders waste their best insights because the opening three seconds feel like an airport security briefing. You start with a polite hello or a slow logo r"
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Content Strategy & Personal Branding for Founders",
+      "headline": "Turn 1 Call Into 10 Assets",
+      "opener": "Most founders think building a personal brand means losing 10 hours a week in front of a ring light."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Why Expensive Video Editors Still Deliver Flopping Videos",
+      "headline": "Why Expensive Edits Still Flop",
+      "opener": "You just paid an editor $3,000 for a batch of videos."
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Video Editing Craft, Hooks & Retention Pacing",
+      "headline": "Stop Cutting Every Single Breath",
+      "opener": "Most editors think speed equals engagement. So they cut every single breath you take."
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Content Strategy & Personal Branding for Founders",
+      "headline": "Stop filming from scratch.",
+      "opener": "You do not need to film ten hours of content every week to build trust on LinkedIn."
+    }
+  ],
+  "last_post_utc": "2026-12-14T05:42:16+00:00"
 }

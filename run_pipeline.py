@@ -37,28 +37,43 @@ LINKEDIN_WEBHOOK_URL = clean_webhook_url(os.environ.get("LINKEDIN_WEBHOOK_URL", 
 
 BST = timezone(timedelta(hours=6))
 
+# Broad lanes. Each day Gemini picks ONE specific, fresh subtopic inside the lane Mike chooses.
 CORE_PILLARS = [
-    {
-        "key": "expensive_edits_flop",
-        "title": "Why Expensive Video Editors Still Deliver Flopping Videos",
-        "brief": "Explain why US and Australian business owners spend thousands on video editors yet their videos still get ignored, and how a story-first editor rescues retention and ROI."
-    },
-    {
-        "key": "content_strategy_brand",
-        "title": "Content Strategy & Personal Branding for Founders",
-        "brief": "Show busy founders how to turn raw podcasts, founder interviews, and talking-head recordings into high-trust LinkedIn authority assets without filming 10 hours a week."
-    },
-    {
-        "key": "editing_craft_pacing",
-        "title": "Video Editing Craft, Hooks & Retention Pacing",
-        "brief": "Break down one concrete editing craft principle (first 3-second tension, J-cuts, breath trims, or calm editorial pacing vs. noisy captions) in plain business language."
-    },
-    {
-        "key": "business_roi_workflow",
-        "title": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
-        "brief": "Explain how strategic video editing protects a founder's calendar, cuts revision rounds, and turns LinkedIn viewers into inbound client DMs."
-    }
+    {"key": "expensive_edits_flop", "title": "Why Expensive Video Editors Still Deliver Flopping Videos",
+     "brief": "Why US and Australian business owners spend thousands on editing yet videos still get ignored, and how story-first editing rescues retention and ROI."},
+    {"key": "content_strategy_brand", "title": "Content Strategy & Personal Branding for Founders",
+     "brief": "How busy founders turn podcasts, interviews and talking-head recordings into LinkedIn authority without filming 10 hours a week."},
+    {"key": "editing_craft_pacing", "title": "Video Editing Craft, Hooks & Retention Pacing",
+     "brief": "One concrete editing craft principle (J-cuts, L-cuts, breath trims, pattern interrupts, b-roll timing, music beds, silence as a tool) explained in plain business language."},
+    {"key": "business_roi_workflow", "title": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
+     "brief": "How strategic editing protects a founder's calendar, cuts revision rounds, and turns viewers into inbound client DMs."},
+    {"key": "podcast_repurposing", "title": "Getting More Out Of Every Podcast Episode",
+     "brief": "Picking the right moments from long-form podcasts and webinars, clip selection, and why most repurposed clips feel random."},
+    {"key": "captions_sound", "title": "Captions, Sound And The Silent Scroll",
+     "brief": "Sound design, audio cleanup, captions and on-screen text: what actually helps comprehension and what is just noise."},
+    {"key": "storytelling_structure", "title": "Story Structure For Business Videos",
+     "brief": "Setup, tension and payoff in a 45-second business video; how to find the story inside a messy recording."},
+    {"key": "working_with_editor", "title": "How To Brief And Work With A Video Editor",
+     "brief": "Briefs, feedback, revision etiquette, file handoff and expectations that make founder-editor collaboration fast and painless."},
+    {"key": "myths_trends", "title": "Video Myths And Trends Worth Ignoring",
+     "brief": "A popular short-form trend or piece of advice that hurts B2B brands, and what to do instead."},
+    {"key": "behind_the_edit", "title": "Behind The Edit: A Real Timeline Decision",
+     "brief": "Walk through one specific edit decision (what was cut, moved or kept) and why it changed how the video landed."},
 ]
+
+POST_FORMATS = [
+    "short client story with a clear before and after",
+    "contrarian take that challenges common advice",
+    "myth vs reality",
+    "practical 3-step breakdown",
+    "behind-the-edit teardown of one decision",
+    "the mistake I see every week and the fix",
+    "simple framework with a memorable name",
+    "honest observation that ends with a genuine question to the reader",
+]
+
+# Openers the bot has worn out; Eleven rejects posts that start like this.
+WORN_OUT_OPENERS = ["most ", "here is the hard truth", "here's the hard truth"]
 
 BANNED_PHRASES = [
     "in today's fast-paced",
@@ -244,12 +259,19 @@ def run_mike(notes_data, history):
         brief = f"Turn this real personal {picked_note['type']} into a grounded LinkedIn lesson for US/AU founders: {picked_note['text']}"
         pillar_key = f"personal_{picked_note['type']}"
     else:
-        next_idx = (history.get("last_pillar_index", -1) + 1) % len(CORE_PILLARS)
-        history["last_pillar_index"] = next_idx
-        pillar = CORE_PILLARS[next_idx]
+        # Least-recently-used lane, so every lane gets a turn before any repeats
+        recent_keys = [r.get("pillar") for r in history.get("runs", [])]
+        def last_used(p):
+            return recent_keys.index(p["key"]) if p["key"] in recent_keys else 10_000
+        oldest = max(last_used(p) for p in CORE_PILLARS)
+        pillar = random.choice([p for p in CORE_PILLARS if last_used(p) == oldest])
         topic_title = pillar["title"]
         brief = pillar["brief"]
         pillar_key = pillar["key"]
+
+    fmt_idx = (history.get("last_format_index", -1) + 1) % len(POST_FORMATS)
+    history["last_format_index"] = fmt_idx
+    recent_posts = history.get("recent_posts", [])[:15]
 
     cooldown_status = (
         f"Win cooldown: {'Ready' if win_gap >= cooldown_days else f'{cooldown_days - win_gap}d left'} | "
@@ -261,6 +283,8 @@ def run_mike(notes_data, history):
         "pillar_key": pillar_key,
         "picked_note": picked_note,
         "cooldown_status": cooldown_status,
+        "post_format": POST_FORMATS[fmt_idx],
+        "recent_posts": recent_posts,
         "roll": random.randint(15, 20)
     }
 
@@ -727,8 +751,14 @@ def render_lucas_visual(style, headline, subline, bullets, handle="@dabasmitaedi
 # =============================================================================
 # BOT 7: ELEVEN (L5) - HARD ZERO-EM-DASH & ANTI-SLOP QA GATEKEEPER
 # =============================================================================
-def eleven_hard_audit(post_text):
+def eleven_hard_audit(post_text, recent_openers=()):
     violations = []
+    first = next((l.strip() for l in post_text.splitlines() if l.strip()), "").lower()
+    if any(first.startswith(o) for o in WORN_OUT_OPENERS):
+        violations.append("Opens with a worn-out line. Start with a specific moment, number, quote or claim instead.")
+    first4 = " ".join(re.findall(r"[a-z0-9']+", first)[:4])
+    if first4 and any(" ".join(re.findall(r"[a-z0-9']+", o.lower())[:4]) == first4 for o in recent_openers):
+        violations.append("Opening line repeats a recent post's opening. Write a different first line.")
     if re.search(r"[—–]|--", post_text):
         violations.append("Contains forbidden em dash or double hyphen.")
     lower = post_text.lower()
@@ -748,9 +778,37 @@ def sanitize_no_em_dash(text):
 # =============================================================================
 # MAIN 8-BOT PIPELINE RUNNER
 # =============================================================================
+MIN_HOURS_BETWEEN_POSTS = float(os.environ.get("MIN_HOURS_BETWEEN_POSTS", "20"))
+
+
+def set_step_output(key, value):
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as f:
+            f.write(f"{key}={value}\n")
+
+
+def recently_posted(history):
+    """True if a live post went out less than MIN_HOURS_BETWEEN_POSTS ago (stops GitHub's late cron double-posting)."""
+    last = history.get("last_post_utc")
+    if not last:
+        return False
+    try:
+        hours = (datetime.now(timezone.utc) - datetime.fromisoformat(last)).total_seconds() / 3600
+    except ValueError:
+        return False
+    print(f"Last live post was {hours:.1f}h ago.")
+    return hours < MIN_HOURS_BETWEEN_POSTS
+
+
 def run_full_pipeline():
     notes_data = load_json("my-notes.json", {"notes": [], "rss_feeds": []})
     history = load_json("history.json", {"runs": []})
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and recently_posted(history):
+        print("Skipping this scheduled run: today's post already went out (GitHub started this run late).")
+        set_step_output("skipped", "true")
+        return
+    set_step_output("skipped", "false")
 
     mike = run_mike(notes_data, history)
     rss_items = fetch_rss_items(notes_data.get("rss_feeds", []))
@@ -759,9 +817,17 @@ def run_full_pipeline():
     writer_prompt = f"""
 You are running a 4-bot LinkedIn content pipeline for a video editor targeting US and Australian founders, business owners, and creators.
 
-TODAY'S TOPIC BRIEF (from Mike):
+TODAY'S TOPIC LANE (from Mike):
 {mike['theme']}
 {mike['brief']}
+
+YOUR JOB FOR THE TOPIC: pick ONE specific, concrete subtopic inside this lane that has NOT been covered in the recent posts below.
+Use a fresh example, a fresh scenario and fresh numbers. If an industry signal below fits, build on it.
+
+POST FORMAT FOR TODAY: {mike['post_format']}
+
+RECENT POSTS ALREADY PUBLISHED (do NOT repeat their topic, angle, example, numbers, headline or opening line):
+{json.dumps(mike['recent_posts'], indent=2, ensure_ascii=False) if mike['recent_posts'] else "(none yet)"}
 
 FRESH INDUSTRY SIGNALS (from Dustin):
 {json.dumps(rss_items, indent=2)}
@@ -771,9 +837,11 @@ STRICT WRITING RULES (VIOLATION = INSTANT REJECTION):
 2. NEVER use AI clichés like "In today's fast-paced world", "Let's dive in", "Game-changer", "Delve", "Unlock", "Elevate", or "Supercharge".
 3. Write in a direct, human, grounded video editor voice talking to a busy Western founder.
 4. Keep the final LinkedIn post 120 to 190 words with crisp mobile line breaks and a natural, low-pressure CTA.
+5. Do NOT open with "Most ..." (Most founders, Most business owners, Most editors) or "Here is the hard truth". Open with a specific moment, number, quote or claim.
 
 Return STRICT JSON with this exact schema:
 {{
+  "topic_title": "the specific subtopic you chose, max 10 words",
   "nancy_hooks": ["hook 1", "hook 2"],
   "nancy_pain_points": ["pain 1", "pain 2"],
   "nancy_angle": "1 sentence angle",
@@ -792,12 +860,16 @@ Return STRICT JSON with this exact schema:
     if not isinstance(gen, dict):
         raise RuntimeError(f"Gemini returned unexpected JSON: {str(gen)[:300]}")
     final_copy = str(gen.get("max_final_copy") or gen.get("will_draft") or "").strip()
+    recent_openers = [p.get("opener", "") for p in mike["recent_posts"]]
+    specific_topic = str(gen.get("topic_title") or "").strip()
+    if specific_topic:
+        mike["theme"] = specific_topic
     if not final_copy:
         raise RuntimeError("Gemini returned no post text (max_final_copy was empty).")
     rerolled = False
 
     for _ in range(2):
-        violations = eleven_hard_audit(final_copy)
+        violations = eleven_hard_audit(final_copy, recent_openers)
         if not violations:
             break
         rerolled = True
@@ -814,8 +886,8 @@ Return STRICT JSON with this exact schema:
             break
 
     final_copy = sanitize_no_em_dash(final_copy)
-    if eleven_hard_audit(final_copy):
-        print(f"Warning: post still has QA issues after rewrites: {eleven_hard_audit(final_copy)}")
+    if eleven_hard_audit(final_copy, recent_openers):
+        print(f"Warning: post still has QA issues after rewrites: {eleven_hard_audit(final_copy, recent_openers)}")
 
     def as_list(v, fallback):
         if isinstance(v, list) and v:
@@ -946,6 +1018,16 @@ Return STRICT JSON with this exact schema:
         "status": publish_status
     })
     history["runs"] = history["runs"][:30]
+    if not DRY_RUN:
+        opener = next((l.strip() for l in final_copy.splitlines() if l.strip()), "")
+        history.setdefault("recent_posts", []).insert(0, {
+            "date": today_iso,
+            "topic": mike["theme"],
+            "headline": str(gen.get("lucas_headline") or ""),
+            "opener": opener[:160],
+        })
+        history["recent_posts"] = history["recent_posts"][:20]
+        history["last_post_utc"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     save_json("history.json", history)
     print(f"Done! {publish_status} | QA: {qa_avg}/100 | Visual: {visual_style}")
 

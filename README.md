@@ -50,3 +50,21 @@ Design a 1080x1350 background in Canva (texture, props, lighting: everything exc
 | Editorial poster | `canva_editorial_poster.png` | lower half (headline strips) |
 
 Fonts can be changed in `my-notes.json`, e.g. `"fonts": {"black": "Coolvetica Heavy.otf"}` (roles: black, extrabold, semibold, regular, serif, script).
+
+## Posting on time (Make.com trigger)
+
+GitHub's free scheduler often starts runs many hours late. For an exact posting time, let Make.com start the run:
+
+1. **GitHub token:** github.com > your photo > Settings > Developer settings > Personal access tokens > **Fine-grained tokens** > Generate new token. Repository access: **Only select repositories** > `hawkins-post-lab`. Permissions: **Actions: Read and write**. Copy the token.
+2. **Make.com:** Create a new scenario. Add **HTTP > Make a request**:
+   - URL: `https://api.github.com/repos/dabasmitakarmakar/hawkins-post-lab/actions/workflows/auto-post.yml/dispatches`
+   - Method: `POST`
+   - Headers: `Authorization` = `Bearer YOUR_TOKEN`, `Accept` = `application/vnd.github+json`, `User-Agent` = `hawkins-post-lab`
+   - Body type: Raw, Content type: JSON, Request content: `{"ref":"main","inputs":{"dry_run":"false"}}`
+3. Click the clock under the module: **Every day**, at the time you want (e.g. 21:15), and check the scenario time zone is **Asia/Dhaka** (Make > profile > Time zone). Save and turn the scenario ON.
+
+The GitHub schedule stays on as a backup. If it fires late after a post has already gone out (within 20 hours), it skips itself, so you never get two posts in a day.
+
+## How Mike picks topics
+
+Mike picks the topic lane used longest ago (10 lanes in `CORE_PILLARS`), rotates 8 post formats, and shows Gemini the last 15 published posts (`recent_posts` in `history.json`) so it does not repeat topics, examples or openings. Eleven rejects posts that open with "Most ..." or copy a recent opening line. Add your own wins, mistakes and discoveries to `notes` in `my-notes.json` to give Mike real stories to use.
