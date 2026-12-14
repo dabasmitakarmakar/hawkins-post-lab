@@ -778,7 +778,14 @@ def sanitize_no_em_dash(text):
 # =============================================================================
 # MAIN 8-BOT PIPELINE RUNNER
 # =============================================================================
-MIN_HOURS_BETWEEN_POSTS = float(os.environ.get("MIN_HOURS_BETWEEN_POSTS", "20"))
+POST_TIME_BDT = os.environ.get("POST_TIME_BDT", "21:15")   # when the post goes live, Bangladesh time
+PREP_WINDOW_HOURS = float(os.environ.get("PREP_WINDOW_HOURS", "5"))  # a scheduled run may start this long before and wait
+
+
+def post_target_today():
+    """Today's posting time in Bangladesh time (BST = UTC+6 in this file)."""
+    hh, mm = (int(x) for x in POST_TIME_BDT.split(":"))
+    return datetime.now(BST).replace(hour=hh, minute=mm, second=0, microsecond=0)
 
 
 def set_step_output(key, value):
@@ -788,24 +795,40 @@ def set_step_output(key, value):
             f.write(f"{key}={value}\n")
 
 
-def recently_posted(history):
-    """True if a live post went out less than MIN_HOURS_BETWEEN_POSTS ago (stops GitHub's late cron double-posting)."""
+def posted_today(history):
+    """True if today's (Bangladesh date) live post has already been made."""
     last = history.get("last_post_utc")
     if not last:
         return False
     try:
-        hours = (datetime.now(timezone.utc) - datetime.fromisoformat(last)).total_seconds() / 3600
+        return datetime.fromisoformat(last).astimezone(BST).date() == datetime.now(BST).date()
     except ValueError:
         return False
-    print(f"Last live post was {hours:.1f}h ago.")
-    return hours < MIN_HOURS_BETWEEN_POSTS
+
+
+def scheduled_run_should_skip(history):
+    """
+    GitHub starts scheduled runs hours late, so the workflow is triggered every hour.
+    Only a run that starts inside the prep window (or later the same evening, as a fallback)
+    makes the post; every other run exits in seconds.
+    """
+    if os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+        return None  # manual runs always go ahead
+    if posted_today(history):
+        return "today's post already went out"
+    now = datetime.now(BST)
+    target = post_target_today()
+    if now < target - timedelta(hours=PREP_WINDOW_HOURS):
+        return f"too early (now {now:%H:%M} BDT, posting window opens {(target - timedelta(hours=PREP_WINDOW_HOURS)):%H:%M} BDT)"
+    return None
 
 
 def run_full_pipeline():
     notes_data = load_json("my-notes.json", {"notes": [], "rss_feeds": []})
     history = load_json("history.json", {"runs": []})
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and recently_posted(history):
-        print("Skipping this scheduled run: today's post already went out (GitHub started this run late).")
+    reason = scheduled_run_should_skip(history)
+    if reason:
+        print(f"Skipping this scheduled run: {reason}.")
         set_step_output("skipped", "true")
         return
     set_step_output("skipped", "false")
@@ -1037,6 +1060,11 @@ def publish_to_make():
     if DRY_RUN:
         print("DRY_RUN is on: skipping Make.com publish.")
         return
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        wait = (post_target_today() - datetime.now(BST)).total_seconds()
+        if wait > 0:
+            print(f"Post is ready. Waiting {wait / 3600:.1f}h until {POST_TIME_BDT} BDT to publish...")
+            time.sleep(wait)
     if not LINKEDIN_WEBHOOK_URL:
         raw = os.environ.get("LINKEDIN_WEBHOOK_URL", "")
         if raw.strip():

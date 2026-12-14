@@ -51,19 +51,16 @@ Design a 1080x1350 background in Canva (texture, props, lighting: everything exc
 
 Fonts can be changed in `my-notes.json`, e.g. `"fonts": {"black": "Coolvetica Heavy.otf"}` (roles: black, extrabold, semibold, regular, serif, script).
 
-## Posting on time (Make.com trigger)
+## Posting on time
 
-GitHub's free scheduler often starts runs many hours late. For an exact posting time, let Make.com start the run:
+GitHub's free scheduler often starts runs hours late, so the workflow is triggered **every hour** and the script decides:
 
-1. **GitHub token:** github.com > your photo > Settings > Developer settings > Personal access tokens > **Fine-grained tokens** > Generate new token. Repository access: **Only select repositories** > `hawkins-post-lab`. Permissions: **Actions: Read and write**. Copy the token.
-2. **Make.com:** Create a new scenario. Add **HTTP > Make a request**:
-   - URL: `https://api.github.com/repos/dabasmitakarmakar/hawkins-post-lab/actions/workflows/auto-post.yml/dispatches`
-   - Method: `POST`
-   - Headers: `Authorization` = `Bearer YOUR_TOKEN`, `Accept` = `application/vnd.github+json`, `User-Agent` = `hawkins-post-lab`
-   - Body type: Raw, Content type: JSON, Request content: `{"ref":"main","inputs":{"dry_run":"false"}}`
-3. Click the clock under the module: **Every day**, at the time you want (e.g. 21:15), and check the scenario time zone is **Asia/Dhaka** (Make > profile > Time zone). Save and turn the scenario ON.
+- More than 5 hours before posting time: exits in seconds (a green run that did nothing).
+- Within 5 hours of posting time: writes the post and image, then **waits** and publishes at exactly 21:15 Bangladesh time.
+- Missed the window but still the same evening: publishes straight away.
+- Already posted today: exits.
 
-The GitHub schedule stays on as a backup. If it fires late after a post has already gone out (within 20 hours), it skips itself, so you never get two posts in a day.
+Change the time with the `POST_TIME_BDT` variable (Settings > Secrets and variables > Actions > Variables, e.g. `21:15`) or in `run_pipeline.py`. Manual runs from the Actions tab always run immediately. No extra Make.com scenario or website is needed.
 
 ## How Mike picks topics
 

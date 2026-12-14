@@ -2,7 +2,9 @@ name: Hawkins Post Lab Auto-Runner
 
 on:
   schedule:
-    - cron: '17 15 * * *'
+    # GitHub starts scheduled runs hours late, so try every hour; the script only
+    # posts once a day, waiting until POST_TIME_BDT (21:15 Bangladesh time).
+    - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -21,7 +23,7 @@ concurrency:
 jobs:
   run-wheeler-basement:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 360
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -39,6 +41,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
+          POST_TIME_BDT: ${{ vars.POST_TIME_BDT || '21:15' }}
           LINKEDIN_WEBHOOK_URL: ${{ secrets.LINKEDIN_WEBHOOK_URL }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python run_pipeline.py
@@ -65,6 +68,7 @@ jobs:
           LINKEDIN_WEBHOOK_URL: ${{ secrets.LINKEDIN_WEBHOOK_URL }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           PUBLISH_SHA: ${{ steps.commit.outputs.sha }}
+          POST_TIME_BDT: ${{ vars.POST_TIME_BDT || '21:15' }}
         run: |
-          sleep 15
+          sleep 10
           python run_pipeline.py --publish-only
