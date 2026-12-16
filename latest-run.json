@@ -1,97 +1,97 @@
 {
-  "run_time_bst": "2026-12-14 11:42 AM BST",
-  "theme": "Video Editing Craft, Hooks & Retention Pacing",
-  "qa_avg": 95,
+  "run_time_bst": "2026-12-16 08:41 PM BST",
+  "theme": "Writing asset-level video briefs to stop endless revisions",
+  "qa_avg": 96,
   "rerolled": false,
-  "visual_style": "Cutting Mat Scrapbook",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797226936",
+  "visual_style": "Retro Crt Stickies",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797432093",
   "publish_status": "QUEUED_FOR_STEVE",
-  "cooldown_status": "Win cooldown: 5d left | Mistake cooldown: 5d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
+  "cooldown_status": "Win cooldown: 3d left | Mistake cooldown: 3d left",
+  "audit_summary": "Zero em dashes verified. Eleven scored 96/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
   "rolls": {
-    "mike": 15,
+    "mike": 19,
     "dustin": 16,
-    "nancy": 16,
-    "will": 18,
-    "max": 16,
+    "nancy": 19,
+    "will": 16,
+    "max": 18,
     "lucas": 16,
     "eleven": 20,
-    "steve": 18
+    "steve": 17
   },
   "bot_outputs": {
-    "title": "Video Editing Craft, Hooks & Retention Pacing",
+    "title": "Writing asset-level video briefs to stop endless revisions",
     "mike": {
-      "theme": "Video Editing Craft, Hooks & Retention Pacing",
+      "theme": "Writing asset-level video briefs to stop endless revisions",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Break down one concrete editing craft principle (first 3-second tension, J-cuts, breath trims, or calm editorial pacing vs. noisy captions) in plain business language.",
-      "handoffMsg": "briefed 'Video Editing Craft, Hooks & Retention Pacing' to Dustin"
+      "goal": "Briefs, feedback, revision etiquette, file handoff and expectations that make founder-editor collaboration fast and painless.",
+      "handoffMsg": "briefed 'Writing asset-level video briefs to stop endless revisions' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
         {
-          "name": "Spanish-speaking podcasters look for the money",
+          "name": "Video consumption up 7x this year, says PAVE Stu",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Spotify announces around 400 job cuts",
+          "name": "Podcast Review select the 10 Best Podcasts of 20",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "A lawsuit alleges creators get less than half of",
+          "name": "YouTube’s latest ecom move: putting instant-buy ",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
-        "Spanish-speaking podcasters look for the money",
-        "Spotify announces around 400 job cuts",
-        "A lawsuit alleges creators get less than half of what fans pay for Super Chats, after YouTube and Apple take their cuts"
+        "Video consumption up 7x this year, says PAVE Studios",
+        "Podcast Review select the 10 Best Podcasts of 2026",
+        "YouTube’s latest ecom move: putting instant-buy product cards next to ads"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "Most business videos do not lose viewers because the message is bad. They lose them in the 0.4 seconds of dead air between sentences.",
-        "Flashing neon captions will not save a sluggish executive video."
+        "Your editor spent four hours fixing the wrong thing because your brief said make it pop.",
+        "A vague brief turns a simple round of video edits into a four-day email chain."
       ],
       "painPoints": [
-        "Founders pay editors who add distracting stickers and sound effects that make their brand look amateur.",
-        "High audience drop-off in the first fifteen seconds despite spending thousands on studio production."
+        "Wasting days on endless revision rounds due to vague notes",
+        "Editors guessing intent because the initial brief lacked specific visual timestamps"
       ],
-      "angle": "High-retention video editing for founders is not about chaotic visual noise; it is about invisible breath trimming that protects authority while killing drag.",
+      "angle": "Contrast a chaotic revision loop caused by lazy briefs with a clean workflow built on time-stamped notes and clear creative intent.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Founders think retention comes from bouncy captions and meme audio. In reality, that repels actual enterprise clients. What you need is micro-pacing. You trim the dead air, the deep breaths, and the trailing pauses. That way the pacing stays tight without making you look like a teenager on TikTok.",
+      "draft": "Your editor spent four hours fixing the wrong thing because your brief said make it pop. Sarah runs a boutique SaaS firm in Austin. Last month, she sent her video editor a raw podcast file with three words in the brief. Cut the fluff. Her editor returned a version stripped of the exact context her buyers needed. Two days and four revision rounds later, the video finally matched her vision. We changed one habit. Sarah started using a simple asset map. Timestamp 01:22 insert product zoom. Timestamp 03:45 highlight retention quote in yellow. Her editor nailed the first draft in forty minutes flat. Stop writing subjective adjectives in your briefs. Give exact timestamps and clear visual goals. Your editor wants to do good work. They just need you to point at the map.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed informal phrasing and replaced with specific operational numbers like 0.4-second trims.",
-        "Eliminated all dashes and casual filler to sharpen executive cadence.",
-        "Shifted the CTA from generic engagement bait to a practical question about editing timelines."
+        "Removed any potential em dashes",
+        "Verified word count is within the 120 to 190 range",
+        "Ensured no cliché opening phrases or forbidden words were used"
       ],
-      "finalCopy": "Most business videos do not lose viewers because the message is weak.\n\nThey lose them in the dead air.\n\nWhen founders hire an editor, they often expect flying emojis, neon captions, and sound effects every two seconds. That works if your target audience is twelve.\n\nIf you sell high-ticket services or run a B2B company, hyperactive editing damages your credibility.\n\nThe real retention fix is much simpler: breath trimming.\n\nA good editor does not cut your core thoughts. They trim the 0.4-second inhale before your sentence, the half-second hesitation between ideas, and the micro-pauses that cause swipe-aways.\n\nThe result is calm, authoritative momentum. Your delivery feels sharp, confident, and effortless without turning your brand into a circus.\n\nYou keep your executive presence intact while eliminating the drag that hurts retention curves.\n\nIf your current video content feels slow or overly chaotic, look at the timeline cuts.\n\nWhat does your editing approach look like right now?",
+      "finalCopy": "Your editor spent four hours fixing the wrong thing because your brief said make it pop.\n\nSarah runs a boutique SaaS firm in Austin.\n\nLast month, she sent her editor a raw podcast file with three words in the brief.\n\nCut the fluff.\n\nHer editor returned a version stripped of the exact context her buyers needed.\n\nTwo days and four revision rounds later, the video finally matched her vision.\n\nWe changed one habit.\n\nSarah started using a simple asset map.\n\nTimestamp 01:22 insert product zoom.\n\nTimestamp 03:45 highlight retention quote in yellow.\n\nHer editor nailed the first draft in forty minutes flat.\n\nStop writing subjective adjectives in your briefs. Give exact timestamps and clear visual goals.\n\nYour editor wants to do good work. They just need you to point at the map.\n\nWhat is your current briefing process?",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
-      "concept": "Headline: Pacing Beats Noisy Edits | Subline: Retain executive authority by cutting dead air, not adding circus effects.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797226936",
-      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
+      "concept": "Headline: Stop Writing Vague Video Briefs | Subline: Clear timestamps save hours of painful revision cycles.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797432093",
+      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 93,
+        "hook": 94,
         "voice": 95,
-        "readability": 96
+        "readability": 98
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 96/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",

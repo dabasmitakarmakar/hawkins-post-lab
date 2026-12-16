@@ -1,8 +1,16 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 1,
+  "last_visual_index": 2,
   "runs": [
+    {
+      "date": "2026-12-16",
+      "theme": "Writing asset-level video briefs to stop endless revisions",
+      "pillar": "working_with_editor",
+      "visual_style": "retro_crt_stickies",
+      "qa_avg": 96,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2026-12-14",
       "theme": "Video Editing Craft, Hooks & Retention Pacing",
@@ -118,6 +126,12 @@
   ],
   "recent_posts": [
     {
+      "date": "2026-12-16",
+      "topic": "Writing asset-level video briefs to stop endless revisions",
+      "headline": "Stop Writing Vague Video Briefs",
+      "opener": "Your editor spent four hours fixing the wrong thing because your brief said make it pop."
+    },
+    {
       "date": "2026-12-14",
       "topic": "Video Editing Craft, Hooks & Retention Pacing",
       "headline": "Pacing Beats Noisy Edits",
@@ -172,5 +186,6 @@
       "opener": "You do not need to film ten hours of content every week to build trust on LinkedIn."
     }
   ],
-  "last_post_utc": "2026-12-14T05:42:16+00:00"
+  "last_post_utc": "2026-12-16T14:41:33+00:00",
+  "last_format_index": 0
 }
