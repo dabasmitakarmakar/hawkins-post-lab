@@ -1,87 +1,87 @@
 {
-  "run_time_bst": "2026-12-17 04:16 PM BST",
-  "theme": "The 30-Second Video Rule Hurting B2B Founders",
+  "run_time_bst": "2026-12-18 09:53 PM BST",
+  "theme": "Myth vs Reality: Finding High-Converting Podcast Clips",
   "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Editorial Poster",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797502561",
+  "visual_style": "Emerald Spotlight",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797609191",
   "publish_status": "QUEUED_FOR_STEVE",
-  "cooldown_status": "Win cooldown: 2d left | Mistake cooldown: 2d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
+  "cooldown_status": "Win cooldown: 1d left | Mistake cooldown: 1d left",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
   "rolls": {
-    "mike": 16,
-    "dustin": 16,
-    "nancy": 18,
+    "mike": 15,
+    "dustin": 15,
+    "nancy": 20,
     "will": 16,
-    "max": 19,
-    "lucas": 19,
-    "eleven": 17,
-    "steve": 19
+    "max": 17,
+    "lucas": 20,
+    "eleven": 18,
+    "steve": 16
   },
   "bot_outputs": {
-    "title": "The 30-Second Video Rule Hurting B2B Founders",
+    "title": "Myth vs Reality: Finding High-Converting Podcast Clips",
     "mike": {
-      "theme": "The 30-Second Video Rule Hurting B2B Founders",
+      "theme": "Myth vs Reality: Finding High-Converting Podcast Clips",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "A popular short-form trend or piece of advice that hurts B2B brands, and what to do instead.",
-      "handoffMsg": "briefed 'The 30-Second Video Rule Hurting B2B Founders' to Dustin"
+      "goal": "Picking the right moments from long-form podcasts and webinars, clip selection, and why most repurposed clips feel random.",
+      "handoffMsg": "briefed 'Myth vs Reality: Finding High-Converting Podcast Clips' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
         {
-          "name": "Video consumption up 7x this year, says PAVE Stu",
+          "name": "Podcast hosting companies give wrapup stats for ",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Podcast Review select the 10 Best Podcasts of 20",
+          "name": "Consistent badges and buttons to promote your sh",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "With “Creators Call,” Apple gets some FaceTime w",
+          "name": "Fox Creator Studios is turning brands into “co-s",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
-        "Video consumption up 7x this year, says PAVE Studios",
-        "Podcast Review select the 10 Best Podcasts of 2026",
-        "With “Creators Call,” Apple gets some FaceTime with rising artists (and teaches them a thing or two)"
+        "Podcast hosting companies give wrapup stats for the year",
+        "Consistent badges and buttons to promote your show",
+        "Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "A marketing agency just told an Australian SaaS founder to keep every video under 28 seconds.",
-        "Short videos bring fast vanity views, but they quietly destroy high ticket deal flow."
+        "A B2B founder sent me a 58-minute interview yesterday with six auto-generated clips attached.",
+        "Six random podcast clips will not build your pipeline if none of them make sense without context."
       ],
       "painPoints": [
-        "Founders trimming out critical context and proof to hit arbitrary TikTok style duration limits",
-        "Attracting passive consumer scrollers instead of qualified enterprise buyers who need real solutions"
+        "Auto-clipping tools grabbing context-free banter that confuses prospective clients",
+        "Founders publishing high-volume short clips that generate noise but zero qualified inbound"
       ],
-      "angle": "Consumer short-form advice prioritizes rapid watch completion over the nuance and authority B2B buyers require to make purchasing decisions.",
+      "angle": "Contrast the myth of clipping loud, shocking soundbites against the reality of clipping complete, standalone problem-solving units.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "A marketing agency just told an Australian SaaS founder to keep every video under 28 seconds. The logic seemed sound on paper: modern people supposedly have short attention spans. The result? 14,000 random views and zero qualified discovery calls. Here is what consumer advice gets wrong about B2B content: Enterprise buyers do not buy software or consulting from a 20-second punchline. They buy because you clearly explained how to solve an expensive, messy problem. When you artificially squeeze an insight into half a minute, you cut the nuance. You cut the proof. You end up sounding like every other generic tips creator on LinkedIn. Video consumption data is shifting toward substance. Serious decision makers will happily watch a focused 90-second teardown if it saves them weeks of pain. Stop treating your buyers like teenagers scrolling before bed. Give your ideas room to breathe. Explain the context, show the friction, and deliver the answer. Are your video clips running too short to show real depth?",
+      "draft": "A B2B founder sent me a 58-minute interview yesterday with six auto-generated clips attached. Every clip started mid-sentence, had people laughing at an inside joke, and cut off before the lesson.\n\nHere is the myth:\nThe best podcast clips are loud, high-energy soundbites that shock people scrolling by.\n\nHere is the reality:\nNobody buys your services from a punchline they do not understand.\n\nWhen you cut a 45-second video from a long episode, it has to stand on its own feet. If a viewer has to guess what problem sparked the discussion, you lost them.\n\nGood clip selection is simple:\n1. Hook the exact question your buyer is asking.\n2. Deliver the answer clearly.\n3. Cut before the chat wanders off.\n\nOne clear insight builds more trust than ten random rants.\n\nGo back to your last recording and find the moment you solved one real problem. That is your clip.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed 'on paper' and 'supposedly' to tighten the opening narrative punch.",
-        "Replaced vague phrasing around content tips with direct contrast between punchlines and problem solving.",
-        "Ensured line breaks create effortless reading on mobile screens without relying on any dash punctuation."
+        "Replaced vague phrasing about lessons with a concrete buyer question focus.",
+        "Tightened the three-step framework for faster scanning on mobile screens.",
+        "Checked and confirmed zero em dashes or banned AI buzzwords exist in the text."
       ],
-      "finalCopy": "A marketing agency just told an Australian SaaS founder to keep every video under 28 seconds.\n\nThe logic seemed sound: people have short attention spans.\n\nThe result? 14,000 random views and zero qualified discovery calls.\n\nHere is what consumer advice gets wrong about B2B:\n\nEnterprise buyers do not buy software or consulting from a 20-second punchline. They buy because you clearly explained how to solve an expensive, messy problem.\n\nWhen you artificially squeeze an insight into half a minute, you cut the nuance. You cut the actual proof. You end up sounding like every other generic tips creator on the feed.\n\nVideo consumption is shifting toward substance. Serious decision makers will happily watch a focused 90-second teardown if it saves them six weeks of pain.\n\nStop treating your buyers like teenagers scrolling before bed.\n\nGive your ideas room to breathe. Explain the context, show the friction, and deliver the answer.\n\nAre your video clips running too short to show real depth?",
+      "finalCopy": "A B2B founder sent me a 58-minute interview yesterday with six auto-generated clips attached.\n\nEvery single clip started mid-sentence, featured loud laughter, and ended with zero context.\n\nHere is the myth:\nThe best podcast clips are high-energy soundbites that shock people scrolling the feed.\n\nHere is the reality:\nNobody buys from a punchline they do not understand.\n\nWhen you pull a 40-second clip out of an hour-long chat, it must stand on its own feet. If a viewer has to ask who is speaking or what problem sparked the conversation, you lost them.\n\nGreat clip selection follows one clean filter:\n1. Hook the exact question a buyer is struggling with today.\n2. Deliver the tactical solve in plain English.\n3. Cut before the conversation wanders back into inside jokes.\n\nOne self-contained insight builds more trust than ten chaotic rants.\n\nTake your last episode and listen for the quiet moment you solved a client problem. That is your clip.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
-      "concept": "Headline: Kill The 30 Second Rule | Subline: B2B buyers want substantive breakdowns, not rushed punchlines.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797502561",
-      "handoffMsg": "rendered editorial_poster photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
+      "concept": "Headline: Loud Clips Do Not Convert | Subline: Why self-contained answers beat noisy podcast soundbites every time.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797609191",
+      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
