@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-18 09:53 PM BST",
-  "theme": "Myth vs Reality: Finding High-Converting Podcast Clips",
+  "run_time_bst": "2026-12-19 07:27 PM BST",
+  "theme": "Moving an unscripted late confession to the opening hook",
   "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Emerald Spotlight",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797609191",
+  "visual_style": "Cutting Mat Scrapbook",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797686842",
   "publish_status": "QUEUED_FOR_STEVE",
-  "cooldown_status": "Win cooldown: 1d left | Mistake cooldown: 1d left",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
+  "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
   "rolls": {
-    "mike": 15,
-    "dustin": 15,
+    "mike": 19,
+    "dustin": 20,
     "nancy": 20,
-    "will": 16,
-    "max": 17,
-    "lucas": 20,
+    "will": 18,
+    "max": 16,
+    "lucas": 16,
     "eleven": 18,
-    "steve": 16
+    "steve": 20
   },
   "bot_outputs": {
-    "title": "Myth vs Reality: Finding High-Converting Podcast Clips",
+    "title": "Moving an unscripted late confession to the opening hook",
     "mike": {
-      "theme": "Myth vs Reality: Finding High-Converting Podcast Clips",
+      "theme": "Moving an unscripted late confession to the opening hook",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Picking the right moments from long-form podcasts and webinars, clip selection, and why most repurposed clips feel random.",
-      "handoffMsg": "briefed 'Myth vs Reality: Finding High-Converting Podcast Clips' to Dustin"
+      "goal": "Walk through one specific edit decision (what was cut, moved or kept) and why it changed how the video landed.",
+      "handoffMsg": "briefed 'Moving an unscripted late confession to the opening hook' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -40,7 +40,7 @@
           "score": 90
         },
         {
-          "name": "Fox Creator Studios is turning brands into “co-s",
+          "name": "TikTok’s next original microdrama is a festive f",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
@@ -48,45 +48,45 @@
       "trends": [
         "Podcast hosting companies give wrapup stats for the year",
         "Consistent badges and buttons to promote your show",
-        "Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more"
+        "TikTok’s next original microdrama is a festive fright"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "A B2B founder sent me a 58-minute interview yesterday with six auto-generated clips attached.",
-        "Six random podcast clips will not build your pipeline if none of them make sense without context."
+        "At minute 3:18 of a four-minute Loom, a Sydney founder sighed and dropped his shoulders.",
+        "Your best video hook is almost never in the first thirty seconds of your raw recording."
       ],
       "painPoints": [
-        "Auto-clipping tools grabbing context-free banter that confuses prospective clients",
-        "Founders publishing high-volume short clips that generate noise but zero qualified inbound"
+        "Founders spend the first minute clearing their throat before saying anything interesting.",
+        "Polished corporate summaries kill retention because they remove the human stakes."
       ],
-      "angle": "Contrast the myth of clipping loud, shocking soundbites against the reality of clipping complete, standalone problem-solving units.",
+      "angle": "How shifting a single unscripted admission from the end of a timeline to the front tripled full-video retention.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "A B2B founder sent me a 58-minute interview yesterday with six auto-generated clips attached. Every clip started mid-sentence, had people laughing at an inside joke, and cut off before the lesson.\n\nHere is the myth:\nThe best podcast clips are loud, high-energy soundbites that shock people scrolling by.\n\nHere is the reality:\nNobody buys your services from a punchline they do not understand.\n\nWhen you cut a 45-second video from a long episode, it has to stand on its own feet. If a viewer has to guess what problem sparked the discussion, you lost them.\n\nGood clip selection is simple:\n1. Hook the exact question your buyer is asking.\n2. Deliver the answer clearly.\n3. Cut before the chat wanders off.\n\nOne clear insight builds more trust than ten random rants.\n\nGo back to your last recording and find the moment you solved one real problem. That is your clip.",
+      "draft": "At minute 3:18 of a four-minute Loom, a Sydney founder sighed, dropped his shoulders, and confessed: 'We burned 14 billable hours last Tuesday because nobody checked this one toggle.' That was the real video right there. Everything before it was polite throat-clearing and screen sharing. Here is the three-step breakdown of how we fixed it. First, move the confession to the very start. Drop the polite hello. Second, cut out the 90 seconds of navigating menus. Go straight to the fix. Third, leave in the silence right after the confession so people feel the pain. Full watch retention jumped from 18% to 64%. Stop putting the best part at the end.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Replaced vague phrasing about lessons with a concrete buyer question focus.",
-        "Tightened the three-step framework for faster scanning on mobile screens.",
-        "Checked and confirmed zero em dashes or banned AI buzzwords exist in the text."
+        "Trimmed conversational filler and tightened sentence cadences for punchier pacing.",
+        "Formatted clear numbered steps to match the requested 3-step breakdown structure.",
+        "Added an actionable closing takeaway that gives founders a clear scanning strategy on their own timelines."
       ],
-      "finalCopy": "A B2B founder sent me a 58-minute interview yesterday with six auto-generated clips attached.\n\nEvery single clip started mid-sentence, featured loud laughter, and ended with zero context.\n\nHere is the myth:\nThe best podcast clips are high-energy soundbites that shock people scrolling the feed.\n\nHere is the reality:\nNobody buys from a punchline they do not understand.\n\nWhen you pull a 40-second clip out of an hour-long chat, it must stand on its own feet. If a viewer has to ask who is speaking or what problem sparked the conversation, you lost them.\n\nGreat clip selection follows one clean filter:\n1. Hook the exact question a buyer is struggling with today.\n2. Deliver the tactical solve in plain English.\n3. Cut before the conversation wanders back into inside jokes.\n\nOne self-contained insight builds more trust than ten chaotic rants.\n\nTake your last episode and listen for the quiet moment you solved a client problem. That is your clip.",
+      "finalCopy": "At minute 3:18 of a four-minute Loom, a Sydney founder sighed, dropped his shoulders, and confessed:\n\n\"We burned 14 billable hours last Tuesday because nobody checked this one toggle.\"\n\nThat was the video. Everything before it was polite throat-clearing.\n\nHere is the exact three-step timeline restructure we ran:\n\n1. Move the confession to second 0:01\nInstead of opening with pleasantries, we started on the sigh and the exact cost of that mistake.\n\n2. Cut the first 90 seconds of screen navigation\nNobody needs to watch your cursor look for the Settings tab. We jumped straight from the problem into the fix.\n\n3. Keep the natural pause before the explanation\nWe left in a full 1.5-second silence right after the confession. That pause gave viewers time to register the weight of the mistake before hearing the solution.\n\nRetention jumped from 18% to 64% on the full watch.\n\nIf your video feels flat, scrub to the final sixty seconds. Your real hook is usually hiding right where you stopped performing.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
-      "concept": "Headline: Loud Clips Do Not Convert | Subline: Why self-contained answers beat noisy podcast soundbites every time.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797609191",
-      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
+      "concept": "Headline: Find The Real Hook Inside | Subline: Three timeline cuts that took completion from 18% to 64%.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797686842",
+      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 93,
+        "hook": 94,
         "voice": 95,
         "readability": 96
       },

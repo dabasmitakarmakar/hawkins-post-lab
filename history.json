@@ -1,8 +1,16 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 0,
+  "last_visual_index": 1,
   "runs": [
+    {
+      "date": "2026-12-19",
+      "theme": "Moving an unscripted late confession to the opening hook",
+      "pillar": "behind_the_edit",
+      "visual_style": "cutting_mat_scrapbook",
+      "qa_avg": 95,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2026-12-18",
       "theme": "Myth vs Reality: Finding High-Converting Podcast Clips",
@@ -142,6 +150,12 @@
   ],
   "recent_posts": [
     {
+      "date": "2026-12-19",
+      "topic": "Moving an unscripted late confession to the opening hook",
+      "headline": "Find The Real Hook Inside",
+      "opener": "At minute 3:18 of a four-minute Loom, a Sydney founder sighed, dropped his shoulders, and confessed:"
+    },
+    {
       "date": "2026-12-18",
       "topic": "Myth vs Reality: Finding High-Converting Podcast Clips",
       "headline": "Loud Clips Do Not Convert",
@@ -214,6 +228,6 @@
       "opener": "You do not need to film ten hours of content every week to build trust on LinkedIn."
     }
   ],
-  "last_post_utc": "2026-12-18T15:53:11+00:00",
-  "last_format_index": 2
+  "last_post_utc": "2026-12-19T13:27:22+00:00",
+  "last_format_index": 3
 }
