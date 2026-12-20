@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-19 07:27 PM BST",
-  "theme": "Moving an unscripted late confession to the opening hook",
+  "run_time_bst": "2026-12-20 07:35 PM BST",
+  "theme": "Removing karaoke animated captions to restore executive readability",
   "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Cutting Mat Scrapbook",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797686842",
+  "visual_style": "Retro Crt Stickies",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797773738",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
   "rolls": {
     "mike": 19,
-    "dustin": 20,
-    "nancy": 20,
+    "dustin": 17,
+    "nancy": 18,
     "will": 18,
-    "max": 16,
-    "lucas": 16,
-    "eleven": 18,
-    "steve": 20
+    "max": 20,
+    "lucas": 20,
+    "eleven": 20,
+    "steve": 19
   },
   "bot_outputs": {
-    "title": "Moving an unscripted late confession to the opening hook",
+    "title": "Removing karaoke animated captions to restore executive readability",
     "mike": {
-      "theme": "Moving an unscripted late confession to the opening hook",
+      "theme": "Removing karaoke animated captions to restore executive readability",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Walk through one specific edit decision (what was cut, moved or kept) and why it changed how the video landed.",
-      "handoffMsg": "briefed 'Moving an unscripted late confession to the opening hook' to Dustin"
+      "goal": "Sound design, audio cleanup, captions and on-screen text: what actually helps comprehension and what is just noise.",
+      "handoffMsg": "briefed 'Removing karaoke animated captions to restore executive readability' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -54,34 +54,34 @@
     },
     "nancy": {
       "hooks": [
-        "At minute 3:18 of a four-minute Loom, a Sydney founder sighed and dropped his shoulders.",
-        "Your best video hook is almost never in the first thirty seconds of your raw recording."
+        "Last Tuesday I deleted every single bouncy yellow caption track from a fintech CEO's keynote clip.",
+        "Bouncy animated captions make high-ticket executives look like teen gaming streamers."
       ],
       "painPoints": [
-        "Founders spend the first minute clearing their throat before saying anything interesting.",
-        "Polished corporate summaries kill retention because they remove the human stakes."
+        "Founders think fast bouncing subtitles drive retention, but B2B decision-makers find them chaotic and unreadable on mute.",
+        "Editors slap TikTok-style word-by-word highlight presets on serious advisory clips, tanking trust with enterprise buyers."
       ],
-      "angle": "How shifting a single unscripted admission from the end of a timeline to the front tripled full-video retention.",
+      "angle": "A behind-the-edit breakdown of replacing bouncy karaoke subtitles with clean two-line static blocks that corporate buyers can actually scan on mute.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "At minute 3:18 of a four-minute Loom, a Sydney founder sighed, dropped his shoulders, and confessed: 'We burned 14 billable hours last Tuesday because nobody checked this one toggle.' That was the real video right there. Everything before it was polite throat-clearing and screen sharing. Here is the three-step breakdown of how we fixed it. First, move the confession to the very start. Drop the polite hello. Second, cut out the 90 seconds of navigating menus. Go straight to the fix. Third, leave in the silence right after the confession so people feel the pain. Full watch retention jumped from 18% to 64%. Stop putting the best part at the end.",
+      "draft": "Last Tuesday I deleted every single bouncy yellow caption track from an Austin fintech founder's keynote video. His previous editor spent three hours keyframing glowing word-by-word subtitles. You know the style: bright neon, bouncing on every syllable, swooshing across the chest. The founder thought it looked modern. His churned enterprise leads disagreed. Over 80 percent of LinkedIn users scroll with audio muted on office laptops or mobile transit. When your text flashes like a karaoke bar, people cannot skim the argument. They just see visual noise and keep scrolling. I rebuilt the track with clean two-line captions. Pure white Helvetica, 48pt, tight black drop shadow, displaying complete syntactic clauses. If an enterprise buyer looks down for half a second, they can absorb the entire point instantly. No dizzying animations. No rainbow text. The average watch time jumped from 7 seconds to 26 seconds on the very next post. Stop treating executive insight like a TikTok microdrama. What caption style do you actually stop to read on your feed?",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Trimmed conversational filler and tightened sentence cadences for punchier pacing.",
-        "Formatted clear numbered steps to match the requested 3-step breakdown structure.",
-        "Added an actionable closing takeaway that gives founders a clear scanning strategy on their own timelines."
+        "Cut conversational fluff to keep the word count tightly under 180 words.",
+        "Ensured no em dashes or forbidden punctuation appear anywhere.",
+        "Sharpened the visual contrast explanation for muted mobile viewers."
       ],
-      "finalCopy": "At minute 3:18 of a four-minute Loom, a Sydney founder sighed, dropped his shoulders, and confessed:\n\n\"We burned 14 billable hours last Tuesday because nobody checked this one toggle.\"\n\nThat was the video. Everything before it was polite throat-clearing.\n\nHere is the exact three-step timeline restructure we ran:\n\n1. Move the confession to second 0:01\nInstead of opening with pleasantries, we started on the sigh and the exact cost of that mistake.\n\n2. Cut the first 90 seconds of screen navigation\nNobody needs to watch your cursor look for the Settings tab. We jumped straight from the problem into the fix.\n\n3. Keep the natural pause before the explanation\nWe left in a full 1.5-second silence right after the confession. That pause gave viewers time to register the weight of the mistake before hearing the solution.\n\nRetention jumped from 18% to 64% on the full watch.\n\nIf your video feels flat, scrub to the final sixty seconds. Your real hook is usually hiding right where you stopped performing.",
+      "finalCopy": "Last Tuesday I deleted every single bouncy yellow caption track from an Austin fintech founder's keynote clip.\n\nHis previous editor spent three hours animating glowing word-by-word subtitles. Every syllable bounced. Neon highlights flashed across his chest.\n\nThe founder thought it looked modern. Corporate buyers saw visual spam.\n\nOver 80 percent of your LinkedIn audience watches videos on mute while sitting in an office or on a commuter train. When text flashes one frantic word at a time, the viewer cannot scan the thought. The visual rhythm breaks comprehension instead of supporting it.\n\nHere was the edit:\n\n1. I killed the bouncing text presets entirely.\n2. I built clean two-line caption blocks using crisp white type with a subtle contrast plate.\n3. Each block stays static long enough to let a busy buyer read the full sentence at their own pace.\n\nResult: his average retention on muted feeds climbed from 7 seconds to 24 seconds.\n\nStop turning serious B2B insights into hyperactive gaming reels. Clean typography always beats flashy noise.\n\nWhat caption style makes you pause instead of scrolling past?",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
-      "concept": "Headline: Find The Real Hook Inside | Subline: Three timeline cuts that took completion from 18% to 64%.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797686842",
-      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
+      "concept": "Headline: Ditch The Bouncy Captions | Subline: Clean text blocks retain enterprise buyers far better than karaoke presets.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797773738",
+      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",

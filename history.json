@@ -1,8 +1,16 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 1,
+  "last_visual_index": 2,
   "runs": [
+    {
+      "date": "2026-12-20",
+      "theme": "Removing karaoke animated captions to restore executive readability",
+      "pillar": "captions_sound",
+      "visual_style": "retro_crt_stickies",
+      "qa_avg": 95,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2026-12-19",
       "theme": "Moving an unscripted late confession to the opening hook",
@@ -150,6 +158,12 @@
   ],
   "recent_posts": [
     {
+      "date": "2026-12-20",
+      "topic": "Removing karaoke animated captions to restore executive readability",
+      "headline": "Ditch The Bouncy Captions",
+      "opener": "Last Tuesday I deleted every single bouncy yellow caption track from an Austin fintech founder's keynote clip."
+    },
+    {
       "date": "2026-12-19",
       "topic": "Moving an unscripted late confession to the opening hook",
       "headline": "Find The Real Hook Inside",
@@ -228,6 +242,6 @@
       "opener": "You do not need to film ten hours of content every week to build trust on LinkedIn."
     }
   ],
-  "last_post_utc": "2026-12-19T13:27:22+00:00",
-  "last_format_index": 3
+  "last_post_utc": "2026-12-20T13:35:38+00:00",
+  "last_format_index": 4
 }
