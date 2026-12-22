@@ -1,93 +1,93 @@
 {
-  "run_time_bst": "2026-12-20 07:35 PM BST",
-  "theme": "Removing karaoke animated captions to restore executive readability",
+  "run_time_bst": "2026-12-22 11:02 PM BST",
+  "theme": "Finding the missing middle tension in a 45 second video",
   "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Retro Crt Stickies",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797773738",
+  "visual_style": "Editorial Poster",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797958969",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
   "rolls": {
-    "mike": 19,
-    "dustin": 17,
-    "nancy": 18,
-    "will": 18,
-    "max": 20,
+    "mike": 18,
+    "dustin": 15,
+    "nancy": 15,
+    "will": 15,
+    "max": 18,
     "lucas": 20,
     "eleven": 20,
-    "steve": 19
+    "steve": 16
   },
   "bot_outputs": {
-    "title": "Removing karaoke animated captions to restore executive readability",
+    "title": "Finding the missing middle tension in a 45 second video",
     "mike": {
-      "theme": "Removing karaoke animated captions to restore executive readability",
+      "theme": "Finding the missing middle tension in a 45 second video",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Sound design, audio cleanup, captions and on-screen text: what actually helps comprehension and what is just noise.",
-      "handoffMsg": "briefed 'Removing karaoke animated captions to restore executive readability' to Dustin"
+      "goal": "Setup, tension and payoff in a 45-second business video; how to find the story inside a messy recording.",
+      "handoffMsg": "briefed 'Finding the missing middle tension in a 45 second video' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
+        {
+          "name": "Grab a new fiction podcast app for Christmas",
+          "signal": "https://podnews.net/rss",
+          "score": 90
+        },
         {
           "name": "Podcast hosting companies give wrapup stats for ",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Consistent badges and buttons to promote your sh",
-          "signal": "https://podnews.net/rss",
-          "score": 90
-        },
-        {
-          "name": "TikTok’s next original microdrama is a festive f",
+          "name": "Top 50 Most Subscribed YouTube Channels Worldwid",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
+        "Grab a new fiction podcast app for Christmas",
         "Podcast hosting companies give wrapup stats for the year",
-        "Consistent badges and buttons to promote your show",
-        "TikTok’s next original microdrama is a festive fright"
+        "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/20/2026"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "Last Tuesday I deleted every single bouncy yellow caption track from a fintech CEO's keynote clip.",
-        "Bouncy animated captions make high-ticket executives look like teen gaming streamers."
+        "Your 45 second video is failing because you have a setup and a payoff, but zero tension in the middle.",
+        "Yesterday I watched a Melbourne founder upload a clean 45 second clip that tanked at second twelve."
       ],
       "painPoints": [
-        "Founders think fast bouncing subtitles drive retention, but B2B decision-makers find them chaotic and unreadable on mute.",
-        "Editors slap TikTok-style word-by-word highlight presets on serious advisory clips, tanking trust with enterprise buyers."
+        "Videos feel flat because they jump straight from the problem to the solution without any struggle.",
+        "Founders ramble through chronological explanations instead of engineering a narrative turning point."
       ],
-      "angle": "A behind-the-edit breakdown of replacing bouncy karaoke subtitles with clean two-line static blocks that corporate buyers can actually scan on mute.",
+      "angle": "Show founders how missing the middle tension ruins a 45 second video and how to fix it by cutting straight to the operational friction.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Last Tuesday I deleted every single bouncy yellow caption track from an Austin fintech founder's keynote video. His previous editor spent three hours keyframing glowing word-by-word subtitles. You know the style: bright neon, bouncing on every syllable, swooshing across the chest. The founder thought it looked modern. His churned enterprise leads disagreed. Over 80 percent of LinkedIn users scroll with audio muted on office laptops or mobile transit. When your text flashes like a karaoke bar, people cannot skim the argument. They just see visual noise and keep scrolling. I rebuilt the track with clean two-line captions. Pure white Helvetica, 48pt, tight black drop shadow, displaying complete syntactic clauses. If an enterprise buyer looks down for half a second, they can absorb the entire point instantly. No dizzying animations. No rainbow text. The average watch time jumped from 7 seconds to 26 seconds on the very next post. Stop treating executive insight like a TikTok microdrama. What caption style do you actually stop to read on your feed?",
+      "draft": "Yesterday I watched a Melbourne founder upload a clean 45 second clip that tanked at second twelve. The mistake I see every week is simple. You start with the problem, then immediately give the answer. You skipped the friction. Your viewer needs to feel the cost of staying stuck before you hand them the fix. When we re-edited his messy Zoom recording, we deleted his twenty second introduction. We opened directly on the moment his sales team missed quota. Then we placed the operational bottleneck right in the middle as the tension. Only then did the payoff land. If your short form videos get views but zero comments from qualified buyers, check your middle seconds. If there is no tension, there is no story. Drop your messy recordings in my DMs if you want help finding the middle.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Cut conversational fluff to keep the word count tightly under 180 words.",
-        "Ensured no em dashes or forbidden punctuation appear anywhere.",
-        "Sharpened the visual contrast explanation for muted mobile viewers."
+        "Removed introductory filler sentence to protect mobile attention span.",
+        "Adjusted middle pacing to highlight operational friction over chronological storytelling.",
+        "Sharpened call to action for low pressure founder outreach."
       ],
-      "finalCopy": "Last Tuesday I deleted every single bouncy yellow caption track from an Austin fintech founder's keynote clip.\n\nHis previous editor spent three hours animating glowing word-by-word subtitles. Every syllable bounced. Neon highlights flashed across his chest.\n\nThe founder thought it looked modern. Corporate buyers saw visual spam.\n\nOver 80 percent of your LinkedIn audience watches videos on mute while sitting in an office or on a commuter train. When text flashes one frantic word at a time, the viewer cannot scan the thought. The visual rhythm breaks comprehension instead of supporting it.\n\nHere was the edit:\n\n1. I killed the bouncing text presets entirely.\n2. I built clean two-line caption blocks using crisp white type with a subtle contrast plate.\n3. Each block stays static long enough to let a busy buyer read the full sentence at their own pace.\n\nResult: his average retention on muted feeds climbed from 7 seconds to 24 seconds.\n\nStop turning serious B2B insights into hyperactive gaming reels. Clean typography always beats flashy noise.\n\nWhat caption style makes you pause instead of scrolling past?",
+      "finalCopy": "Yesterday I watched a Melbourne founder upload a clean 45 second clip that tanked at second twelve.\n\nThe mistake I see every week is simple.\n\nYou start with the problem, then immediately give the answer. You skipped the friction.\n\nYour viewer needs to feel the cost of staying stuck before you hand them the fix.\n\nWhen we re-edited his messy Zoom recording, we deleted his twenty second introduction. We opened directly on the moment his sales team missed quota. Then we placed the operational bottleneck right in the middle as the tension. Only then did the payoff land.\n\nIf your short form videos get views but zero comments from qualified buyers, check your middle seconds. If there is no tension, there is no story.\n\nDrop your messy recordings in my DMs if you want help finding the middle.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
-      "concept": "Headline: Ditch The Bouncy Captions | Subline: Clean text blocks retain enterprise buyers far better than karaoke presets.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797773738",
-      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
+      "concept": "Headline: Fix Your Middle Tension | Subline: Stop jumping straight from the problem to the payoff.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797958969",
+      "handoffMsg": "rendered editorial_poster photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 94,
-        "voice": 95,
+        "hook": 95,
+        "voice": 93,
         "readability": 96
       },
       "verdict": "APPROVED",
