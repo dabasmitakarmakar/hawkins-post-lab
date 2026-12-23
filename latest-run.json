@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-22 11:02 PM BST",
-  "theme": "Finding the missing middle tension in a 45 second video",
-  "qa_avg": 95,
+  "run_time_bst": "2026-12-23 04:30 PM BST",
+  "theme": "The CTA Friction Tax in Video Edits",
+  "qa_avg": 92,
   "rerolled": false,
-  "visual_style": "Editorial Poster",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797958969",
+  "visual_style": "Emerald Spotlight",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798021856",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 92/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
   "rolls": {
-    "mike": 18,
-    "dustin": 15,
-    "nancy": 15,
-    "will": 15,
-    "max": 18,
-    "lucas": 20,
-    "eleven": 20,
+    "mike": 16,
+    "dustin": 17,
+    "nancy": 17,
+    "will": 16,
+    "max": 16,
+    "lucas": 17,
+    "eleven": 18,
     "steve": 16
   },
   "bot_outputs": {
-    "title": "Finding the missing middle tension in a 45 second video",
+    "title": "The CTA Friction Tax in Video Edits",
     "mike": {
-      "theme": "Finding the missing middle tension in a 45 second video",
+      "theme": "The CTA Friction Tax in Video Edits",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Setup, tension and payoff in a 45-second business video; how to find the story inside a messy recording.",
-      "handoffMsg": "briefed 'Finding the missing middle tension in a 45 second video' to Dustin"
+      "goal": "How strategic editing protects a founder's calendar, cuts revision rounds, and turns viewers into inbound client DMs.",
+      "handoffMsg": "briefed 'The CTA Friction Tax in Video Edits' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -40,7 +40,7 @@
           "score": 90
         },
         {
-          "name": "Top 50 Most Subscribed YouTube Channels Worldwid",
+          "name": "Roblox is facing 200+ lawsuits. The FTC just fil",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
@@ -48,50 +48,50 @@
       "trends": [
         "Grab a new fiction podcast app for Christmas",
         "Podcast hosting companies give wrapup stats for the year",
-        "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/20/2026"
+        "Roblox is facing 200+ lawsuits. The FTC just filed another one."
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "Your 45 second video is failing because you have a setup and a payoff, but zero tension in the middle.",
-        "Yesterday I watched a Melbourne founder upload a clean 45 second clip that tanked at second twelve."
+        "Your video ends with a cliffhanger that leads nowhere.",
+        "Clients are watching your content but clicking nothing."
       ],
       "painPoints": [
-        "Videos feel flat because they jump straight from the problem to the solution without any struggle.",
-        "Founders ramble through chronological explanations instead of engineering a narrative turning point."
+        "Getting views but zero inbound leads",
+        "Confusing viewers with too many calls to action"
       ],
-      "angle": "Show founders how missing the middle tension ruins a 45 second video and how to fix it by cutting straight to the operational friction.",
+      "angle": "Focus on the CTA Friction Tax: every extra click requirement kills your conversion rate.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Yesterday I watched a Melbourne founder upload a clean 45 second clip that tanked at second twelve. The mistake I see every week is simple. You start with the problem, then immediately give the answer. You skipped the friction. Your viewer needs to feel the cost of staying stuck before you hand them the fix. When we re-edited his messy Zoom recording, we deleted his twenty second introduction. We opened directly on the moment his sales team missed quota. Then we placed the operational bottleneck right in the middle as the tension. Only then did the payoff land. If your short form videos get views but zero comments from qualified buyers, check your middle seconds. If there is no tension, there is no story. Drop your messy recordings in my DMs if you want help finding the middle.",
+      "draft": "A client recently shared his analytics. He had 12,000 views on a video but only 4 clicks to his booking page. I checked the edit. The last ten seconds contained three different requests. He asked them to like the post, comment their thoughts, and visit his bio link. The result was total paralysis. Viewers did nothing because they could not decide what to do. I call this the CTA Friction Tax. When you ask for three things, you get zero results. We cut the edit to include one clear, singular instruction. We pointed them to a specific lead magnet. The next video saw 42 clicks from similar view counts. Stop treating your audience like they are waiting to do chores for you. Give them one path. If you give them a map with too many turns, they stay home.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed introductory filler sentence to protect mobile attention span.",
-        "Adjusted middle pacing to highlight operational friction over chronological storytelling.",
-        "Sharpened call to action for low pressure founder outreach."
+        "Remove the word 'total' before paralysis",
+        "Tighten the sentence about the lead magnet",
+        "Ensure no dashes are present"
       ],
-      "finalCopy": "Yesterday I watched a Melbourne founder upload a clean 45 second clip that tanked at second twelve.\n\nThe mistake I see every week is simple.\n\nYou start with the problem, then immediately give the answer. You skipped the friction.\n\nYour viewer needs to feel the cost of staying stuck before you hand them the fix.\n\nWhen we re-edited his messy Zoom recording, we deleted his twenty second introduction. We opened directly on the moment his sales team missed quota. Then we placed the operational bottleneck right in the middle as the tension. Only then did the payoff land.\n\nIf your short form videos get views but zero comments from qualified buyers, check your middle seconds. If there is no tension, there is no story.\n\nDrop your messy recordings in my DMs if you want help finding the middle.",
+      "finalCopy": "A client recently shared his analytics. He had 12,000 views on a video but only 4 clicks to his booking page.\n\nI checked the edit. The last ten seconds contained three different requests. He asked them to like the post, comment their thoughts, and visit his bio link.\n\nThe result was paralysis. Viewers did nothing because they could not decide what to do.\n\nI call this the CTA Friction Tax. When you ask for three things, you get zero results.\n\nWe cut the edit to include one clear, singular instruction. We pointed them to a specific lead magnet. The next video saw 42 clicks from similar view counts.\n\nStop treating your audience like they are waiting to do chores for you. Give them one path.\n\nIf you give them a map with too many turns, they stay home.\n\nWhat is your one goal for this video?",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
-      "concept": "Headline: Fix Your Middle Tension | Subline: Stop jumping straight from the problem to the payoff.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1797958969",
-      "handoffMsg": "rendered editorial_poster photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
+      "concept": "Headline: Stop The CTA Friction Tax | Subline: One video should have one clear goal.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798021856",
+      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 95,
-        "voice": 93,
-        "readability": 96
+        "hook": 90,
+        "voice": 92,
+        "readability": 94
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 92/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
