@@ -1,8 +1,16 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 0,
+  "last_visual_index": 1,
   "runs": [
+    {
+      "date": "2026-12-24",
+      "theme": "The Over-Polished Trap In Expensive Corporate Editing",
+      "pillar": "expensive_edits_flop",
+      "visual_style": "cutting_mat_scrapbook",
+      "qa_avg": 95,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2026-12-23",
       "theme": "The CTA Friction Tax in Video Edits",
@@ -174,6 +182,12 @@
   ],
   "recent_posts": [
     {
+      "date": "2026-12-24",
+      "topic": "The Over-Polished Trap In Expensive Corporate Editing",
+      "headline": "Stop Paying For Empty Polish",
+      "opener": "A Sydney logistics founder showed me his latest batch of branded clips yesterday. He paid $4,500 for the package."
+    },
+    {
       "date": "2026-12-23",
       "topic": "The CTA Friction Tax in Video Edits",
       "headline": "Stop The CTA Friction Tax",
@@ -270,6 +284,6 @@
       "opener": "You do not need to film ten hours of content every week to build trust on LinkedIn."
     }
   ],
-  "last_post_utc": "2026-12-23T10:30:56+00:00",
-  "last_format_index": 6
+  "last_post_utc": "2026-12-24T11:45:27+00:00",
+  "last_format_index": 7
 }
