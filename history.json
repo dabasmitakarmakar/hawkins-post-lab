@@ -1,8 +1,16 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 1,
+  "last_visual_index": 2,
   "runs": [
+    {
+      "date": "2026-12-25",
+      "theme": "Extracting LinkedIn Authority From One Monthly Podcast Episode",
+      "pillar": "content_strategy_brand",
+      "visual_style": "retro_crt_stickies",
+      "qa_avg": 93,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2026-12-24",
       "theme": "The Over-Polished Trap In Expensive Corporate Editing",
@@ -182,6 +190,12 @@
   ],
   "recent_posts": [
     {
+      "date": "2026-12-25",
+      "topic": "Extracting LinkedIn Authority From One Monthly Podcast Episode",
+      "headline": "Stop Filming New Videos Weekly",
+      "opener": "A Brisbane SaaS founder told me he spends zero extra hours filming for LinkedIn."
+    },
+    {
       "date": "2026-12-24",
       "topic": "The Over-Polished Trap In Expensive Corporate Editing",
       "headline": "Stop Paying For Empty Polish",
@@ -284,6 +298,6 @@
       "opener": "You do not need to film ten hours of content every week to build trust on LinkedIn."
     }
   ],
-  "last_post_utc": "2026-12-24T11:45:27+00:00",
-  "last_format_index": 7
+  "last_post_utc": "2026-12-25T14:58:59+00:00",
+  "last_format_index": 0
 }

@@ -1,41 +1,41 @@
 {
-  "run_time_bst": "2026-12-24 05:45 PM BST",
-  "theme": "The Over-Polished Trap In Expensive Corporate Editing",
-  "qa_avg": 95,
+  "run_time_bst": "2026-12-25 08:58 PM BST",
+  "theme": "Extracting LinkedIn Authority From One Monthly Podcast Episode",
+  "qa_avg": 93,
   "rerolled": false,
-  "visual_style": "Cutting Mat Scrapbook",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798112727",
+  "visual_style": "Retro Crt Stickies",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798210739",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
   "rolls": {
-    "mike": 16,
-    "dustin": 16,
-    "nancy": 15,
-    "will": 20,
-    "max": 17,
-    "lucas": 15,
-    "eleven": 18,
+    "mike": 15,
+    "dustin": 19,
+    "nancy": 16,
+    "will": 17,
+    "max": 16,
+    "lucas": 16,
+    "eleven": 20,
     "steve": 16
   },
   "bot_outputs": {
-    "title": "The Over-Polished Trap In Expensive Corporate Editing",
+    "title": "Extracting LinkedIn Authority From One Monthly Podcast Episode",
     "mike": {
-      "theme": "The Over-Polished Trap In Expensive Corporate Editing",
+      "theme": "Extracting LinkedIn Authority From One Monthly Podcast Episode",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Why US and Australian business owners spend thousands on editing yet videos still get ignored, and how story-first editing rescues retention and ROI.",
-      "handoffMsg": "briefed 'The Over-Polished Trap In Expensive Corporate Editing' to Dustin"
+      "goal": "How busy founders turn podcasts, interviews and talking-head recordings into LinkedIn authority without filming 10 hours a week.",
+      "handoffMsg": "briefed 'Extracting LinkedIn Authority From One Monthly Podcast Episode' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
         {
-          "name": "The most powerful people in podcasting?",
+          "name": "Be at Podfest this January",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Are you telling your listener the truth?",
+          "name": "The 95 independents who built podcasting",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
@@ -46,52 +46,52 @@
         }
       ],
       "trends": [
-        "The most powerful people in podcasting?",
-        "Are you telling your listener the truth?",
+        "Be at Podfest this January",
+        "The 95 independents who built podcasting",
         "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "A Sydney logistics founder spent $4,500 on a retainer editor last month.",
-        "Your agency editor is polishing your footage until every raw grain of authority is gone."
+        "A Brisbane SaaS founder told me he spends zero extra hours filming for LinkedIn.",
+        "You do not need to film new videos every week to build an executive brand."
       ],
       "painPoints": [
-        "Paying top dollar for beautiful edits that look completely generic and miss the strategic narrative.",
-        "Editors prioritizing flashy transitions over the logical progression of a founder's business argument."
+        "Founders waste 10 hours a week trying to film standalone talking head videos.",
+        "Raw podcast recordings sit in cloud folders gathering dust instead of driving pipeline."
       ],
-      "angle": "High-end editors focus too much on cosmetic polish and lose the story-first architecture that drives buyer trust.",
+      "angle": "Turn one monthly podcast or sales call into a structured month of high converting LinkedIn clips without extra filming.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "A Sydney logistics founder showed me his latest batch of branded clips yesterday. He paid $4,500 for the package. The color grading was cinematic. The sound design was crisp. But the retention graph flatlined at second nine every single time.\n\nHis editor had polished away all the natural pauses and logical friction that make a founder sound credible. They traded the actual business argument for sleek lower thirds and fast cuts.\n\nWhen you hire premium help, you are paying for narrative architecture, not just Premiere Pro keyframes. If the story structure is broken, no amount of cinematic B roll will save the view count.\n\nHow much of your monthly video budget is going toward cosmetic polish instead of actual message retention?",
+      "draft": "A Brisbane SaaS founder told me he spends zero extra hours filming for LinkedIn. Two weeks ago, his team took one 45 minute monthly podcast episode he recorded with a partner, sent the audio to an editor, and extracted four clean thought leadership clips. He did not sit in front of a ring light once. He did not script fresh ideas on a Sunday night. He simply let a conversation he was already having do the heavy lifting. Founders think building an audience requires daily performance. It requires systematic extraction. Stop treating your long form conversations as single use media. Strip out the middle insights, clean up the audio, and let one recorded hour fuel your authority for thirty days.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Remove em dashes and conversational filler.",
-        "Tighten line breaks for mobile scanning.",
-        "Ensure ending question feels natural and low pressure."
+        "Removed introductory small talk entirely.",
+        "Tightened mid sentence pauses down to conversational beats.",
+        "Cut the soft sign off and ended on a clear operational takeaway."
       ],
-      "finalCopy": "A Sydney logistics founder showed me his latest batch of branded clips yesterday. He paid $4,500 for the package.\n\nThe color grading was cinematic. The sound design was crisp. But the retention graph flatlined at second nine every single time.\n\nHis editor had polished away all the natural pauses and logical tension that make a founder sound credible. They traded the actual business argument for sleek lower thirds and fast cuts.\n\nWhen you hire premium help, you are paying for narrative architecture, not just software effects. If the core story structure is broken, no amount of cinematic B roll will save the asset.\n\nHow much of your monthly video budget is going toward cosmetic polish instead of actual audience retention?",
+      "finalCopy": "A Brisbane SaaS founder told me he spends zero extra hours filming for LinkedIn.\n\nTwo weeks ago, his team took one 45 minute podcast episode he recorded with a partner, sent the audio over, and extracted four clean thought leadership clips.\n\nHe did not sit in front of a ring light once. He did not script fresh ideas on a Sunday night.\n\nHe simply let a conversation he was already having do the heavy lifting.\n\nFounders think building an audience requires daily performance. It actually requires systematic extraction.\n\nStop treating your long form interviews as single use media. Strip out the core insights, clean up the pacing, and let one recorded hour fuel your authority for thirty days.\n\nHow many hours are locked in your old podcast archives?",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
-      "concept": "Headline: Stop Paying For Empty Polish | Subline: Cinematic edits cannot save a broken narrative structure.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798112727",
-      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
+      "concept": "Headline: Stop Filming New Videos Weekly | Subline: Turn one monthly podcast into four weeks of authority content.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798210739",
+      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 93,
-        "voice": 95,
-        "readability": 96
+        "hook": 91,
+        "voice": 93,
+        "readability": 95
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 93/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
