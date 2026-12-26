@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-25 08:58 PM BST",
-  "theme": "Extracting LinkedIn Authority From One Monthly Podcast Episode",
-  "qa_avg": 93,
+  "run_time_bst": "2026-12-26 09:47 PM BST",
+  "theme": "Breath Trims For Executive Retention",
+  "qa_avg": 94,
   "rerolled": false,
-  "visual_style": "Retro Crt Stickies",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798210739",
+  "visual_style": "Editorial Poster",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798300055",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 94/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
   "rolls": {
-    "mike": 15,
-    "dustin": 19,
-    "nancy": 16,
-    "will": 17,
-    "max": 16,
-    "lucas": 16,
-    "eleven": 20,
-    "steve": 16
+    "mike": 17,
+    "dustin": 15,
+    "nancy": 18,
+    "will": 20,
+    "max": 19,
+    "lucas": 19,
+    "eleven": 17,
+    "steve": 20
   },
   "bot_outputs": {
-    "title": "Extracting LinkedIn Authority From One Monthly Podcast Episode",
+    "title": "Breath Trims For Executive Retention",
     "mike": {
-      "theme": "Extracting LinkedIn Authority From One Monthly Podcast Episode",
+      "theme": "Breath Trims For Executive Retention",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "How busy founders turn podcasts, interviews and talking-head recordings into LinkedIn authority without filming 10 hours a week.",
-      "handoffMsg": "briefed 'Extracting LinkedIn Authority From One Monthly Podcast Episode' to Dustin"
+      "goal": "One concrete editing craft principle (J-cuts, L-cuts, breath trims, pattern interrupts, b-roll timing, music beds, silence as a tool) explained in plain business language.",
+      "handoffMsg": "briefed 'Breath Trims For Executive Retention' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -54,44 +54,44 @@
     },
     "nancy": {
       "hooks": [
-        "A Brisbane SaaS founder told me he spends zero extra hours filming for LinkedIn.",
-        "You do not need to film new videos every week to build an executive brand."
+        "Stop cutting out every single breath in your talking head videos.",
+        "Your editor is deleting natural breathing room and tanking your viewer retention."
       ],
       "painPoints": [
-        "Founders waste 10 hours a week trying to film standalone talking head videos.",
-        "Raw podcast recordings sit in cloud folders gathering dust instead of driving pipeline."
+        "Sounding like a synthetic robot due to hyper-aggressive automated silence removal.",
+        "losing viewer trust because compressed pacing feels unnatural and exhausting."
       ],
-      "angle": "Turn one monthly podcast or sales call into a structured month of high converting LinkedIn clips without extra filming.",
+      "angle": "Leaving micro-pauses and natural breaths intact creates psychological comfort that keeps busy buyers watching longer.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "A Brisbane SaaS founder told me he spends zero extra hours filming for LinkedIn. Two weeks ago, his team took one 45 minute monthly podcast episode he recorded with a partner, sent the audio to an editor, and extracted four clean thought leadership clips. He did not sit in front of a ring light once. He did not script fresh ideas on a Sunday night. He simply let a conversation he was already having do the heavy lifting. Founders think building an audience requires daily performance. It requires systematic extraction. Stop treating your long form conversations as single use media. Strip out the middle insights, clean up the audio, and let one recorded hour fuel your authority for thirty days.",
+      "draft": "An Austin tech founder asked me why his product demo videos felt exhausting to watch. His editor had run an automated tool that scrubbed every single millisecond of silence and breath. The video was a wall of uninterrupted speech. Viewers dropped off within eight seconds because the human brain needs micro-pauses to process complex B2B concepts. When you trim every breath down to absolute zero, you trigger listening fatigue. Leave the natural intake of air before a key statement. That tiny half-second of silence acts as a mental comma. It signals to the executive watching on LinkedIn that a real human is speaking to them. Pacing is not about moving fast. Pacing is about giving the viewer space to comprehend.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed introductory small talk entirely.",
-        "Tightened mid sentence pauses down to conversational beats.",
-        "Cut the soft sign off and ended on a clear operational takeaway."
+        "Remove automated silence removal filters that crush natural breaths.",
+        "Leave half-second pauses before strategic business points.",
+        "Test retention drop-off when micro-pauses are restored."
       ],
-      "finalCopy": "A Brisbane SaaS founder told me he spends zero extra hours filming for LinkedIn.\n\nTwo weeks ago, his team took one 45 minute podcast episode he recorded with a partner, sent the audio over, and extracted four clean thought leadership clips.\n\nHe did not sit in front of a ring light once. He did not script fresh ideas on a Sunday night.\n\nHe simply let a conversation he was already having do the heavy lifting.\n\nFounders think building an audience requires daily performance. It actually requires systematic extraction.\n\nStop treating your long form interviews as single use media. Strip out the core insights, clean up the pacing, and let one recorded hour fuel your authority for thirty days.\n\nHow many hours are locked in your old podcast archives?",
+      "finalCopy": "An Austin tech founder asked me why his product demo videos felt exhausting to watch.\n\nHis editor had run an automated tool that scrubbed every single millisecond of silence and breath.\n\nThe video was an uninterrupted wall of speech.\n\nViewers dropped off within eight seconds because the human brain needs micro-pauses to process complex B2B concepts.\n\nWhen you trim every breath down to absolute zero, you trigger listening fatigue.\n\nLeave the natural intake of air before a key statement.\n\nThat tiny half-second of silence acts as a mental comma.\n\nIt signals to the executive watching on LinkedIn that a real human is speaking.\n\nPacing is not about moving fast.\n\nPacing is about giving the viewer space to comprehend.\n\nWant me to audit your video pacing? Send a DM.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
-      "concept": "Headline: Stop Filming New Videos Weekly | Subline: Turn one monthly podcast into four weeks of authority content.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798210739",
-      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
+      "concept": "Headline: Stop Scrubbing All Breaths | Subline: Natural micro-pauses build executive trust and improve retention.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798300055",
+      "handoffMsg": "rendered editorial_poster photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 91,
-        "voice": 93,
-        "readability": 95
+        "hook": 92,
+        "voice": 95,
+        "readability": 96
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 93/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 94/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
