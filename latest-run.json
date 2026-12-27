@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2026-12-26 09:47 PM BST",
-  "theme": "Breath Trims For Executive Retention",
-  "qa_avg": 94,
+  "run_time_bst": "2026-12-27 07:44 PM BST",
+  "theme": "Timestamp revision feedback over vague email threads",
+  "qa_avg": 93,
   "rerolled": false,
-  "visual_style": "Editorial Poster",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798300055",
+  "visual_style": "Emerald Spotlight",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798379085",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 94/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
   "rolls": {
-    "mike": 17,
+    "mike": 15,
     "dustin": 15,
-    "nancy": 18,
-    "will": 20,
-    "max": 19,
-    "lucas": 19,
-    "eleven": 17,
-    "steve": 20
+    "nancy": 19,
+    "will": 15,
+    "max": 18,
+    "lucas": 18,
+    "eleven": 20,
+    "steve": 17
   },
   "bot_outputs": {
-    "title": "Breath Trims For Executive Retention",
+    "title": "Timestamp revision feedback over vague email threads",
     "mike": {
-      "theme": "Breath Trims For Executive Retention",
+      "theme": "Timestamp revision feedback over vague email threads",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "One concrete editing craft principle (J-cuts, L-cuts, breath trims, pattern interrupts, b-roll timing, music beds, silence as a tool) explained in plain business language.",
-      "handoffMsg": "briefed 'Breath Trims For Executive Retention' to Dustin"
+      "goal": "Briefs, feedback, revision etiquette, file handoff and expectations that make founder-editor collaboration fast and painless.",
+      "handoffMsg": "briefed 'Timestamp revision feedback over vague email threads' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -54,44 +54,44 @@
     },
     "nancy": {
       "hooks": [
-        "Stop cutting out every single breath in your talking head videos.",
-        "Your editor is deleting natural breathing room and tanking your viewer retention."
+        "Stop sending paragraphs of text when asking your video editor for revisions.",
+        "A Los Angeles founder sent her editor a 400 word email detailing changes yesterday."
       ],
       "painPoints": [
-        "Sounding like a synthetic robot due to hyper-aggressive automated silence removal.",
-        "losing viewer trust because compressed pacing feels unnatural and exhausting."
+        "Editors guess what founders mean by make it punchier in the middle section.",
+        "Revision rounds drag on for five days because feedback lacks exact timecodes."
       ],
-      "angle": "Leaving micro-pauses and natural breaths intact creates psychological comfort that keeps busy buyers watching longer.",
+      "angle": "Founders waste hours in revision loops because they write descriptive emails instead of using timestamped frame notes.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "An Austin tech founder asked me why his product demo videos felt exhausting to watch. His editor had run an automated tool that scrubbed every single millisecond of silence and breath. The video was a wall of uninterrupted speech. Viewers dropped off within eight seconds because the human brain needs micro-pauses to process complex B2B concepts. When you trim every breath down to absolute zero, you trigger listening fatigue. Leave the natural intake of air before a key statement. That tiny half-second of silence acts as a mental comma. It signals to the executive watching on LinkedIn that a real human is speaking to them. Pacing is not about moving fast. Pacing is about giving the viewer space to comprehend.",
+      "draft": "A Los Angeles founder sent her editor a 400 word email detailing changes yesterday. Her note said, make the middle section punchier and fix the background music in scene two. Her editor spent three hours guessing her intentions and still missed the mark. That is the myth. You think descriptive notes give your editor creative freedom. The reality is precise timecodes save days. When you write, cut five seconds at 0:14 and boost voice audio at 1:22, your editor executes the fix in ninety seconds. Clear briefs and exact frame markers remove the friction entirely. If you want fast turnarounds, stop writing stories in your revision feedback. Give your editor numbers, not adjectives.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Remove automated silence removal filters that crush natural breaths.",
-        "Leave half-second pauses before strategic business points.",
-        "Test retention drop-off when micro-pauses are restored."
+        "Cut conversational filler and repetitive clauses.",
+        "Ensure zero em dashes or hyphen combinations exist.",
+        "Verify word count lands inside the 120 to 190 word window."
       ],
-      "finalCopy": "An Austin tech founder asked me why his product demo videos felt exhausting to watch.\n\nHis editor had run an automated tool that scrubbed every single millisecond of silence and breath.\n\nThe video was an uninterrupted wall of speech.\n\nViewers dropped off within eight seconds because the human brain needs micro-pauses to process complex B2B concepts.\n\nWhen you trim every breath down to absolute zero, you trigger listening fatigue.\n\nLeave the natural intake of air before a key statement.\n\nThat tiny half-second of silence acts as a mental comma.\n\nIt signals to the executive watching on LinkedIn that a real human is speaking.\n\nPacing is not about moving fast.\n\nPacing is about giving the viewer space to comprehend.\n\nWant me to audit your video pacing? Send a DM.",
+      "finalCopy": "A Los Angeles founder sent her editor a 400 word email detailing changes yesterday. Her note said, make the middle section punchier and fix the background music in scene two.\n\nHer editor spent three hours guessing her intentions and still missed the mark.\n\nThat is the myth. You think descriptive notes give your editor creative freedom.\n\nThe reality is precise timecodes save days. When you write, cut five seconds at 0:14 and boost voice audio at 1:22, your editor executes the fix in ninety seconds.\n\nClear briefs and exact frame markers remove the friction entirely.\n\nIf you want fast turnarounds, stop writing stories in your revision feedback. Give your editor numbers, not adjectives.\n\nWhat is your current revision process like?",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
-      "concept": "Headline: Stop Scrubbing All Breaths | Subline: Natural micro-pauses build executive trust and improve retention.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798300055",
-      "handoffMsg": "rendered editorial_poster photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
+      "concept": "Headline: Stop Writing Vague Revision Notes | Subline: Use exact timecodes to eliminate editing guesswork.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798379085",
+      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 92,
-        "voice": 95,
-        "readability": 96
+        "hook": 91,
+        "voice": 93,
+        "readability": 95
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 94/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 93/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
