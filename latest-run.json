@@ -1,41 +1,41 @@
 {
-  "run_time_bst": "2026-12-27 07:44 PM BST",
-  "theme": "Timestamp revision feedback over vague email threads",
+  "run_time_bst": "2026-12-28 05:57 PM BST",
+  "theme": "Ditching Whip Whoosh Sound Effect Spam in B2B Videos",
   "qa_avg": 93,
   "rerolled": false,
-  "visual_style": "Emerald Spotlight",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798379085",
+  "visual_style": "Cutting Mat Scrapbook",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798459065",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
   "rolls": {
-    "mike": 15,
-    "dustin": 15,
-    "nancy": 19,
-    "will": 15,
-    "max": 18,
-    "lucas": 18,
-    "eleven": 20,
-    "steve": 17
+    "mike": 18,
+    "dustin": 16,
+    "nancy": 20,
+    "will": 18,
+    "max": 16,
+    "lucas": 19,
+    "eleven": 19,
+    "steve": 16
   },
   "bot_outputs": {
-    "title": "Timestamp revision feedback over vague email threads",
+    "title": "Ditching Whip Whoosh Sound Effect Spam in B2B Videos",
     "mike": {
-      "theme": "Timestamp revision feedback over vague email threads",
+      "theme": "Ditching Whip Whoosh Sound Effect Spam in B2B Videos",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Briefs, feedback, revision etiquette, file handoff and expectations that make founder-editor collaboration fast and painless.",
-      "handoffMsg": "briefed 'Timestamp revision feedback over vague email threads' to Dustin"
+      "goal": "A popular short-form trend or piece of advice that hurts B2B brands, and what to do instead.",
+      "handoffMsg": "briefed 'Ditching Whip Whoosh Sound Effect Spam in B2B Videos' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
         {
-          "name": "Be at Podfest this January",
+          "name": "Hot in OP3 - podcast discovery goes local",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "The 95 independents who built podcasting",
+          "name": "Be at Podfest this January",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
@@ -46,42 +46,42 @@
         }
       ],
       "trends": [
+        "Hot in OP3 - podcast discovery goes local",
         "Be at Podfest this January",
-        "The 95 independents who built podcasting",
         "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "Stop sending paragraphs of text when asking your video editor for revisions.",
-        "A Los Angeles founder sent her editor a 400 word email detailing changes yesterday."
+        "A Perth founder asked why his enterprise clip sounded like a morning radio show.",
+        "Whip whoosh sound effects are killing your B2B authority."
       ],
       "painPoints": [
-        "Editors guess what founders mean by make it punchier in the middle section.",
-        "Revision rounds drag on for five days because feedback lacks exact timecodes."
+        "Editors adding cartoonish SFX pops every two seconds to force retention.",
+        "Enterprise clients dropping off because the audio design feels gimmicky."
       ],
-      "angle": "Founders waste hours in revision loops because they write descriptive emails instead of using timestamped frame notes.",
+      "angle": "Replace high-frequency sound effect spam with clean vocal cadence and minimal structural audio cues.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "A Los Angeles founder sent her editor a 400 word email detailing changes yesterday. Her note said, make the middle section punchier and fix the background music in scene two. Her editor spent three hours guessing her intentions and still missed the mark. That is the myth. You think descriptive notes give your editor creative freedom. The reality is precise timecodes save days. When you write, cut five seconds at 0:14 and boost voice audio at 1:22, your editor executes the fix in ninety seconds. Clear briefs and exact frame markers remove the friction entirely. If you want fast turnarounds, stop writing stories in your revision feedback. Give your editor numbers, not adjectives.",
+      "draft": "A Perth fintech founder asked me why his video edits sounded like a morning radio show. His editor added 18 whip whoosh sound effects to a 45 second clip about enterprise compliance. It made his pitch feel like a carnival game, not an executive offer.\n\nHere is the 3 step fix we used:\n\n1. Delete non essential audio pops. Keep zero sound stingers during a sentence.\n2. Reserve subtle audio clicks strictly for slide transitions or screen changes.\n3. Let vocal cadence create natural momentum instead of artificial noise.\n\nEnterprise buyers tune out when edits sound like cartoon trailers. Clean sound design builds real authority.\n\nDrop me a DM if you want a clean audio check on your next video draft.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Cut conversational filler and repetitive clauses.",
-        "Ensure zero em dashes or hyphen combinations exist.",
-        "Verify word count lands inside the 120 to 190 word window."
+        "Cut wordy explanation before the 3-step breakdown.",
+        "Remove redundant audio adjectives.",
+        "Tighten CTA to feel low-pressure and personal."
       ],
-      "finalCopy": "A Los Angeles founder sent her editor a 400 word email detailing changes yesterday. Her note said, make the middle section punchier and fix the background music in scene two.\n\nHer editor spent three hours guessing her intentions and still missed the mark.\n\nThat is the myth. You think descriptive notes give your editor creative freedom.\n\nThe reality is precise timecodes save days. When you write, cut five seconds at 0:14 and boost voice audio at 1:22, your editor executes the fix in ninety seconds.\n\nClear briefs and exact frame markers remove the friction entirely.\n\nIf you want fast turnarounds, stop writing stories in your revision feedback. Give your editor numbers, not adjectives.\n\nWhat is your current revision process like?",
+      "finalCopy": "A Perth fintech founder asked me why his video edits sounded like a morning radio show.\n\nHis editor added 18 whip whoosh sound effects to a 45 second clip about enterprise compliance.\n\nIt made his pitch feel like a carnival game, not an executive offer.\n\nHere is the 3 step fix we used:\n\n1. Delete non essential audio pops. Keep zero sound stingers during a sentence.\n\n2. Reserve subtle audio clicks strictly for slide transitions or screen changes.\n\n3. Let vocal cadence create natural momentum instead of artificial noise.\n\nEnterprise buyers tune out when edits sound like cartoon trailers. Clean sound design builds real authority.\n\nDrop me a DM if you want a clean audio check on your next video draft.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
-      "concept": "Headline: Stop Writing Vague Revision Notes | Subline: Use exact timecodes to eliminate editing guesswork.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798379085",
-      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
+      "concept": "Headline: Stop Sound Effect Overload | Subline: Too many whoosh effects ruin executive trust in video edits.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798459065",
+      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",

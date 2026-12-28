@@ -1,8 +1,16 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 0,
+  "last_visual_index": 1,
   "runs": [
+    {
+      "date": "2026-12-28",
+      "theme": "Ditching Whip Whoosh Sound Effect Spam in B2B Videos",
+      "pillar": "myths_trends",
+      "visual_style": "cutting_mat_scrapbook",
+      "qa_avg": 93,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2026-12-27",
       "theme": "Timestamp revision feedback over vague email threads",
@@ -206,6 +214,12 @@
   ],
   "recent_posts": [
     {
+      "date": "2026-12-28",
+      "topic": "Ditching Whip Whoosh Sound Effect Spam in B2B Videos",
+      "headline": "Stop Sound Effect Overload",
+      "opener": "A Perth fintech founder asked me why his video edits sounded like a morning radio show."
+    },
+    {
       "date": "2026-12-27",
       "topic": "Timestamp revision feedback over vague email threads",
       "headline": "Stop Writing Vague Revision Notes",
@@ -318,14 +332,8 @@
       "topic": "Video Editing Craft, Hooks & Retention Pacing",
       "headline": "Stop Cutting Every Single Breath",
       "opener": "Most editors think speed equals engagement. So they cut every single breath you take."
-    },
-    {
-      "date": "2026-12-03",
-      "topic": "Content Strategy & Personal Branding for Founders",
-      "headline": "Stop filming from scratch.",
-      "opener": "You do not need to film ten hours of content every week to build trust on LinkedIn."
     }
   ],
-  "last_post_utc": "2026-12-27T13:44:45+00:00",
-  "last_format_index": 2
+  "last_post_utc": "2026-12-28T11:57:45+00:00",
+  "last_format_index": 3
 }
