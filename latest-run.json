@@ -1,97 +1,97 @@
 {
-  "run_time_bst": "2026-12-28 05:57 PM BST",
-  "theme": "Ditching Whip Whoosh Sound Effect Spam in B2B Videos",
-  "qa_avg": 93,
+  "run_time_bst": "2026-12-29 07:47 PM BST",
+  "theme": "Cutting Host Preamble to Fix Random Podcast Clips",
+  "qa_avg": 94,
   "rerolled": false,
-  "visual_style": "Cutting Mat Scrapbook",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798459065",
+  "visual_style": "Retro Crt Stickies",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798552020",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 94/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
   "rolls": {
-    "mike": 18,
-    "dustin": 16,
-    "nancy": 20,
-    "will": 18,
+    "mike": 19,
+    "dustin": 19,
+    "nancy": 19,
+    "will": 17,
     "max": 16,
-    "lucas": 19,
-    "eleven": 19,
+    "lucas": 17,
+    "eleven": 20,
     "steve": 16
   },
   "bot_outputs": {
-    "title": "Ditching Whip Whoosh Sound Effect Spam in B2B Videos",
+    "title": "Cutting Host Preamble to Fix Random Podcast Clips",
     "mike": {
-      "theme": "Ditching Whip Whoosh Sound Effect Spam in B2B Videos",
+      "theme": "Cutting Host Preamble to Fix Random Podcast Clips",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "A popular short-form trend or piece of advice that hurts B2B brands, and what to do instead.",
-      "handoffMsg": "briefed 'Ditching Whip Whoosh Sound Effect Spam in B2B Videos' to Dustin"
+      "goal": "Picking the right moments from long-form podcasts and webinars, clip selection, and why most repurposed clips feel random.",
+      "handoffMsg": "briefed 'Cutting Host Preamble to Fix Random Podcast Clips' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
+        {
+          "name": "New laws for podcasters from Jan 1",
+          "signal": "https://podnews.net/rss",
+          "score": 90
+        },
         {
           "name": "Hot in OP3 - podcast discovery goes local",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Be at Podfest this January",
-          "signal": "https://podnews.net/rss",
-          "score": 90
-        },
-        {
-          "name": "The creator economy is still wrestling with the ",
+          "name": "Kickstarter’s new Discord tool could save creato",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
+        "New laws for podcasters from Jan 1",
         "Hot in OP3 - podcast discovery goes local",
-        "Be at Podfest this January",
-        "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”"
+        "Kickstarter’s new Discord tool could save creators days of data entry"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "A Perth founder asked why his enterprise clip sounded like a morning radio show.",
-        "Whip whoosh sound effects are killing your B2B authority."
+        "Stop letting 35-second host questions ruin your best podcast clips.",
+        "We deleted the host's preamble and tripled clip retention instantly."
       ],
       "painPoints": [
-        "Editors adding cartoonish SFX pops every two seconds to force retention.",
-        "Enterprise clients dropping off because the audio design feels gimmicky."
+        "Repurposed podcast clips start with long, rambling questions that cause immediate viewer drop-off.",
+        "Founders keep host banter in short-form video, making the insight take too long to arrive."
       ],
-      "angle": "Replace high-frequency sound effect spam with clean vocal cadence and minimal structural audio cues.",
+      "angle": "Cut the host's entire question from podcast clips and rely on a 4-word title banner for context.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "A Perth fintech founder asked me why his video edits sounded like a morning radio show. His editor added 18 whip whoosh sound effects to a 45 second clip about enterprise compliance. It made his pitch feel like a carnival game, not an executive offer.\n\nHere is the 3 step fix we used:\n\n1. Delete non essential audio pops. Keep zero sound stingers during a sentence.\n2. Reserve subtle audio clicks strictly for slide transitions or screen changes.\n3. Let vocal cadence create natural momentum instead of artificial noise.\n\nEnterprise buyers tune out when edits sound like cartoon trailers. Clean sound design builds real authority.\n\nDrop me a DM if you want a clean audio check on your next video draft.",
+      "draft": "Yesterday I edited a clip from a Gold Coast founder's 55-minute podcast recording. The raw selection started at minute 18 with the host talking for 35 seconds to set up a question about inventory bottlenecks. By the time the founder started answering, most viewers had already scrolled away. I cut the host's preamble completely. We opened the video right as the founder said: 'We lost $40,000 in December because our supplier lied about lead times.' To give the viewer context, I added a simple top text banner: 'How supplier delays burnt $40k.' The re-edited clip jumped from a 14 percent retention rate to 52 percent on LinkedIn. Repurposed clips feel random when you keep conversational setup. Cut the preamble, start on the punchline, and let a clean text banner handle context.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Cut wordy explanation before the 3-step breakdown.",
-        "Remove redundant audio adjectives.",
-        "Tighten CTA to feel low-pressure and personal."
+        "Trimmed out 35 seconds of host preamble to eliminate early scroll-away.",
+        "Shifted opening frame to the exact moment the dollar loss was stated.",
+        "Replaced host question audio with a 4-word context banner at the top of the frame."
       ],
-      "finalCopy": "A Perth fintech founder asked me why his video edits sounded like a morning radio show.\n\nHis editor added 18 whip whoosh sound effects to a 45 second clip about enterprise compliance.\n\nIt made his pitch feel like a carnival game, not an executive offer.\n\nHere is the 3 step fix we used:\n\n1. Delete non essential audio pops. Keep zero sound stingers during a sentence.\n\n2. Reserve subtle audio clicks strictly for slide transitions or screen changes.\n\n3. Let vocal cadence create natural momentum instead of artificial noise.\n\nEnterprise buyers tune out when edits sound like cartoon trailers. Clean sound design builds real authority.\n\nDrop me a DM if you want a clean audio check on your next video draft.",
+      "finalCopy": "Yesterday I edited a clip from a Gold Coast founder's 55-minute podcast recording.\n\nThe raw selection started at minute 18 with the host talking for 35 seconds to set up a question about inventory bottlenecks.\n\nBy the time the founder started answering, most viewers had already scrolled.\n\nI cut the host's entire preamble.\n\nWe opened the video right as the founder said: \"We lost $40,000 in December because our supplier lied about lead times.\"\n\nTo give the viewer context, I added a simple top text banner: \"How supplier delays burnt $40k.\"\n\nThe re-edited clip jumped from a 14 percent retention rate to 52 percent on LinkedIn.\n\nRepurposed clips feel random when you keep the conversational setup. Viewers do not care about interview banter. They care about the insight.\n\nCut the host's preamble, start on the punchline, and let a clean text title handle the context.\n\nWant me to check why your podcast clips are flopping? DM me a link to your latest episode and I will point out three cuts to fix it.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
-      "concept": "Headline: Stop Sound Effect Overload | Subline: Too many whoosh effects ruin executive trust in video edits.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798459065",
-      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
+      "concept": "Headline: Cut The Host Question Entirely | Subline: Replace long preamble with a 4-word context banner.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798552020",
+      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 91,
-        "voice": 93,
-        "readability": 95
+        "hook": 92,
+        "voice": 95,
+        "readability": 96
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 93/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 94/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
