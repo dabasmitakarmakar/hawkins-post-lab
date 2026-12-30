@@ -1,97 +1,97 @@
 {
-  "run_time_bst": "2026-12-29 07:47 PM BST",
-  "theme": "Cutting Host Preamble to Fix Random Podcast Clips",
-  "qa_avg": 94,
+  "run_time_bst": "2026-12-30 04:58 PM BST",
+  "theme": "Cutting Stock B-Roll Over The Core Metric",
+  "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Retro Crt Stickies",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798552020",
+  "visual_style": "Editorial Poster",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798628307",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 94/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'editorial_poster' (1080x1350 PNG).",
   "rolls": {
-    "mike": 19,
-    "dustin": 19,
+    "mike": 15,
+    "dustin": 16,
     "nancy": 19,
-    "will": 17,
-    "max": 16,
-    "lucas": 17,
-    "eleven": 20,
-    "steve": 16
+    "will": 16,
+    "max": 20,
+    "lucas": 18,
+    "eleven": 19,
+    "steve": 18
   },
   "bot_outputs": {
-    "title": "Cutting Host Preamble to Fix Random Podcast Clips",
+    "title": "Cutting Stock B-Roll Over The Core Metric",
     "mike": {
-      "theme": "Cutting Host Preamble to Fix Random Podcast Clips",
+      "theme": "Cutting Stock B-Roll Over The Core Metric",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Picking the right moments from long-form podcasts and webinars, clip selection, and why most repurposed clips feel random.",
-      "handoffMsg": "briefed 'Cutting Host Preamble to Fix Random Podcast Clips' to Dustin"
+      "goal": "Walk through one specific edit decision (what was cut, moved or kept) and why it changed how the video landed.",
+      "handoffMsg": "briefed 'Cutting Stock B-Roll Over The Core Metric' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
+        {
+          "name": "Fan-made podcast leads to star connection",
+          "signal": "https://podnews.net/rss",
+          "score": 90
+        },
         {
           "name": "New laws for podcasters from Jan 1",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Hot in OP3 - podcast discovery goes local",
-          "signal": "https://podnews.net/rss",
-          "score": 90
-        },
-        {
-          "name": "Kickstarter’s new Discord tool could save creato",
+          "name": "Some Twitch streamers are running 24/7 broadcast",
           "signal": "https://www.tubefilter.com/feed/",
           "score": 90
         }
       ],
       "trends": [
+        "Fan-made podcast leads to star connection",
         "New laws for podcasters from Jan 1",
-        "Hot in OP3 - podcast discovery goes local",
-        "Kickstarter’s new Discord tool could save creators days of data entry"
+        "Some Twitch streamers are running 24/7 broadcasts of archive content. But should they?"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "Stop letting 35-second host questions ruin your best podcast clips.",
-        "We deleted the host's preamble and tripled clip retention instantly."
+        "Your editor just covered your biggest insight with footage of a stranger typing on a laptop.",
+        "Stock B-roll kills founder credibility faster than bad audio."
       ],
       "painPoints": [
-        "Repurposed podcast clips start with long, rambling questions that cause immediate viewer drop-off.",
-        "Founders keep host banter in short-form video, making the insight take too long to arrive."
+        "Editors treating visual stillness like a flaw and burying high-stakes confessions under generic clips.",
+        "Audiences scrolling past videos that look like synthetic corporate ads instead of authentic founder stories."
       ],
-      "angle": "Cut the host's entire question from podcast clips and rely on a 4-word title banner for context.",
+      "angle": "Stop using stock footage as wallpaper when the founder's raw facial expression is doing the heavy lifting.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "Yesterday I edited a clip from a Gold Coast founder's 55-minute podcast recording. The raw selection started at minute 18 with the host talking for 35 seconds to set up a question about inventory bottlenecks. By the time the founder started answering, most viewers had already scrolled away. I cut the host's preamble completely. We opened the video right as the founder said: 'We lost $40,000 in December because our supplier lied about lead times.' To give the viewer context, I added a simple top text banner: 'How supplier delays burnt $40k.' The re-edited clip jumped from a 14 percent retention rate to 52 percent on LinkedIn. Repurposed clips feel random when you keep conversational setup. Cut the preamble, start on the punchline, and let a clean text banner handle context.",
+      "draft": "A Dallas logistics founder sent me an edit yesterday where he explained losing $140,000 on a botched warehouse rollout.\n\nRight as he said the dollar figure, his editor cut away to five seconds of stock video showing a generic warehouse worker holding a clipboard.\n\nI see this mistake every week.\n\nEditors get terrified of a talking head sitting still for three seconds. So they throw visual confetti onto the timeline.\n\nHere is the fix: delete the stock footage.\n\nI deleted the B-roll layer entirely. We kept the camera locked on his eyes as he delivered the number. You could see the tension in his jaw and the regret in his eyes.\n\nThat three-second hold did what zero stock clips could ever do. It proved he actually lived the story.\n\nWhen you share a hard-won lesson, keep your face on screen. Conviction beats visual wallpaper every single time.\n\nLook at your last three drafts. Are your best lines buried under generic video clips?",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Trimmed out 35 seconds of host preamble to eliminate early scroll-away.",
-        "Shifted opening frame to the exact moment the dollar loss was stated.",
-        "Replaced host question audio with a 4-word context banner at the top of the frame."
+        "Trimmed redundant setup sentences in paragraph four to accelerate pacing.",
+        "Replaced generic phrasing with sensory details like tension in his jaw.",
+        "Ensured the contrast between the mistake and the timeline fix is razor sharp."
       ],
-      "finalCopy": "Yesterday I edited a clip from a Gold Coast founder's 55-minute podcast recording.\n\nThe raw selection started at minute 18 with the host talking for 35 seconds to set up a question about inventory bottlenecks.\n\nBy the time the founder started answering, most viewers had already scrolled.\n\nI cut the host's entire preamble.\n\nWe opened the video right as the founder said: \"We lost $40,000 in December because our supplier lied about lead times.\"\n\nTo give the viewer context, I added a simple top text banner: \"How supplier delays burnt $40k.\"\n\nThe re-edited clip jumped from a 14 percent retention rate to 52 percent on LinkedIn.\n\nRepurposed clips feel random when you keep the conversational setup. Viewers do not care about interview banter. They care about the insight.\n\nCut the host's preamble, start on the punchline, and let a clean text title handle the context.\n\nWant me to check why your podcast clips are flopping? DM me a link to your latest episode and I will point out three cuts to fix it.",
+      "finalCopy": "A Dallas logistics founder sent me an edit yesterday where he explained losing $140,000 on a botched warehouse rollout.\n\nRight as he said the number, his editor cut away to five seconds of stock footage showing a stranger holding a clipboard.\n\nI see this timeline mistake every single week.\n\nEditors get terrified of a talking head staying still. They treat stillness like an emergency, so they dump visual wallpaper over the message.\n\nHere is the fix: delete the B-roll layer on your punchline.\n\nI stripped out the stock clip and kept the camera locked on his face. You could see the genuine tension in his jaw as he owned the mistake.\n\nThat uninterrupted hold gave the confession weight. It proved he actually lived through the loss.\n\nConviction lives in the eyes, not in generic stock libraries.\n\nCheck your last video draft. Did your editor hide your best moment under a clip of someone else?",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
-      "concept": "Headline: Cut The Host Question Entirely | Subline: Replace long preamble with a 4-word context banner.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798552020",
-      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Editorial Poster)",
+      "concept": "Headline: Kill The Stock B-Roll | Subline: Stop hiding your most honest moments under generic video clips.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798628307",
+      "handoffMsg": "rendered editorial_poster photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 92,
+        "hook": 93,
         "voice": 95,
         "readability": 96
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 94/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",

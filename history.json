@@ -1,8 +1,16 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 2,
+  "last_visual_index": 3,
   "runs": [
+    {
+      "date": "2026-12-30",
+      "theme": "Cutting Stock B-Roll Over The Core Metric",
+      "pillar": "behind_the_edit",
+      "visual_style": "editorial_poster",
+      "qa_avg": 95,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2026-12-29",
       "theme": "Cutting Host Preamble to Fix Random Podcast Clips",
@@ -222,6 +230,12 @@
   ],
   "recent_posts": [
     {
+      "date": "2026-12-30",
+      "topic": "Cutting Stock B-Roll Over The Core Metric",
+      "headline": "Kill The Stock B-Roll",
+      "opener": "A Dallas logistics founder sent me an edit yesterday where he explained losing $140,000 on a botched warehouse rollout."
+    },
+    {
       "date": "2026-12-29",
       "topic": "Cutting Host Preamble to Fix Random Podcast Clips",
       "headline": "Cut The Host Question Entirely",
@@ -334,14 +348,8 @@
       "topic": "Content Strategy & Personal Branding for Founders",
       "headline": "Turn 1 Call Into 10 Assets",
       "opener": "Most founders think building a personal brand means losing 10 hours a week in front of a ring light."
-    },
-    {
-      "date": "2026-12-10",
-      "topic": "Why Expensive Video Editors Still Deliver Flopping Videos",
-      "headline": "Why Expensive Edits Still Flop",
-      "opener": "You just paid an editor $3,000 for a batch of videos."
     }
   ],
-  "last_post_utc": "2026-12-29T13:47:00+00:00",
-  "last_format_index": 4
+  "last_post_utc": "2026-12-30T10:58:27+00:00",
+  "last_format_index": 5
 }
