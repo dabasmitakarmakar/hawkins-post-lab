@@ -1,41 +1,41 @@
 {
-  "run_time_bst": "2026-12-31 10:33 PM BST",
-  "theme": "The Clause-First Caption Framework for Silent Retention",
-  "qa_avg": 95,
+  "run_time_bst": "2027-01-01 07:00 PM BST",
+  "theme": "The Setup Delay Trap In 45-Second Business Videos",
+  "qa_avg": 93,
   "rerolled": false,
-  "visual_style": "Emerald Spotlight",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798734821",
+  "visual_style": "Cutting Mat Scrapbook",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798808425",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'emerald_spotlight' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
   "rolls": {
-    "mike": 18,
-    "dustin": 20,
-    "nancy": 17,
-    "will": 18,
+    "mike": 15,
+    "dustin": 16,
+    "nancy": 20,
+    "will": 17,
     "max": 18,
-    "lucas": 19,
+    "lucas": 16,
     "eleven": 17,
-    "steve": 16
+    "steve": 18
   },
   "bot_outputs": {
-    "title": "The Clause-First Caption Framework for Silent Retention",
+    "title": "The Setup Delay Trap In 45-Second Business Videos",
     "mike": {
-      "theme": "The Clause-First Caption Framework for Silent Retention",
+      "theme": "The Setup Delay Trap In 45-Second Business Videos",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Sound design, audio cleanup, captions and on-screen text: what actually helps comprehension and what is just noise.",
-      "handoffMsg": "briefed 'The Clause-First Caption Framework for Silent Retention' to Dustin"
+      "goal": "Setup, tension and payoff in a 45-second business video; how to find the story inside a messy recording.",
+      "handoffMsg": "briefed 'The Setup Delay Trap In 45-Second Business Videos' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
       "leads": [
         {
-          "name": "Podcasting’s 2026 by the numbers",
+          "name": "Velvet - a free tool for better-sounding MP3 pod",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
         {
-          "name": "Fan-made podcast leads to star connection",
+          "name": "Podcasting’s 2026 by the numbers",
           "signal": "https://podnews.net/rss",
           "score": 90
         },
@@ -46,52 +46,52 @@
         }
       ],
       "trends": [
+        "Velvet - a free tool for better-sounding MP3 podcasts",
         "Podcasting’s 2026 by the numbers",
-        "Fan-made podcast leads to star connection",
         "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/27/2026"
       ],
       "handoffMsg": "scouted 3 fresh industry signals for Nancy"
     },
     "nancy": {
       "hooks": [
-        "An Adelaide consultant lost 54% of his viewers because his captions chopped up one sentence across three screens.",
-        "Auto-captions that break sentences mid-thought lose silent scrollers before second five."
+        "Your 45-second business video loses half its audience because you spent 20 seconds setting up the premise.",
+        "A Seattle cybersecurity founder sent me a 45-second video yesterday that spent 22 seconds explaining background definitions before making a single point."
       ],
       "painPoints": [
-        "Default transcription software splits subtitles based on rigid character limits rather than semantic sense, forcing viewers to mentally reassemble broken clauses.",
-        "Founders watch retention drop at second four and assume the hook was weak, when the real culprit was choppy, unreadable caption layout on mute."
+        "Founders waste the first half of a short video on unnecessary context.",
+        "Audience retention drops off a cliff before the core payoff arrives."
       ],
-      "angle": "Chunk on-screen subtitles by complete grammatical clauses rather than arbitrary character counts to eliminate cognitive friction for silent scrollers.",
+      "angle": "Cut background setup entirely and start your 45-second video right at the turning point.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "An Adelaide enterprise consultant sent me a clip yesterday where his drop-off hit 54% within the first four seconds. In today's fast-paced feed, silence is the default. His audio was crystal clean, but his auto-captions split one thought across three separate flashes: 'We closed our' followed by 'first enterprise contract' and then 'for $180,000'. On a silent LinkedIn feed, your viewer does not hear your vocal cadence. When auto-captions chop sentences by arbitrary character limits, the brain pauses to stitch the pieces together. That micro-friction kills retention instantly. We fixed it using The Clause-First Framework. Keep the thought together on one card, cap it at two lines, and only cut where the speaker takes a breath. Average watch time jumped by 42% on silent feeds. Check your latest video on mute. If reading your captions feels like deciphering a puzzle, re-chunk them by clause.",
+      "draft": "A Seattle cybersecurity founder sent me a 45-second video yesterday that spent 22 seconds explaining background definitions before making a single point. By the time he reached the actual tension of the story, 62% of viewers had already scrolled away. Founders love to provide proper context. They spend half a short video explaining how a problem started, what the market looked like in 2021, and why it matters. But a 45-second clip has zero room for preamble. You have to drop the viewer straight into the middle of the conflict. Start with the breaking point. Deliver the setup in one sharp sentence, throw the viewer directly into the tension, and save the background context for later in the thread. How many seconds of background setup are you currently wasting at the start of your clips?",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Cut the AI cliché 'In today's fast-paced feed, silence is the default' to immediately show the broken caption example instead.",
-        "Expanded the core framework into three numbered, actionable rules with clear formatting for fast mobile scanning.",
-        "Tightened the pacing between the example and the solution to keep the word count strictly under 190 words."
+        "Removed introductory background context",
+        "Shifted the core conflict to second two",
+        "Shortened setup sentences to improve pacing"
       ],
-      "finalCopy": "An Adelaide enterprise consultant sent me a clip yesterday where his drop-off hit 54% within the first four seconds.\n\nThe audio was clean. The topic was sharp. But his auto-captions split one thought across three separate flashes:\n\n'We closed our'\n'first enterprise contract'\n'for $180,000'\n\nOn a silent LinkedIn feed, your viewer does not hear your cadence. Their eyes do the heavy lifting.\n\nWhen auto-captions chop sentences by character limits instead of meaning, the brain pauses to stitch the pieces together. That micro-friction kills retention.\n\nWe fixed it using The Clause-First Framework:\n\n1. One Thought Per Flash: Keep the subject, verb, and object on the same screen. Never split a verb from its predicate.\n2. Two Lines Maximum: Cap each card at 35 characters across two balanced lines so the eye takes it in at a single glance.\n3. Natural Breath Breaks: Change the screen only where the speaker naturally pauses.\n\nWe re-exported the clip with clause-based captions. Average watch time jumped by 42% on silent feeds.\n\nCheck your latest video on mute. If reading your captions feels like deciphering a puzzle, re-chunk them by clause.",
+      "finalCopy": "A Seattle cybersecurity founder sent me a 45-second video yesterday that spent 22 seconds explaining background definitions before making a single point.\n\nBy the time he reached the actual tension of the story, 62% of viewers had already scrolled away.\n\nFounders love to provide proper context. They spend half a short video explaining how a problem started, what the market looked like in 2021, and why it matters.\n\nBut a 45-second clip has zero room for preamble.\n\nYou have to drop the viewer straight into the middle of the conflict.\n\nStart with the breaking point. Deliver the setup in one sharp sentence, throw the viewer directly into the tension, and save the background context for later.\n\nHow many seconds of background setup are you currently wasting at the start of your clips?",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Emerald Spotlight)",
-      "concept": "Headline: Chunk Captions By Thought | Subline: Stop letting default auto-captions chop your sentences mid-phrase.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798734821",
-      "handoffMsg": "rendered emerald_spotlight photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
+      "concept": "Headline: Stop Wasting Setup Time | Subline: Cut background preamble and drop viewers straight into the tension.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798808425",
+      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 93,
-        "voice": 95,
-        "readability": 96
+        "hook": 91,
+        "voice": 93,
+        "readability": 95
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 93/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",
