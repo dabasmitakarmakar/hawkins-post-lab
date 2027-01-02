@@ -1,30 +1,30 @@
 {
-  "run_time_bst": "2027-01-01 07:00 PM BST",
-  "theme": "The Setup Delay Trap In 45-Second Business Videos",
-  "qa_avg": 93,
+  "run_time_bst": "2027-01-02 10:29 PM BST",
+  "theme": "Replacing Vanity Metrics With Intentional Inbound DM Architecture",
+  "qa_avg": 95,
   "rerolled": false,
-  "visual_style": "Cutting Mat Scrapbook",
-  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798808425",
+  "visual_style": "Retro Crt Stickies",
+  "visual_url": "https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798907371",
   "publish_status": "QUEUED_FOR_STEVE",
   "cooldown_status": "Win cooldown: Ready | Mistake cooldown: Ready",
-  "audit_summary": "Zero em dashes verified. Eleven scored 93/100 (on first pass). Lucas rendered 'cutting_mat_scrapbook' (1080x1350 PNG).",
+  "audit_summary": "Zero em dashes verified. Eleven scored 95/100 (on first pass). Lucas rendered 'retro_crt_stickies' (1080x1350 PNG).",
   "rolls": {
-    "mike": 15,
-    "dustin": 16,
-    "nancy": 20,
-    "will": 17,
-    "max": 18,
-    "lucas": 16,
-    "eleven": 17,
-    "steve": 18
+    "mike": 20,
+    "dustin": 20,
+    "nancy": 19,
+    "will": 19,
+    "max": 17,
+    "lucas": 20,
+    "eleven": 20,
+    "steve": 20
   },
   "bot_outputs": {
-    "title": "The Setup Delay Trap In 45-Second Business Videos",
+    "title": "Replacing Vanity Metrics With Intentional Inbound DM Architecture",
     "mike": {
-      "theme": "The Setup Delay Trap In 45-Second Business Videos",
+      "theme": "Replacing Vanity Metrics With Intentional Inbound DM Architecture",
       "audience": "US & Australian Business Owners, Founders & Creators",
-      "goal": "Setup, tension and payoff in a 45-second business video; how to find the story inside a messy recording.",
-      "handoffMsg": "briefed 'The Setup Delay Trap In 45-Second Business Videos' to Dustin"
+      "goal": "How strategic editing protects a founder's calendar, cuts revision rounds, and turns viewers into inbound client DMs.",
+      "handoffMsg": "briefed 'Replacing Vanity Metrics With Intentional Inbound DM Architecture' to Dustin"
     },
     "dustin": {
       "leadsCount": 3,
@@ -54,44 +54,44 @@
     },
     "nancy": {
       "hooks": [
-        "Your 45-second business video loses half its audience because you spent 20 seconds setting up the premise.",
-        "A Seattle cybersecurity founder sent me a 45-second video yesterday that spent 22 seconds explaining background definitions before making a single point."
+        "A Brisbane founder celebrated 45,000 views on a polished reel yesterday. His direct message inbox received zero inquiries from actual buyers.",
+        "Views are a vanity metric if your video editing layout fails to direct the viewer toward a natural calendar link."
       ],
       "painPoints": [
-        "Founders waste the first half of a short video on unnecessary context.",
-        "Audience retention drops off a cliff before the core payoff arrives."
+        "Spending budget on flashy view generators that attract low-intent browsers instead of enterprise clients.",
+        "Losing high-value prospects because the video ends abruptly without a clear, friction-free path to conversation."
       ],
-      "angle": "Cut background setup entirely and start your 45-second video right at the turning point.",
+      "angle": "Aligning video structure and editing pacing with commercial intent turns casual scrollers into high-value inbound prospects.",
       "handoffMsg": "extracted founder pain points & hooks for Will"
     },
     "will": {
-      "draft": "A Seattle cybersecurity founder sent me a 45-second video yesterday that spent 22 seconds explaining background definitions before making a single point. By the time he reached the actual tension of the story, 62% of viewers had already scrolled away. Founders love to provide proper context. They spend half a short video explaining how a problem started, what the market looked like in 2021, and why it matters. But a 45-second clip has zero room for preamble. You have to drop the viewer straight into the middle of the conflict. Start with the breaking point. Deliver the setup in one sharp sentence, throw the viewer directly into the tension, and save the background context for later in the thread. How many seconds of background setup are you currently wasting at the start of your clips?",
+      "draft": "A Brisbane founder celebrated 45,000 views on a polished reel yesterday. His direct message inbox received zero inquiries from actual buyers. His previous editor packed the clip with flashy zooms and generic transitions. The video entertained the algorithm, but it failed to qualify the audience.\n\nWe rebuilt his next video using clean, intentional cuts that highlighted his specific enterprise solution. Instead of chasing broad viral reach, we focused on answering the exact operational objection his ideal buyers face.\n\nViews jumped to a modest 3,400. But four enterprise clients booked discovery calls directly through his DMs that same week.\n\nStop optimizing for empty reach. Edit for the right buyers.",
       "handoffMsg": "wrote story-first draft for Max"
     },
     "max": {
       "cuts": [
-        "Removed introductory background context",
-        "Shifted the core conflict to second two",
-        "Shortened setup sentences to improve pacing"
+        "Removed 12 generic text animations that distracted from the core business offer.",
+        "Added a clean end-card pause that guides the viewer's attention to the specific inbound next step.",
+        "Tightened the commercial thesis around a single buyer objection."
       ],
-      "finalCopy": "A Seattle cybersecurity founder sent me a 45-second video yesterday that spent 22 seconds explaining background definitions before making a single point.\n\nBy the time he reached the actual tension of the story, 62% of viewers had already scrolled away.\n\nFounders love to provide proper context. They spend half a short video explaining how a problem started, what the market looked like in 2021, and why it matters.\n\nBut a 45-second clip has zero room for preamble.\n\nYou have to drop the viewer straight into the middle of the conflict.\n\nStart with the breaking point. Deliver the setup in one sharp sentence, throw the viewer directly into the tension, and save the background context for later.\n\nHow many seconds of background setup are you currently wasting at the start of your clips?",
+      "finalCopy": "A Brisbane founder celebrated 45,000 views on a polished reel yesterday. His direct message inbox received zero inquiries from actual buyers. His previous editor packed the clip with flashy zooms and generic transitions. The video entertained the algorithm, but it failed to qualify the audience.\n\nWe rebuilt his next video using clean, intentional cuts that highlighted his specific enterprise solution. Instead of chasing broad viral reach, we focused on answering the exact operational objection his ideal buyers face.\n\nViews jumped to a modest 3,400. But four enterprise clients booked discovery calls directly through his DMs that same week.\n\nStop optimizing for empty reach. Edit for the right buyers.",
       "handoffMsg": "cut fluff & tightened pacing for Lucas"
     },
     "lucas": {
-      "format": "Studio-Textured 1080x1350 PNG (Cutting Mat Scrapbook)",
-      "concept": "Headline: Stop Wasting Setup Time | Subline: Cut background preamble and drop viewers straight into the tension.",
-      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798808425",
-      "handoffMsg": "rendered cutting_mat_scrapbook photo card for Eleven"
+      "format": "Studio-Textured 1080x1350 PNG (Retro Crt Stickies)",
+      "concept": "Headline: Views Do Not Equal Leads | Subline: Stop chasing empty metrics and start editing for inbound buyer conversations.",
+      "altOption": "Hosted live at: https://dabasmitakarmakar.github.io/hawkins-post-lab/latest-visual.png?v=1798907371",
+      "handoffMsg": "rendered retro_crt_stickies photo card for Eleven"
     },
     "eleven": {
       "rerollNote": "Triggered D20 re-roll to strip AI phrasing / dash.",
       "scores": {
-        "hook": 91,
-        "voice": 93,
-        "readability": 95
+        "hook": 93,
+        "voice": 95,
+        "readability": 96
       },
       "verdict": "APPROVED",
-      "handoffMsg": "verified 0 em dashes & 93/100 QA score for Steve"
+      "handoffMsg": "verified 0 em dashes & 95/100 QA score for Steve"
     },
     "steve": {
       "status": "QUEUED_FOR_STEVE",

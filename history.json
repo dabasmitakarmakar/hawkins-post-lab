@@ -1,8 +1,16 @@
 {
   "last_win_date": "2026-12-01",
   "last_mistake_date": "2026-12-01",
-  "last_visual_index": 1,
+  "last_visual_index": 2,
   "runs": [
+    {
+      "date": "2027-01-02",
+      "theme": "Replacing Vanity Metrics With Intentional Inbound DM Architecture",
+      "pillar": "business_roi_workflow",
+      "visual_style": "retro_crt_stickies",
+      "qa_avg": 95,
+      "status": "QUEUED_FOR_STEVE"
+    },
     {
       "date": "2027-01-01",
       "theme": "The Setup Delay Trap In 45-Second Business Videos",
@@ -234,17 +242,15 @@
       "visual_style": "cutting_mat_scrapbook",
       "qa_avg": 95,
       "status": "DRY_RUN_SAVED"
-    },
-    {
-      "date": "2026-12-01",
-      "theme": "Personal Win: Video Editing Field Note",
-      "pillar": "personal_win",
-      "visual_style": "emerald_spotlight",
-      "qa_avg": 94,
-      "status": "DRY_RUN_SAVED"
     }
   ],
   "recent_posts": [
+    {
+      "date": "2027-01-02",
+      "topic": "Replacing Vanity Metrics With Intentional Inbound DM Architecture",
+      "headline": "Views Do Not Equal Leads",
+      "opener": "A Brisbane founder celebrated 45,000 views on a polished reel yesterday. His direct message inbox received zero inquiries from actual buyers. His previous edito"
+    },
     {
       "date": "2027-01-01",
       "topic": "The Setup Delay Trap In 45-Second Business Videos",
@@ -358,14 +364,8 @@
       "topic": "Why Expensive Video Editors Still Deliver Flopping Videos",
       "headline": "Why $3,000 Videos Still Flop",
       "opener": "You just paid $3,000 for a slick promo video."
-    },
-    {
-      "date": "2026-12-11",
-      "topic": "Why Views Do Not Equal Leads (And Clean Editor Workflows)",
-      "headline": "Views Do Not Equal Pipeline",
-      "opener": "Getting 50,000 views on LinkedIn feels great until you open your CRM:"
     }
   ],
-  "last_post_utc": "2027-01-01T13:00:25+00:00",
-  "last_format_index": 7
+  "last_post_utc": "2027-01-02T16:29:31+00:00",
+  "last_format_index": 0
 }
